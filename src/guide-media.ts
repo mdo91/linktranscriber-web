@@ -1,5 +1,6 @@
 import { marked, type Tokens } from 'marked';
 import media from './content/guide-media.json';
+import simulatorMedia from './content/guide-media-iphone-simulator.json';
 import product from './content/product-facts.json';
 
 // Existing guide captures remain valid. New choices come from the separate,
@@ -9,6 +10,7 @@ export const reviewedGuideScreenshots = new Map(
   [
     ...[...items, studyGuide, iphoneTranscript].map(({ file, width, height }) => ({ file: file.replace(/^public/, ''), width, height })),
     ...media.assets,
+    ...simulatorMedia.assets,
   ].map(({ file, width, height }) => [file, { width, height }]),
 );
 

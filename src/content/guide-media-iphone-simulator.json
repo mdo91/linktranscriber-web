@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "capturedAt": "2026-11-30",
+    "device": "iPhone 17 Pro Simulator",
+    "operatingSystem": "iOS 26.5",
+    "appBuild": "Damas 1.6.2 (133), Debug",
+    "interfaceLanguage": "en",
+    "method": "Native SwiftUI screens captured using Apple simctl screenshot. The Spanish store sample was saved in the simulator library and reopened with the English interface.",
+    "scope": "Offline app sample. The screenshots illustrate the picker and reader and do not document a live X translation.",
+    "transform": "Proportional resize to width 760, WebP quality 88, effort 5. No cropping or retouching."
+  },
+  "assets": [
+    {
+      "id": "language-picker",
+      "originalFile": "01-language-picker.png",
+      "file": "/assets/x-translation-iphone-language-picker.webp",
+      "description": "The native Damas target-language list with search.",
+      "width": 760,
+      "height": 1652,
+      "bytes": 21910,
+      "sha256": "99fdd963f514a65a8475a35b836736f1ec4b46ca41162cb633318bbb95675b06",
+      "originalWidth": 1206,
+      "originalHeight": 2622,
+      "originalSha256": "dbd838c5b941583edb8328d3b41922a4e28ff9ef4eafdaafe44752db215c4c6e"
+    },
+    {
+      "id": "saved-transcript",
+      "originalFile": "02-saved-spanish-transcript.png",
+      "file": "/assets/x-translation-iphone-saved-transcript.webp",
+      "description": "The native transcript reader displaying the app’s built-in Spanish sample in an English interface.",
+      "width": 760,
+      "height": 1652,
+      "bytes": 79640,
+      "sha256": "41cb080b0cd510899e7f568d5893bff9c381d14ab9828bc0ff54ffa6ace8112f",
+      "originalWidth": 1206,
+      "originalHeight": 2622,
+      "originalSha256": "61954604ba9502d9e85ab74dd7c0e548c30722193ed19a7296b58b0e4ab4ed39"
+    }
+  ]
+}

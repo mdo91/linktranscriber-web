@@ -27,8 +27,12 @@ Sie benötigen iOS 18.6 oder neuer und eine Internetverbindung. Melden Sie sich 
 
 1. Tippen Sie in der Damas-Mediathek auf **Videolink hinzufügen** und fügen Sie den Link zum X-Beitrag ein.
 2. Wählen Sie **Übersetzen**, tippen Sie auf **Weiter** und wählen Sie die Zielsprache. Damas erkennt die gesprochene Sprache. Die 70 Übersetzungssprachen sind unabhängig von den 11 Sprachen der App-Oberfläche.
+
+   ![Liste der Zielsprachen in Damas auf dem iPhone](/assets/x-translation-iphone-language-picker.webp "Beispiel aus dem iPhone-Simulator. Die Oberfläche ist auf Englisch. Wählen Sie die Sprache für die Übersetzung und fahren Sie fort.")
 3. Öffnen Sie **Medienkontingent prüfen**. Prüfen Sie die erkannte Dauer, die benötigten Medienminuten und das voraussichtliche Restguthaben. Die ausgewählte Übersetzung ist in der angezeigten Berechnung enthalten. Tippen Sie auf **Bestätigen und verarbeiten**, wenn Sie bereit sind.
 4. Öffnen Sie das gespeicherte Ergebnis in Ihrer Mediathek. Lesen Sie die Übersetzung und kopieren Sie die benötigten Textstellen. Längere Aufnahmen können mehr Zeit beanspruchen. Das Ergebnis hängt vom Quellton ab.
+
+   ![Übersetzter Beispieltext einer gespeicherten Aufnahme in Damas auf dem iPhone](/assets/x-translation-iphone-saved-transcript.webp "Beispiel aus dem iPhone-Simulator. Die Oberfläche ist auf Englisch. Die gespeicherte Aufnahme zeigt einen übersetzten Beispieltext.")
 
 ## Dasselbe Transkript für weitere Sprachen nutzen
 

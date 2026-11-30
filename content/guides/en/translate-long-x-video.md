@@ -27,8 +27,12 @@ Use iOS 18.6 or later and an internet connection. Sign in with Apple and review 
 
 1. In the Damas Library, tap **Add video link** and paste the X post link.
 2. Choose **Translate**, tap **Next**, and choose a target language. Damas detects the spoken language. The 70 translation targets are separate from the 11 app interface languages.
+
+   ![Target language list in Damas on iPhone](/assets/x-translation-iphone-language-picker.webp "iPhone simulator example. English interface. Choose a target language and continue.")
 3. Continue to **Review media allowance**. Check the detected duration, media minutes required, and what would remain in your balance. The quote includes the selected translation. Tap **Confirm and process** when you’re ready.
 4. Open the saved result in your Library. Read the translated text and copy the passages you need. Longer recordings can take more time, and results depend on the source audio.
+
+   ![Sample translated text in a saved recording in Damas on iPhone](/assets/x-translation-iphone-saved-transcript.webp "iPhone simulator example. English interface. The saved recording shows sample translated text.")
 
 ## Use the same transcript for more languages
 

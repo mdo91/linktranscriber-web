@@ -27,8 +27,12 @@ Gunakan iOS 18.6 atau lebih baharu dan sambungan internet. Daftar masuk dengan A
 
 1. Dalam **Pustaka** Damas, ketik **Tambah pautan video** dan tampal pautan siaran X.
 2. Pilih **Terjemah**, ketik **Seterusnya** dan pilih bahasa sasaran. Damas mengesan bahasa yang dituturkan. Pilihan 70 bahasa terjemahan berasingan daripada 11 bahasa antara muka aplikasi.
+
+   ![Senarai pilihan bahasa sasaran dalam Damas pada iPhone](/assets/x-translation-iphone-language-picker.webp "Contoh dalam simulator iPhone. Antara muka dalam bahasa Inggeris. Pilih bahasa sasaran, kemudian teruskan.")
 3. Teruskan ke **Semak kuota media**. Semak tempoh yang dikesan, jumlah minit media yang diperlukan dan baki selepas pemprosesan. Anggaran penggunaan merangkumi terjemahan yang dipilih. Ketik **Sahkan dan proses** apabila anda sudah bersedia.
 4. Buka hasil yang disimpan dalam Pustaka. Baca teks terjemahan dan salin petikan yang diperlukan. Rakaman yang lebih panjang mungkin mengambil masa lebih lama dan hasilnya bergantung pada audio sumber.
+
+   ![Contoh teks terjemahan dalam rakaman yang disimpan dalam Damas pada iPhone](/assets/x-translation-iphone-saved-transcript.webp "Contoh dalam simulator iPhone. Antara muka dalam bahasa Inggeris. Rakaman yang disimpan memaparkan contoh teks terjemahan.")
 
 ## Guna semula transkrip untuk bahasa lain
 

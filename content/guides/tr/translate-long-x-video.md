@@ -27,8 +27,12 @@ iOS 18.6 veya sonrası ve internet bağlantısı gerekir. Apple ile giriş yapı
 
 1. Damas’ta **Kitaplık** bölümünü açın, **Video bağlantısı ekle**’ye dokunun ve X gönderisinin bağlantısını yapıştırın.
 2. **Çevir**’i seçip **İleri**’ye dokunun ve hedef dili seçin. Damas konuşmanın dilini algılar. 70 hedef dil, uygulamanın 11 arayüz dilinden ayrı bir listedir.
+
+   ![iPhone’da Damas’ın hedef dil listesi](/assets/x-translation-iphone-language-picker.webp "iPhone simülatöründen bir örnek. Arayüz İngilizce. Hedef dili seçip devam edin.")
 3. **Medya kullanımını incele** ekranında algılanan süreyi, gereken medya dakikalarını ve işlem sonrasında kalacak bakiyeyi kontrol edin. Gösterilen kullanım hesabına seçtiğiniz çeviri dahildir. Hazır olduğunuzda **Onayla ve işle**’ye dokunun.
 4. Kaydedilen sonucu **Kitaplık**’ta açın. Çeviriyi okuyup ihtiyacınız olan bölümleri kopyalayın. Uzun kayıtların işlenmesi daha fazla zaman alabilir. Sonuç, kaynak sesin özelliklerine göre değişir.
+
+   ![iPhone’da Damas kitaplığındaki bir kayıtta gösterilen örnek çeviri metni](/assets/x-translation-iphone-saved-transcript.webp "iPhone simülatöründen bir örnek. Arayüz İngilizce. Kitaplıktaki kayıtta örnek bir çeviri metni gösteriliyor.")
 
 ## Aynı dökümü başka dillere çevirin
 
