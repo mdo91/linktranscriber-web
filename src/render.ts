@@ -16,13 +16,15 @@ class GuideRenderer extends Renderer {
   image(token: Tokens.Image) {
     const size = reviewedGuideImage(token);
     const image = super.image(token).replace(/^<img /, `<img width="${size.width}" height="${size.height}" loading="lazy" decoding="async" `);
-    return token.title ? `<figure class="guide-figure">${image}<figcaption>${e(token.title)}</figcaption></figure>` : image;
+    if (!token.title) return image;
+    const figureClass = size.height > size.width ? 'guide-figure guide-figure-portrait' : 'guide-figure';
+    return `<figure class="${figureClass}">${image}<figcaption>${e(token.title)}</figcaption></figure>`;
   }
   paragraph(token: Tokens.Paragraph) {
     const content = this.parser.parseInline(token.tokens);
     // A captioned image is flow content. Keep it out of a <p>, including when
     // the author uses a reference image or puts explanatory text beside it.
-    return content.includes('<figure class="guide-figure">') ? `<div class="guide-illustrated-paragraph">${content}</div>\n` : `<p>${content}</p>\n`;
+    return /<figure class="guide-figure[ "]/.test(content) ? `<div class="guide-illustrated-paragraph">${content}</div>\n` : `<p>${content}</p>\n`;
   }
 }
 function platformIcon(id: 'youtube' | 'x' | 'instagram') {

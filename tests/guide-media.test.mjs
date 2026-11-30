@@ -110,3 +110,53 @@ test('unknown, external, ambiguous and empty-alt image references cannot reach g
     assert.equal($('.guide-illustrated-paragraph').length,1);
   `], {cwd:process.cwd(),stdio:'pipe'});
 });
+
+test('the X translation guide places both reviewed simulator captures at their localized steps', async () => {
+  const catalog = JSON.parse(await readFile('src/content/guide-media-iphone-simulator.json', 'utf8'));
+  assert.deepEqual(catalog.assets.map(({ id }) => id), ['language-picker', 'saved-transcript']);
+  for (const record of catalog.assets) {
+    const bytes = await readFile('public' + record.file);
+    const metadata = await sharp(bytes).metadata();
+    assert.equal(metadata.format, 'webp');
+    assert.equal(metadata.width, record.width);
+    assert.equal(metadata.height, record.height);
+    assert.ok(record.height > record.width);
+    assert.equal(record.height, Math.round(record.width * record.originalHeight / record.originalWidth));
+    assert.equal(bytes.length, record.bytes);
+    assert.equal(hash(bytes), record.sha256);
+    assert.match(record.originalSha256, /^[a-f0-9]{64}$/);
+  }
+
+  execFileSync(process.execPath, ['--import', 'tsx', '--input-type=module', '-e', `
+    import assert from 'node:assert/strict';
+    import { readFileSync } from 'node:fs';
+    import { load } from 'cheerio';
+    import { loadPosts } from './src/posts.ts';
+    import { article } from './src/render.ts';
+    import { locales, origin, sitePath } from './src/site.ts';
+
+    const posts = loadPosts();
+    const { assets } = JSON.parse(readFileSync('src/content/guide-media-iphone-simulator.json', 'utf8'));
+    for (const locale of locales) {
+      const post = posts.find(row => row.locale === locale && row.slug === 'translate-long-x-video');
+      assert.ok(post, locale);
+      const $ = load(article(post, posts));
+      assert.equal($('.prose figure').length, 2, locale);
+      assert.equal($('.prose ol').first().children('li').length, 4, locale);
+
+      for (const [index, step] of [2, 4].entries()) {
+        const figure = $('.prose ol').first().children('li').eq(step - 1).find('figure.guide-figure-portrait');
+        assert.equal(figure.length, 1, locale + ' step ' + step);
+        const image = figure.find('img');
+        const asset = assets[index];
+        assert.equal(image.attr('src'), sitePath(asset.file), locale);
+        assert.equal(image.attr('width'), String(asset.width), locale);
+        assert.equal(image.attr('height'), String(asset.height), locale);
+        assert.ok(image.attr('alt')?.trim(), locale);
+        assert.match(figure.find('figcaption').text(), /simul|simül|シミュレーター|시뮬레이터|模拟器|симулятор/i, locale);
+      }
+
+      assert.equal($('meta[property="og:image"]').attr('content'), origin + assets[0].file, locale);
+    }
+  `], { cwd: process.cwd(), stdio: 'pipe' });
+});

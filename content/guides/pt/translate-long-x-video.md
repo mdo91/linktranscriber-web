@@ -27,8 +27,12 @@ Use iOS 18.6 ou posterior e uma conexão com a internet. Inicie sessão com a Ap
 
 1. Na **Biblioteca** do Damas, toque em **Adicionar ligação de vídeo** e cole o link do post do X.
 2. Escolha **Traduzir**, toque em **Seguinte** e selecione o idioma de destino. O Damas detecta o idioma falado. A lista de 70 idiomas de tradução é independente dos 11 idiomas da interface.
+
+   ![Lista de idiomas de destino no Damas para iPhone](/assets/x-translation-iphone-language-picker.webp "Exemplo no simulador de iPhone. Interface em inglês. Escolha o idioma da tradução e avance.")
 3. Avance para **Revisar uso de mídia**. Confira a duração detectada, os minutos de mídia necessários e o saldo que restará. A estimativa inclui a tradução selecionada. Quando estiver pronto, toque em **Confirmar e processar**.
 4. Abra o resultado salvo na Biblioteca. Leia o texto traduzido e copie os trechos de que precisa. Gravações mais longas podem demorar mais, e o resultado depende do áudio original.
+
+   ![Exemplo de texto traduzido em uma gravação salva no Damas para iPhone](/assets/x-translation-iphone-saved-transcript.webp "Exemplo no simulador de iPhone. Interface em inglês. A gravação salva mostra um exemplo de texto traduzido.")
 
 ## Reutilize a transcrição para outros idiomas
 
