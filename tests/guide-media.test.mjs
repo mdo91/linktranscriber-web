@@ -111,6 +111,61 @@ test('unknown, external, ambiguous and empty-alt image references cannot reach g
   `], {cwd:process.cwd(),stdio:'pipe'});
 });
 
+test('Instagram walkthroughs serve the supplied responsive AVIF with WebP social metadata at both deployment bases', async () => {
+  for (const width of [630, 960]) {
+    for (const format of ['avif', 'webp']) {
+      const metadata = await sharp(await readFile(`public/assets/screen-transcript-${width}.${format}`)).metadata();
+      assert.equal(metadata.width, width);
+      assert.equal(metadata.height, Math.round(width * 2622 / 1206));
+    }
+  }
+  for (const base of ['/', '/linktranscriber-web/']) {
+    execFileSync(process.execPath, ['--import', 'tsx', '--input-type=module', '-e', `
+      import assert from 'node:assert/strict';
+      import {load} from 'cheerio';
+      import {loadPosts} from './src/posts.ts';
+      import {article} from './src/render.ts';
+      import {locales,origin,sitePath,texts} from './src/site.ts';
+      const posts=loadPosts(),guides=posts.filter(post=>post.translationKey==='transcribe-instagram-reel');
+      assert.deepEqual(guides.map(post=>post.locale).sort(),[...locales].sort());
+      assert.equal(new Set(guides.map(post=>post.title)).size,11);
+      assert.equal(new Set(guides.map(post=>post.description)).size,11);
+      for(const guide of guides){
+        const $=load(article(guide,posts)),picture=$('.prose picture'),image=picture.find('img');
+        const route='/assets/screen-transcript-960.webp';
+        assert.equal(picture.length,1);
+        assert.equal(image.attr('src'),sitePath(route));
+        assert.equal(picture.find('source[type="image/avif"]').attr('srcset'),
+          [630,960].map(width=>sitePath('/assets/screen-transcript-'+width+'.avif')+' '+width+'w').join(', '));
+        assert.equal(image.attr('srcset'),
+          [630,960].map(width=>sitePath('/assets/screen-transcript-'+width+'.webp')+' '+width+'w').join(', '));
+        assert.equal(image.attr('sizes'),picture.find('source').attr('sizes'));
+        assert.equal(image.attr('width'),'960');assert.equal(image.attr('height'),'2087');
+        assert.equal(image.attr('loading'),'lazy');assert.equal(image.attr('decoding'),'async');
+        assert.ok(image.attr('alt').length>15);
+        assert.ok($('.guide-figure-portrait figcaption').text().length>40);
+        assert.equal($('h1').length,1);
+        assert.equal($('.prose ol > li').length,7);
+        assert.equal($('.prose h3').length,4);
+        assert.equal($('html').attr('lang'),texts[guide.locale].htmlLang);
+        assert.equal($('link[rel="alternate"][hreflang]').length,12);
+        assert.equal($('link[hreflang="x-default"]').attr('href'),origin+'/guides/transcribe-instagram-reel/');
+        const schema=JSON.parse($('script[type="application/ld+json"]').text())['@graph'];
+        assert.equal(schema.find(row=>row['@type']==='BlogPosting').image,origin+route);
+        assert.equal($('meta[property="og:image"]').attr('content'),origin+route);
+        assert.equal($('meta[name="twitter:image"]').attr('content'),origin+route);
+        assert.ok(schema.some(row=>row['@type']==='BreadcrumbList'));
+        assert.ok(!schema.some(row=>['HowTo','FAQPage'].includes(row['@type'])));
+        assert.ok($('.prose a[data-download]').length>0);
+        const localePrefix=guide.locale==='en'?'':'/'+guide.locale;
+        for(const related of guide.related){
+          assert.ok($('.prose a').toArray().some(link=>$(link).attr('href')===sitePath(localePrefix+'/guides/'+related+'/')));
+        }
+      }
+    `], {cwd:process.cwd(),stdio:'pipe',env:{...process.env,BASE_PATH:base}});
+  }
+});
+
 test('the X translation guide places both reviewed simulator captures at their localized steps', async () => {
   const catalog = JSON.parse(await readFile('src/content/guide-media-iphone-simulator.json', 'utf8'));
   assert.deepEqual(catalog.assets.map(({ id }) => id), ['language-picker', 'saved-transcript']);
