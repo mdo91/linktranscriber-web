@@ -10,7 +10,7 @@ primaryQuery: "Bagaimana membaca terjemahan pertuturan video YouTube apabila sar
 topics: ["Terjemahan video"]
 sources: [{"title":"Damas di App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["translate-social-video-iphone","youtube-missing-transcript","transcript-translation-meaning-check"]
-translationKey: "terjemah-video-tanpa-sari-kata"
+translationKey: "translate-video-without-subtitles"
 ---
 
 Jika sari kata video YouTube tidak ditemui, anda boleh mencuba Damas untuk membaca terjemahan teks daripada pertuturan yang boleh didengar dalam rakaman awam yang disokong. Jangan anggap ketiadaan sari kata membuktikan sebabnya atau menjamin permintaan berjaya. Semak maksud penting dengan pertuturan asal.

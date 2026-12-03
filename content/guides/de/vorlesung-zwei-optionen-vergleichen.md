@@ -10,7 +10,7 @@ primaryQuery: "Wie kann ich zwei Optionen einer Videovorlesung zusammenfassen?"
 topics: ["Videozusammenfassungen"]
 sources: [{"title":"Damas im App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","product-demo-requirements","share-checked-video-notes"]
-translationKey: "vorlesung-zwei-optionen-vergleichen"
+translationKey: "summarize-video-alternatives"
 ---
 
 Um den Vergleich zweier Optionen in einer Videovorlesung zusammenzufassen, erstellen Sie eine integrierte Damas-Zusammenfassung und prüfen anschließend für jedes genannte Kriterium, was über beide Optionen gesagt wird. Bewahren Sie Bedingungen und nicht verglichene Punkte; ein pauschaler Sieger folgt nicht automatisch aus einzelnen Vorteilen.

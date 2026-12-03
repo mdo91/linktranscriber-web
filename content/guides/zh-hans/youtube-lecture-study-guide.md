@@ -10,7 +10,7 @@ primaryQuery: "YouTube讲座生成学习指南"
 topics: ["视频学习指南"]
 sources: [{"title":"App Store 中的 Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","lecture-definition-boundaries","transcribe-social-video-link-iphone"]
-translationKey: "youtube-lecture-study-guide-zh-hans"
+translationKey: "youtube-lecture-study-guide"
 ---
 
 要把 YouTube 讲座做成学习指南，可以先用 Damas 转写符合条件的公开视频，再选择应用内的学习指南。把自己的学习目标写入背景，对照原视频检查答案，然后根据解释不清的地方决定下一步复习什么。

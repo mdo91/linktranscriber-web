@@ -10,7 +10,7 @@ primaryQuery: "유튜브 영상 요약"
 topics: ["영상 요약과 정정"]
 sources: [{"title": "App Store의 Damas", "url": "https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone", "narrated-event-timeline", "share-checked-video-notes"]
-translationKey: "summarize-video-explicit-corrections-ko"
+translationKey: "summarize-video-corrections"
 ---
 
 유튜브 영상에서 발표자가 고친 내용을 요약하려면 Damas Insight Studio의 짧은 요약을 만든 뒤, 원본이 이전 발언을 명시적으로 바꾼 항목만 반영하세요. 정정된 내용과 그대로 유지되는 조건을 함께 쓰고, 뒤에 나왔다는 이유만으로 다른 설명까지 덮어쓰지 않습니다.

@@ -10,7 +10,7 @@ primaryQuery: "vidéo en cartes de révision"
 topics: ["Cartes de révision vidéo"]
 sources: [{"title":"Damas sur l’App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["lecture-study-notes","lecture-definition-boundaries","transcribe-social-video-link-iphone"]
-translationKey: "cartes-revision-video"
+translationKey: "flashcards-without-video-context"
 ---
 
 Pour créer des cartes de révision à partir d’une vidéo, obtenez sa transcription dans Damas, puis choisissez les cartes question-réponse intégrées et précisez la notion à étudier. Vérifiez chaque réponse dans la source et reformulez les questions qui ne sont compréhensibles qu’avec le contexte de la vidéo.

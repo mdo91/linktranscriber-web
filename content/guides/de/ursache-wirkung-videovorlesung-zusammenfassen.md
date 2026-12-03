@@ -10,7 +10,7 @@ primaryQuery: "Wie kann ich eine Ursache-Wirkungs-Erklärung aus einer Videovorl
 topics: ["Videozusammenfassungen"]
 sources: [{"title":"Damas im App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","lecture-argument-map","summarize-experiment-prediction-results"]
-translationKey: "ursache-wirkung-videovorlesung-zusammenfassen"
+translationKey: "summarize-video-causal-claims"
 ---
 
 Um eine Ursache-Wirkungs-Erklärung aus einer Videovorlesung zusammenzufassen, erstellen Sie in Damas eine gezielte Zusammenfassung und prüfen danach, was tatsächlich beobachtet wurde, welche Ursache die vortragende Person vorschlägt und welche Einschränkungen sie nennt. Eine zeitliche Abfolge allein beweist noch keine Ursache.

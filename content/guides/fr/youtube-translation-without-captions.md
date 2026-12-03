@@ -10,7 +10,7 @@ primaryQuery: "traduire une video youtube sans sous titre"
 topics: ["Traduction sans sous-titres disponibles"]
 sources: [{"title":"Damas sur l’App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["translate-social-video-iphone","transcript-translation-meaning-check","instagram-speech-caption-check"]
-translationKey: "youtube-translation-without-captions"
+translationKey: "translate-video-without-subtitles"
 ---
 
 Pour tenter de traduire la parole d’une vidéo YouTube sans sous-titres disponibles, vérifiez d’abord que la vidéo est accessible et contient une voix audible. Si son lien public est compatible, que la vidéo dure au maximum 90 minutes et que vous avez l’autorisation de la traiter, vous pouvez essayer le parcours de traduction en texte de Damas. L’absence de sous-titres sur YouTube ne prouve ni la cause d’un éventuel échec dans Damas, ni la réussite future de la demande. Le résultat recherché ici est un texte à lire et à vérifier.

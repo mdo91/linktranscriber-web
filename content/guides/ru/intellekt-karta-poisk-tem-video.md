@@ -10,7 +10,7 @@ primaryQuery: "видео в интеллект карту"
 topics: ["Интеллект-карты видео"]
 sources: [{"title":"Damas в App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["lecture-argument-map","transcribe-social-video-link-iphone","summarize-video-transcript-iphone"]
-translationKey: "intellekt-karta-poisk-tem-video"
+translationKey: "video-topic-navigation"
 ---
 
 Чтобы создать интеллект-карту видео для повторного поиска тем, расшифруйте поддерживаемую ссылку в Damas и выберите встроенную редактируемую интеллект-карту. Объедините повторяющиеся объяснения под общими вопросами, а проверенные фрагменты сохраните в собственной сопроводительной заметке.

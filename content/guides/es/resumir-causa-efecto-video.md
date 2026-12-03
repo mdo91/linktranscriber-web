@@ -10,7 +10,7 @@ primaryQuery: "¿Cómo resumir una explicación de causa y efecto en una clase e
 topics: ["Resúmenes de vídeo"]
 sources: [{"title":"Damas en el App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","lecture-argument-map","summarize-experiment-prediction-results"]
-translationKey: "resumir-causa-efecto-video"
+translationKey: "summarize-video-causal-claims"
 ---
 
 Para resumir una explicación de causa y efecto, crea un resumen centrado en esa relación en Insight Studio y contrasta en el vídeo qué se observó, qué causa se propuso y qué apoyo se presentó. Conserva las alternativas y la incertidumbre: que dos hechos ocurran seguidos no demuestra que uno cause el otro.

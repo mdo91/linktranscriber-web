@@ -10,7 +10,7 @@ primaryQuery: "Como resumir um vídeo quando a pessoa corrige uma afirmação an
 topics: ["Resumos de vídeo"]
 sources: [{"title":"Damas na App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","interview-theme-matrix","verify-interview-quotes"]
-translationKey: "resumir-correcao-video"
+translationKey: "summarize-video-corrections"
 ---
 
 Para resumir um vídeo em que a pessoa corrige uma afirmação anterior, crie um resumo focado no Insight Studio e confira na gravação qual trecho foi explicitamente corrigido, o que o substitui e quais informações continuam válidas. Relatar uma correção não comprova, por si só, que a nova afirmação seja verdadeira.

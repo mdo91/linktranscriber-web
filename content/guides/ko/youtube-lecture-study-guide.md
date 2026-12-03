@@ -10,7 +10,7 @@ primaryQuery: "유튜브 강의 학습 가이드 만들기"
 topics: ["영상 학습 가이드"]
 sources: [{"title":"App Store의 Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","lecture-definition-boundaries","transcribe-social-video-link-iphone"]
-translationKey: "youtube-lecture-study-guide-ko"
+translationKey: "youtube-lecture-study-guide"
 ---
 
 유튜브 강의로 학습 가이드를 만들려면 지원되는 공개 영상을 Damas에서 받아쓴 뒤 앱의 학습 가이드를 선택하세요. 이해하고 싶은 내용을 맥락으로 지정하고, 생성된 답을 원본과 대조한 다음 설명하기 어려웠던 부분을 다시 공부할 수 있습니다.

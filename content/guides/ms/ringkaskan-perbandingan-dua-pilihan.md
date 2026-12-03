@@ -10,7 +10,7 @@ primaryQuery: "Bagaimana meringkaskan perbandingan dua pilihan dalam kuliah vide
 topics: ["Ringkasan video"]
 sources: [{"title":"Damas di App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","product-demo-requirements","share-checked-video-notes"]
-translationKey: "ringkaskan-perbandingan-dua-pilihan"
+translationKey: "summarize-video-alternatives"
 ---
 
 Untuk meringkaskan perbandingan dua pilihan dalam kuliah video, buat ringkasan terbina dalam Damas dan semak apa yang dikatakan tentang setiap pilihan bagi setiap kriteria. Kekalkan syarat dan perkara yang tidak dibandingkan; satu kelebihan tidak dengan sendirinya menentukan pemenang keseluruhan.

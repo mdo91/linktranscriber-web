@@ -10,7 +10,7 @@ primaryQuery: "карточки для учёбы из видео"
 topics: ["Учёба по видео"]
 sources: [{"title":"Damas в App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["uchebnoe-rukovodstvo-lekciya-youtube","lecture-definition-boundaries","transcribe-social-video-link-iphone"]
-translationKey: "kartochki-video-bez-konteksta"
+translationKey: "flashcards-without-video-context"
 ---
 
 Чтобы сделать карточки для учёбы по видео, расшифруйте поддерживаемую ссылку в Damas и выберите карточки «вопрос — ответ» в Insight Studio. Перед повторением проверьте, понятен ли каждый вопрос без лекции и сохранены ли в ответе условия из источника.

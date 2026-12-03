@@ -10,7 +10,7 @@ primaryQuery: "Como resumir em ordem os acontecimentos narrados em uma aula em v
 topics: ["Resumos de vídeo"]
 sources: [{"title":"Damas na App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","share-checked-video-notes","verify-interview-quotes"]
-translationKey: "resumir-ordem-eventos-aula"
+translationKey: "summarize-video-event-chronology"
 ---
 
 Para resumir os acontecimentos de uma aula em ordem, prepare uma transcrição e um resumo integrado no Damas e depois organize manualmente as relações de tempo que a fonte realmente informa. A sequência em que a pessoa conta a história pode ser diferente da sequência dos acontecimentos. Guarde os trechos de apoio e deixe abertas as relações que não puder confirmar.

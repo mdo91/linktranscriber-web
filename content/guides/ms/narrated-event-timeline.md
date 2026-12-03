@@ -10,7 +10,7 @@ primaryQuery: "Bagaimana meringkaskan video YouTube mengikut urutan kejadian apa
 topics: ["Ringkasan mengikut urutan kejadian"]
 sources: [{"title":"Damas di App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","verify-interview-quotes","x-summary-post-context"]
-translationKey: "narrated-event-timeline"
+translationKey: "summarize-video-event-chronology"
 ---
 
 Untuk meringkaskan video YouTube mengikut urutan kejadian, sediakan transkrip dan ringkasan terbina dalam Damas, kemudian bina rekod bagi setiap kejadian secara manual. Asingkan susunan disebut dalam rakaman daripada masa kejadian yang diterangkan. Sambungkan hanya hubungan masa yang disokong sumber dan biarkan kejadian tanpa tarikh atau kedudukan yang jelas sebagai belum ditentukan.

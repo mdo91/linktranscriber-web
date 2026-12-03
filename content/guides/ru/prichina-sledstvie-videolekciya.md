@@ -10,7 +10,7 @@ primaryQuery: "Как кратко изложить объяснение при�
 topics: ["Краткое содержание видео"]
 sources: [{"title":"Damas в App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","summarize-experiment-prediction-results","lecture-argument-map"]
-translationKey: "prichina-sledstvie-videolekciya"
+translationKey: "summarize-video-causal-claims"
 ---
 
 Чтобы кратко изложить причинное объяснение из видеолекции, создайте резюме в Insight Studio и проверьте, что именно наблюдали, какую причину предложил лектор и чем он её обосновал. Сохраните оговорки: событие, произошедшее раньше другого, само по себе не доказывает причину.

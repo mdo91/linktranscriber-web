@@ -10,7 +10,7 @@ primaryQuery: "강의 영상에서 남겨진 질문을 어떻게 요약하나요
 topics: ["영상 요약"]
 sources: [{"title":"App Store의 Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","webinar-questions-answers","lecture-argument-map"]
-translationKey: "lecture-open-questions-summary"
+translationKey: "summarize-lecture-open-questions"
 ---
 
 강의 영상에서 남겨진 질문을 요약하려면 Damas의 요약에 미해결 질문을 중심으로 정리할 맥락을 지정하고, 결과의 질문과 가능한 설명, 제안된 검증을 원본 영상과 대조하세요. 가능성을 확정된 결론으로 바꾸지 말고 강의에서 답을 제시하지 않았다면 그 상태를 남깁니다.

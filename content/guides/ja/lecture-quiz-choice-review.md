@@ -10,7 +10,7 @@ primaryQuery: "講義動画 クイズ 選択肢 根拠"
 topics: ["動画で学ぶ"]
 sources: [{"title":"App StoreのDamas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["youtube-lecture-study-guide","lecture-definition-boundaries","transcribe-social-video-link-iphone"]
-translationKey: "lecture-quiz-choice-review"
+translationKey: "lecture-quiz-answer-choices"
 ---
 
 講義動画から作ったクイズの選択肢を見直すには、DamasのInsight Studioでクイズを作って回答し、解説と各選択肢の条件を元の講義と照合します。自分の理解違いと、問題に必要な情報がない場合を分けると、次に何を復習するか決めやすくなります。

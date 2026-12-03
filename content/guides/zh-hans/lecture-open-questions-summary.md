@@ -10,7 +10,7 @@ primaryQuery: "怎样总结讲座视频中尚未解决的问题？"
 topics: ["视频摘要"]
 sources: [{"title":"App Store 上的 Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","video-topic-navigation","lecture-argument-map"]
-translationKey: "lecture-open-questions-summary"
+translationKey: "summarize-lecture-open-questions"
 ---
 
 总结讲座视频中尚未解决的问题时，可以在 Damas 创建聚焦开放问题的摘要，再对照原视频核查每个问题、可能的解释和建议的调查。不要把可能性写成已经确定的答案；如果讲座没有解决问题，应保留这一状态。

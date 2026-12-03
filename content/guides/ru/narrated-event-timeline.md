@@ -10,7 +10,7 @@ primaryQuery: "Как кратко изложить видео YouTube по по
 topics: ["Хронология и краткое изложение видео"]
 sources: [{"title":"Damas в App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","verify-interview-quotes","x-summary-post-context"]
-translationKey: "narrated-event-timeline"
+translationKey: "summarize-video-event-chronology"
 ---
 
 Чтобы кратко изложить видео YouTube по порядку событий, подготовьте расшифровку и встроенное резюме в Damas, затем вручную составьте записи о событиях. Отдельно укажите порядок упоминания и время, к которому источник относит событие. Соединяйте только подтверждённые отношения «до» и «после». Событие с неизвестным местом в последовательности оставьте отдельно.

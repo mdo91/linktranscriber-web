@@ -10,7 +10,7 @@ primaryQuery: "youtube dersinden çalışma rehberi"
 topics: ["Videodan çalışma rehberi"]
 sources: [{"title":"App Store’da Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","lecture-definition-boundaries","transcribe-social-video-link-iphone"]
-translationKey: "youtube-ders-calisma-rehberi"
+translationKey: "youtube-lecture-study-guide"
 ---
 
 YouTube dersinden çalışma rehberi hazırlamak için uygun herkese açık videoyu Damas’ta yazıya çevirip uygulama içindeki çalışma rehberini seçin. Öğrenme amacınızı bağlam olarak belirtin, yanıtları kayıtla karşılaştırın ve açıklamakta zorlandığınız bölümü sonraki tekrarınız için seçin.

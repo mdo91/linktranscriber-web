@@ -10,7 +10,7 @@ primaryQuery: "¿Cómo resumir una clase en vídeo cuando quien enseña corrige 
 topics: ["Resúmenes de clases"]
 sources: [{"title":"Damas en el App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","resumir-orden-acontecimientos-video","interview-theme-matrix"]
-translationKey: "resumir-correcciones-clase-video"
+translationKey: "summarize-video-corrections"
 ---
 
 Para resumir una clase en vídeo cuando quien enseña corrige una explicación anterior, crea un resumen integrado en Damas y comprueba en la grabación qué afirmación se rectifica y hasta dónde llega el cambio. Redacta con la formulación corregida, conserva las condiciones que siguen vigentes y deja pendiente cualquier discrepancia que la fuente no aclare.

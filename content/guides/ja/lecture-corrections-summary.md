@@ -10,7 +10,7 @@ primaryQuery: "講義動画で訂正された説明を要約する"
 topics: ["講義の訂正と要約"]
 sources: [{"title": "App StoreのDamas", "url": "https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone", "narrated-event-timeline", "share-checked-video-notes"]
-translationKey: "lecture-corrections-summary-ja"
+translationKey: "summarize-video-corrections"
 ---
 
 講義動画で訂正された説明を要約するには、DamasのInsight Studioで訂正に焦点を当てた短い要約を作り、訂正前後の発言と適用範囲を元動画で照合します。訂正された部分だけを置き換え、変わらない条件を残してください。講義内での最終的な説明と、そこに至る訂正の経緯を書き分けると、復習時に古い説明を混ぜずに読めます。

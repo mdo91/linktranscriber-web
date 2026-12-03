@@ -10,7 +10,7 @@ primaryQuery: "Anlatıcının önceki sözünü düzelttiği bir videoyu nasıl 
 topics: ["Video özetleri"]
 sources: [{"title":"App Store’da Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","interview-theme-matrix","verify-interview-quotes"]
-translationKey: "video-anlatici-duzeltmesi-ozeti"
+translationKey: "summarize-video-corrections"
 ---
 
 Anlatıcının önceki sözünü düzelttiği bir videoyu özetlemek için Insight Studio’da düzeltmeye odaklanan bir özet oluşturun; ardından kayıttan ilk ifadeyi, açık düzeltmeyi ve değişikliğin kapsamını kontrol edin. Geri alınmayan koşulları koruyun; düzeltmeyi doğru aktarmak yeni iddianın doğruluğunu bağımsız olarak kanıtlamaz.

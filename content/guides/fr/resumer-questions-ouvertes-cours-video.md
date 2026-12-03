@@ -10,7 +10,7 @@ primaryQuery: "Comment résumer les questions ouvertes dans un cours vidéo ?"
 topics: ["Résumés vidéo"]
 sources: [{"title":"Damas sur l’App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","webinar-questions-answers","lecture-argument-map"]
-translationKey: "resumer-questions-ouvertes-cours-video"
+translationKey: "summarize-lecture-open-questions"
 ---
 
 Pour résumer les questions ouvertes d’un cours vidéo, créez un résumé Damas centré sur les interrogations de la personne qui enseigne, puis vérifiez dans l’enregistrement chaque question, explication possible et essai proposé. Une piste n’est pas une réponse établie : gardez le point ouvert si le cours ne le résout pas.

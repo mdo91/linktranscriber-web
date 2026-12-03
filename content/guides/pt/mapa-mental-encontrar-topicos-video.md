@@ -10,7 +10,7 @@ primaryQuery: "transformar vídeo em mapa mental"
 topics: ["Mapas mentais de vídeos"]
 sources: [{"title":"Damas na App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["lecture-argument-map","transcribe-social-video-link-iphone","summarize-video-transcript-iphone"]
-translationKey: "mapa-mental-encontrar-topicos-video"
+translationKey: "video-topic-navigation"
 ---
 
 Para criar um mapa mental de vídeo que ajude a reencontrar assuntos, transcreva um link compatível no Damas e escolha o mapa mental editável integrado. Organize explicações recorrentes sob perguntas comuns e guarde os trechos conferidos em uma nota de apoio feita por você.

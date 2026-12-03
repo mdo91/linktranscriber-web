@@ -10,7 +10,7 @@ primaryQuery: "YouTube講義から学習ガイドを作成"
 topics: ["動画の学習ガイド"]
 sources: [{"title":"App StoreのDamas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","lecture-definition-boundaries","transcribe-social-video-link-iphone"]
-translationKey: "youtube-lecture-study-guide-ja"
+translationKey: "youtube-lecture-study-guide"
 ---
 
 YouTube講義から学習ガイドを作るには、対応する公開動画をDamasで文字起こしし、アプリ内の学習ガイドを選びます。理解したい内容を背景情報として指定し、回答を元動画と照合して、説明できなかった箇所を次の復習に使いましょう。

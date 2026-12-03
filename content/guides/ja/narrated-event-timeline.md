@@ -10,7 +10,7 @@ primaryQuery: "過去と現在を行き来するYouTube動画を、出来事の�
 topics: ["出来事の順序と動画要約"]
 sources: [{"title":"App StoreのDamas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","verify-interview-quotes","x-summary-post-context"]
-translationKey: "narrated-event-timeline"
+translationKey: "summarize-video-event-chronology"
 ---
 
 過去と現在を行き来するYouTube動画を出来事の順番で要約するには、Damasの文字起こしとアプリ内要約を用意し、出来事ごとの記録を自分で作ります。動画で紹介された順番と、出来事が起きたと説明された時間を分けてください。元の説明が裏付ける前後関係だけをつなぎ、位置が不明な出来事は無理に並べません。

@@ -10,7 +10,7 @@ primaryQuery: "videodan zihin haritası oluşturma"
 topics: ["Video zihin haritaları"]
 sources: [{"title":"App Store’da Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["lecture-argument-map","transcribe-social-video-link-iphone","summarize-video-transcript-iphone"]
-translationKey: "video-konu-zihin-haritasi"
+translationKey: "video-topic-navigation"
 ---
 
 Videodaki konuları yeniden bulmak için desteklenen bağlantıyı Damas’ta yazıya çevirin ve uygulamanın düzenlenebilir zihin haritasını seçin. Tekrarlanan açıklamaları ortak sorular altında toplayın; kontrol ettiğiniz kaynak bölümlerini kendi yardımcı notunuzda saklayın.

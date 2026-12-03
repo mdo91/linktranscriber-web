@@ -10,7 +10,7 @@ primaryQuery: "video in mindmap umwandeln"
 topics: ["Mindmaps aus Videos"]
 sources: [{"title":"Damas im App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["lecture-argument-map","transcribe-social-video-link-iphone","summarize-video-transcript-iphone"]
-translationKey: "video-themen-mindmap"
+translationKey: "video-topic-navigation"
 ---
 
 Um eine Video-Mindmap zum Wiederfinden von Themen zu erstellen, transkribieren Sie einen geeigneten Link in Damas und wählen die integrierte bearbeitbare Mindmap. Ordnen Sie wiederkehrende Erklärungen unter gemeinsamen Fragen und halten Sie die geprüften Quellenstellen in einer eigenen Begleitnotiz fest.

@@ -10,7 +10,7 @@ primaryQuery: "videodan bilgi kartları oluşturma"
 topics: ["Videoyla çalışma"]
 sources: [{"title":"App Store’da Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["youtube-ders-calisma-rehberi", "lecture-definition-boundaries", "transcribe-social-video-link-iphone"]
-translationKey: "video-bilgi-karti-baglam"
+translationKey: "flashcards-without-video-context"
 ---
 
 Videodan bilgi kartları oluşturmak için desteklenen bağlantıyı Damas’ta yazıya çevirip Insight Studio’da soru-cevap kartlarını seçin. Tekrara başlamadan önce her sorunun tek başına anlaşılmasını ve yanıtın kaynaktaki koşulları korumasını kontrol edin.

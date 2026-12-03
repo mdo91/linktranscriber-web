@@ -10,7 +10,7 @@ primaryQuery: "guia de estudo de aula do youtube"
 topics: ["Guias de estudo em vídeo"]
 sources: [{"title":"Damas na App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","lecture-definition-boundaries","transcribe-social-video-link-iphone"]
-translationKey: "guia-estudo-aula-youtube"
+translationKey: "youtube-lecture-study-guide"
 ---
 
 Para criar um guia de estudo de uma aula do YouTube, transcreva um vídeo público compatível no Damas e escolha o guia de estudo integrado. Informe o que deseja aprender como contexto, confira as respostas na gravação e use suas dificuldades para escolher o próximo trecho a revisar.

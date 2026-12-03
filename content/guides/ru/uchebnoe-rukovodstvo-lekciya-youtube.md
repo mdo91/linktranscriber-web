@@ -10,7 +10,7 @@ primaryQuery: "учебное руководство из лекции youtube"
 topics: ["Учебные руководства по видео"]
 sources: [{"title":"Damas в App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","lecture-definition-boundaries","transcribe-social-video-link-iphone"]
-translationKey: "uchebnoe-rukovodstvo-lekciya-youtube"
+translationKey: "youtube-lecture-study-guide"
 ---
 
 Чтобы составить учебное руководство по лекции YouTube, расшифруйте подходящую публичную запись в Damas и выберите встроенное учебное руководство. Укажите учебную цель как контекст, сверьте ответы с записью и используйте затруднения, чтобы выбрать материал для следующего повторения.
