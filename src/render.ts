@@ -15,7 +15,14 @@ const download = (locale: Locale, placement: string, slug = '') => link(campaign
 class GuideRenderer extends Renderer {
   image(token: Tokens.Image) {
     const size = reviewedGuideImage(token);
-    const image = super.image(token).replace(/^<img /, `<img width="${size.width}" height="${size.height}" loading="lazy" decoding="async" `);
+    let image = super.image(token).replace(/^<img /, `<img width="${size.width}" height="${size.height}" loading="lazy" decoding="async" `);
+    if (token.href === product.insightStudio.screenshots.iphoneTranscript.file.replace(/^public/, '')) {
+      // Reuse the reviewed transcript's existing derivatives. Keep WebP as the
+      // canonical image for article/social metadata and offer AVIF in the page.
+      const sizes = '(max-width: 440px) calc(100vw - 40px), 380px';
+      const sources = (format: string) => [630, 960].map(width => `${asset(`screen-transcript-${width}.${format}`)} ${width}w`).join(', ');
+      image = `<picture><source type="image/avif" srcset="${sources('avif')}" sizes="${sizes}">${image.replace(/^<img /, `<img srcset="${sources('webp')}" sizes="${sizes}" `)}</picture>`;
+    }
     if (!token.title) return image;
     const figureClass = size.height > size.width ? 'guide-figure guide-figure-portrait' : 'guide-figure';
     return `<figure class="${figureClass}">${image}<figcaption>${e(token.title)}</figcaption></figure>`;
