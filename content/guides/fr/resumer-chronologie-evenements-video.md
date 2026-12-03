@@ -10,7 +10,7 @@ primaryQuery: "Comment résumer dans l’ordre les événements racontés dans u
 topics: ["Résumés vidéo"]
 sources: [{"title":"Damas sur l’App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","share-checked-video-notes","verify-interview-quotes"]
-translationKey: "summarize-video-event-chronology"
+translationKey: "narrated-event-timeline"
 ---
 
 Pour résumer les événements dans leur ordre, préparez une transcription et un résumé intégré dans Damas, puis relevez manuellement les liens temporels réellement exprimés. L’ordre du récit peut différer de celui des faits racontés : conservez les passages justificatifs et laissez les relations incertaines ouvertes.

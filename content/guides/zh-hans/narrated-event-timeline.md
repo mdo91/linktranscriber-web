@@ -10,7 +10,7 @@ primaryQuery: "怎样按事件顺序总结一段在过去与现在之间跳转�
 topics: ["视频总结与事件顺序"]
 sources: [{"title":"App Store 上的 Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","verify-interview-quotes","x-summary-post-context"]
-translationKey: "summarize-video-event-chronology"
+translationKey: "narrated-event-timeline"
 ---
 
 要按事件顺序总结一段在过去与现在之间跳转的 YouTube 视频，先在 Damas 准备文字稿与应用内摘要，再手动建立事件记录。把视频中的提及顺序与来源所述的事件时间分开，只连接原文支持的先后关系。无法确定位置的事件单独保留，不为凑齐时间线补写日期。

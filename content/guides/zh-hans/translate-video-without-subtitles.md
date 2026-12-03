@@ -10,7 +10,7 @@ primaryQuery: "找不到 YouTube 视频字幕时，怎样把语音翻译成文�
 topics: ["视频翻译"]
 sources: [{"title":"App Store 上的 Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["translate-social-video-iphone","transcript-translation-meaning-check","instagram-speech-caption-check"]
-translationKey: "translate-video-without-subtitles"
+translationKey: "youtube-translation-without-captions"
 ---
 
 找不到 YouTube 视频字幕时，如果受支持的公开录播中有可听见的发言，可以尝试用 Damas 把语音翻译成另一种语言的文字来读。字幕未找到并不能说明其缺失原因，也不能保证处理成功；重要含义仍需对照原始发言核查。

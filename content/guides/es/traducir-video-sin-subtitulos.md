@@ -10,7 +10,7 @@ primaryQuery: "traducir videos youtube sin subtitulos"
 topics: ["Traducción de vídeo"]
 sources: [{"title":"Damas en el App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["translate-social-video-iphone","youtube-missing-transcript","transcript-translation-meaning-check"]
-translationKey: "translate-video-without-subtitles"
+translationKey: "youtube-translation-without-captions"
 ---
 
 Si no encuentras subtítulos de un vídeo de YouTube, puedes probar Damas para leer la voz audible de una grabación pública compatible como texto traducido. La ausencia de subtítulos no explica su causa ni garantiza que el procesamiento funcione; comprueba los pasajes importantes con la voz original.

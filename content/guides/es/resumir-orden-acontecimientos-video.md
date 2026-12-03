@@ -10,7 +10,7 @@ primaryQuery: "¿Cómo resumir un vídeo por el orden de los acontecimientos que
 topics: ["Resúmenes de vídeo"]
 sources: [{"title":"Damas en el App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","share-checked-video-notes","verify-interview-quotes"]
-translationKey: "summarize-video-event-chronology"
+translationKey: "narrated-event-timeline"
 ---
 
 Para resumir un vídeo por el orden de los acontecimientos que relata, prepara una transcripción y un resumen integrado en Damas y anota manualmente las relaciones temporales que la fuente explica. Separa el orden en que se mencionan los hechos del orden en que se dice que ocurrieron; deja sin colocar los que no tengan una relación comprobable.

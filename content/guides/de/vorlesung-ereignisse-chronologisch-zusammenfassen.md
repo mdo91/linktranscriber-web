@@ -10,7 +10,7 @@ primaryQuery: "Wie kann ich die zeitliche Reihenfolge von Ereignissen in einer V
 topics: ["Videozusammenfassungen"]
 sources: [{"title":"Damas im App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","share-checked-video-notes","verify-interview-quotes"]
-translationKey: "summarize-video-event-chronology"
+translationKey: "narrated-event-timeline"
 ---
 
 Um Ereignisse aus einer Videovorlesung zeitlich zusammenzufassen, erstellen Sie mit Damas ein Transkript und eine integrierte Zusammenfassung. Ordnen Sie danach die Ereignisse anhand ausdrücklich genannter Zeitbeziehungen selbst und bewahren Sie die Belegstellen auf. Die Reihenfolge des Vortrags muss nicht der Reihenfolge der Ereignisse entsprechen; ungeklärte Verbindungen bleiben offen.

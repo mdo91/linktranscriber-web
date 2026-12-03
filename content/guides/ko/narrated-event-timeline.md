@@ -10,7 +10,7 @@ primaryQuery: "과거와 현재를 오가는 유튜브 영상을 사건 순서�
 topics: ["사건 순서와 영상 요약"]
 sources: [{"title":"App Store의 Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","verify-interview-quotes","x-summary-post-context"]
-translationKey: "summarize-video-event-chronology"
+translationKey: "narrated-event-timeline"
 ---
 
 과거와 현재를 오가는 유튜브 영상을 사건 순서대로 요약하려면 Damas의 받아쓰기와 앱 내 요약을 준비한 뒤 사건별 기록을 직접 만드세요. 녹화에서 언급된 순서와 사건이 일어났다고 설명된 시간을 따로 적고, 원본이 뒷받침하는 앞뒤 관계만 연결합니다. 날짜나 위치를 모르는 사건은 억지로 끼워 넣지 않고 미확인으로 남깁니다.
