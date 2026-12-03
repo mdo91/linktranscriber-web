@@ -10,7 +10,7 @@ primaryQuery: "Como resumir duas opções comparadas em uma aula em vídeo?"
 topics: ["Resumos de vídeo"]
 sources: [{"title":"Damas na App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","product-demo-requirements","share-checked-video-notes"]
-translationKey: "resumir-duas-opcoes-aula"
+translationKey: "summarize-video-alternatives"
 ---
 
 Para resumir duas opções comparadas em uma aula em vídeo, crie um resumo integrado no Damas e confira o que a pessoa diz sobre cada opção em cada critério. Preserve as condições e os pontos não comparados: uma vantagem isolada não define automaticamente uma vencedora geral.

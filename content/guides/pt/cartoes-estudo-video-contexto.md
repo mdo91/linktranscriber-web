@@ -10,7 +10,7 @@ primaryQuery: "criar cartões de estudo a partir de vídeo"
 topics: ["Estudo com vídeos"]
 sources: [{"title":"Damas na App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["guia-estudo-aula-youtube","lecture-definition-boundaries","transcribe-social-video-link-iphone"]
-translationKey: "cartoes-estudo-video-contexto"
+translationKey: "flashcards-without-video-context"
 ---
 
 Para criar cartões de estudo de um vídeo, transcreva um link compatível no Damas e escolha os cartões de pergunta e resposta no Insight Studio. Antes de revisar, confira se cada pergunta faz sentido sozinha e se a resposta mantém as condições que a fonte realmente apresenta.

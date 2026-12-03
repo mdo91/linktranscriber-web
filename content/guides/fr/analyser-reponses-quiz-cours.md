@@ -10,7 +10,7 @@ primaryQuery: "analyser réponses quiz cours vidéo"
 topics: ["Étudier avec une vidéo"]
 sources: [{"title":"Damas sur l’App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["lecture-study-notes","cartes-revision-video","transcribe-social-video-link-iphone"]
-translationKey: "analyser-reponses-quiz-cours"
+translationKey: "lecture-quiz-answer-choices"
 ---
 
 Pour comprendre une réponse à un quiz tiré d’un cours vidéo, créez le quiz dans Insight Studio, répondez puis confrontez son explication au passage original. Distinguez une notion que vous avez mal comprise d’une question qui manque d’information : les deux appellent une suite différente.

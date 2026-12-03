@@ -10,7 +10,7 @@ primaryQuery: "lernleitfaden aus youtube vorlesung"
 topics: ["Lernleitfäden aus Videos"]
 sources: [{"title":"Damas im App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","lecture-definition-boundaries","transcribe-social-video-link-iphone"]
-translationKey: "youtube-vorlesung-lernleitfaden"
+translationKey: "youtube-lecture-study-guide"
 ---
 
 Für einen Lernleitfaden aus einer YouTube-Vorlesung transkribieren Sie einen geeigneten öffentlichen Link in Damas und wählen den integrierten Lernleitfaden. Geben Sie Ihr Lernziel als Kontext an, prüfen Sie Antworten an der Aufnahme und nutzen Sie offene Fragen, um die nächste Wiederholung auszuwählen.

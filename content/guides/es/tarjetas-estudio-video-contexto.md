@@ -10,7 +10,7 @@ primaryQuery: "crear tarjetas de estudio de un vídeo"
 topics: ["Estudiar con vídeos"]
 sources: [{"title":"Damas en el App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["guia-estudio-clase-youtube","lecture-definition-boundaries","transcribe-social-video-link-iphone"]
-translationKey: "tarjetas-estudio-video-contexto"
+translationKey: "flashcards-without-video-context"
 ---
 
 Para crear tarjetas de estudio de un vídeo, transcribe un enlace compatible en Damas y elige las tarjetas de pregunta y respuesta de Insight Studio. Antes de repasar, comprueba que cada pregunta se entienda por sí sola y que la respuesta conserve las condiciones que realmente presenta la fuente.

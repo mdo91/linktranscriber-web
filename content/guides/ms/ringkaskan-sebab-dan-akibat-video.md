@@ -10,7 +10,7 @@ primaryQuery: "Bagaimana meringkaskan penerangan sebab dan akibat dalam kuliah v
 topics: ["Ringkasan video"]
 sources: [{"title":"Damas di App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","lecture-argument-map","summarize-experiment-prediction-results"]
-translationKey: "ringkaskan-sebab-dan-akibat-video"
+translationKey: "summarize-video-causal-claims"
 ---
 
 Untuk meringkaskan penerangan sebab dan akibat dalam kuliah video, buat ringkasan berfokus dalam Insight Studio Damas, kemudian semak apa yang diperhatikan, punca yang dicadangkan dan batas yang dinyatakan oleh pensyarah. Susunan masa sahaja belum membuktikan sebab sesuatu perubahan.

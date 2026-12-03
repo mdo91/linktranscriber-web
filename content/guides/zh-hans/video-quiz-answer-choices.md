@@ -10,7 +10,7 @@ primaryQuery: "视频 文字 稿 生成 测验"
 topics: ["视频学习"]
 sources: [{"title":"App Store 上的 Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["youtube-lecture-study-guide","lecture-definition-boundaries","transcribe-social-video-link-iphone"]
-translationKey: "video-quiz-answer-choices"
+translationKey: "lecture-quiz-answer-choices"
 ---
 
 要根据视频文字稿生成测验，先在 Damas 的 Insight Studio 中选择测验，回答后阅读答案解析，再把每个重要选项和条件与原视频对照。这样可以区分自己没理解的概念与题目缺少依据的情况。

@@ -10,7 +10,7 @@ primaryQuery: "怎样总结视频中讲者对先前说法的更正？"
 topics: ["视频摘要"]
 sources: [{"title":"App Store 中的 Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","interview-theme-matrix","verify-interview-quotes"]
-translationKey: "summarize-speaker-correction"
+translationKey: "summarize-video-corrections"
 ---
 
 总结讲者更正先前说法的视频时，先在 Damas 的 Insight Studio 创建聚焦更正的摘要，再回到原视频核对原话、明确的替代表述及更正范围。保留没有被撤回的内容；准确记录更正不等于独立证明新说法正确。

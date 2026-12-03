@@ -10,7 +10,7 @@ primaryQuery: "ringkaskan pembetulan dalam kuliah youtube"
 topics: ["Pembetulan dalam ringkasan kuliah"]
 sources: [{"title": "Damas di App Store", "url": "https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone", "narrated-event-timeline", "verify-interview-quotes"]
-translationKey: "ringkaskan-pembetulan-kuliah"
+translationKey: "summarize-video-corrections"
 ---
 
 Untuk meringkaskan pembetulan dalam kuliah YouTube, buat ringkasan berfokus dalam Insight Studio Damas, kemudian padankan pembetulan dengan kenyataan awal dalam transkrip dan rakaman. Gunakan versi yang dibetulkan hanya apabila hubungannya jelas. Kekalkan bahagian yang tidak ditarik balik dan jangan memilih ayat terakhir semata-mata kerana ia disebut kemudian.

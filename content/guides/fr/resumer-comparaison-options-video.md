@@ -10,7 +10,7 @@ primaryQuery: "Comment résumer une vidéo qui compare deux options ?"
 topics: ["Résumés vidéo"]
 sources: [{"title":"Damas sur l’App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","product-demo-requirements","share-checked-video-notes"]
-translationKey: "resumer-comparaison-options-video"
+translationKey: "summarize-video-alternatives"
 ---
 
 Pour résumer une vidéo qui compare deux options, préparez une transcription et un résumé intégré dans Damas, puis relevez manuellement les critères, les résultats et leurs conditions. Gardez les points non comparés visibles : ne désignez pas de gagnant général si la source ne le fait pas.

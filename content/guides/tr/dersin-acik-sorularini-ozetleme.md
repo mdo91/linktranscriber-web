@@ -12,7 +12,7 @@ topics:
   - "Video özeti"
   - "Öğrenme"
 primaryQuery: "Bir video dersinde açık kalan soruları nasıl özetlerim?"
-translationKey: "dersin-acik-sorularini-ozetleme"
+translationKey: "summarize-lecture-open-questions"
 sources:
   - title: "App Store’da Damas"
     url: "https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"

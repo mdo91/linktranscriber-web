@@ -10,7 +10,7 @@ primaryQuery: "panduan belajar daripada kuliah youtube"
 topics: ["Panduan belajar daripada video"]
 sources: [{"title":"Damas di App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","lecture-definition-boundaries","transcribe-social-video-link-iphone"]
-translationKey: "panduan-belajar-kuliah-youtube"
+translationKey: "youtube-lecture-study-guide"
 ---
 
 Untuk membuat panduan belajar daripada kuliah YouTube, transkripsikan video awam yang disokong dalam Damas dan pilih panduan belajar terbina dalam. Nyatakan perkara yang mahu difahami sebagai konteks, semak jawapan dengan rakaman dan gunakan bahagian yang belum dapat diterangkan untuk memilih ulang kaji seterusnya.

@@ -10,7 +10,7 @@ primaryQuery: "Как перевести речь видео YouTube в текс
 topics: ["Перевод видео"]
 sources: [{"title":"Damas в App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["translate-social-video-iphone","youtube-missing-transcript","transcript-translation-meaning-check"]
-translationKey: "perevod-video-bez-subtitrov"
+translationKey: "youtube-translation-without-captions"
 ---
 
 Если субтитры видео YouTube не найдены, а в поддерживаемой публичной записи слышна речь, можно попробовать перевести её в Damas и прочитать текст на другом языке. Отсутствие субтитров не объясняет причину этого отсутствия и не гарантирует успех обработки. Важный смысл нужно сверить с исходной записью.

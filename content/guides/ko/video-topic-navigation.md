@@ -10,7 +10,7 @@ primaryQuery: "유튜브 강의 요약 주제 다시 찾기"
 topics: ["영상 요약 활용"]
 sources: [{"title":"App Store의 Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","lecture-argument-map","transcribe-social-video-link-iphone"]
-translationKey: "video-topic-navigation"
+translationKey: "video-topic-summary-index"
 ---
 
 강의 영상의 설명을 나중에 다시 찾으려면 Damas Insight Studio에서 자세한 요약을 만들고, 찾고 싶은 질문별로 확인한 원본 구절을 묶으세요. 같은 주제가 여러 번 나와도 하나의 주제에 각각의 근거를 남기면 설명을 다시 살펴볼 수 있습니다.

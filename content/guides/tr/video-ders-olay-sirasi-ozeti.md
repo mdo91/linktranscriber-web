@@ -10,7 +10,7 @@ primaryQuery: "Bir video dersinde anlatılan olayları gerçekleşme sırasına 
 topics: ["Video özetleri"]
 sources: [{"title":"App Store’da Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","share-checked-video-notes","verify-interview-quotes"]
-translationKey: "video-ders-olay-sirasi-ozeti"
+translationKey: "narrated-event-timeline"
 ---
 
 Bir video dersindeki olayları gerçekleşme sırasına göre özetlemek için Damas’ta döküm ve uygulama içi özet hazırlayın; ardından kaynakta gerçekten belirtilen zaman ilişkilerini elle sıralayın. Konuşmacının anlatım sırası olayların sırasından farklı olabilir. Dayanak bölümlerini saklayın ve doğrulanamayan ilişkileri açık bırakın.

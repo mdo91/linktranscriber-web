@@ -10,7 +10,7 @@ primaryQuery: "講義動画で残された問いを要約するには？"
 topics: ["動画の要約"]
 sources: [{"title":"App StoreのDamas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","webinar-questions-answers","lecture-argument-map"]
-translationKey: "lecture-open-questions-summary"
+translationKey: "summarize-lecture-open-questions"
 ---
 
 講義動画で残された問いを要約するには、Damasの要約に未解決の問いを中心にする背景情報を指定し、生成後に問い、考えられる説明、提案された検証を元動画で照合します。可能性を確定した結論に変えず、講義内で答えが示されなければその状態を残します。

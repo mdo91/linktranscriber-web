@@ -10,7 +10,7 @@ primaryQuery: "자막을 찾을 수 없는 유튜브 영상의 음성을 번역�
 topics: ["영상 번역"]
 sources: [{"title":"App Store의 Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["translate-social-video-iphone","youtube-missing-transcript","transcript-translation-meaning-check"]
-translationKey: "translate-video-without-subtitles"
+translationKey: "youtube-translation-without-captions"
 ---
 
 유튜브 영상에서 자막을 찾지 못해도 지원되는 공개 녹화에 들리는 말이 있다면 Damas에서 음성 번역을 시도하고 다른 언어의 텍스트로 읽을 수 있습니다. 자막이 없는 이유나 처리 성공을 단정하지 말고, 중요한 번역은 원래 발언과 대조하세요.

@@ -10,7 +10,7 @@ primaryQuery: "¿Cómo resumir las preguntas que quedaron abiertas en una clase 
 topics: ["Resúmenes de vídeo"]
 sources: [{"title":"Damas en el App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","webinar-questions-answers","lecture-argument-map"]
-translationKey: "resumir-preguntas-abiertas-clase"
+translationKey: "summarize-lecture-open-questions"
 ---
 
 Para resumir las preguntas que quedaron abiertas en una clase en vídeo, crea en Damas un resumen centrado en las cuestiones sin resolver y contrasta con la grabación cada pregunta, posible explicación e investigación propuesta. No conviertas una posibilidad en conclusión: si la clase no ofrece respuesta, conserva ese estado.

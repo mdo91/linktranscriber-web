@@ -10,7 +10,7 @@ primaryQuery: "How can I summarize the order of events described in a video?"
 topics: ["Video summaries"]
 sources: [{"title":"Damas on the App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","share-checked-video-notes","verify-interview-quotes"]
-translationKey: "summarize-video-event-chronology"
+translationKey: "narrated-event-timeline"
 ---
 
 To summarize events in the order they happened, start with a Damas transcript and built-in summary, then manually separate the speaker’s narration order from the event order they describe. Record the evidence for each sequence and leave uncertain relationships open instead of inventing dates or causes.

@@ -10,7 +10,7 @@ primaryQuery: "Wie kann ich offene Fragen einer Videovorlesung zusammenfassen?"
 topics: ["Videozusammenfassungen"]
 sources: [{"title":"Damas im App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","webinar-questions-answers","lecture-argument-map"]
-translationKey: "offene-fragen-vorlesung-zusammenfassen"
+translationKey: "summarize-lecture-open-questions"
 ---
 
 Um offene Fragen einer Videovorlesung zusammenzufassen, erstellen Sie in Damas einen Überblick mit Fokus auf die ungeklärten Fragen des Vortrags. Prüfen Sie anschließend jede Frage, mögliche Erklärung und vorgeschlagene Untersuchung an der Aufnahme. Eine Vermutung ist noch kein Ergebnis; bleibt die Frage im Vortrag unbeantwortet, halten Sie das fest.

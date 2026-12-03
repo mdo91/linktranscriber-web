@@ -10,7 +10,7 @@ primaryQuery: "criar quiz de transcrição de vídeo"
 topics: ["Quizzes e revisão de aulas"]
 sources: [{"title":"Damas na App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["guia-estudo-aula-youtube","cartoes-estudo-video-contexto","transcribe-social-video-link-iphone"]
-translationKey: "quiz-video-acerto-justificativa"
+translationKey: "video-quiz-answer-reasoning"
 ---
 
 Para criar um quiz de uma transcrição de vídeo, gere o quiz integrado no Insight Studio do Damas a partir de uma transcrição concluída. Anote sua resposta e seu motivo antes de ler a explicação e depois confira ambos na fonte: acertar por palpite não mostra, por si só, que você consegue explicar o conteúdo.

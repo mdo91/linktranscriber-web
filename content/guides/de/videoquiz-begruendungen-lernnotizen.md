@@ -10,7 +10,7 @@ primaryQuery: "lernnotizen aus videos erstellen"
 topics: ["Mit Videoquiz lernen"]
 sources: [{"title":"Damas im App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["youtube-vorlesung-lernleitfaden","karteikarten-aus-video-lernen","transcribe-social-video-link-iphone"]
-translationKey: "videoquiz-begruendungen-lernnotizen"
+translationKey: "video-quiz-answer-reasoning"
 ---
 
 Wenn Sie im Quiz richtig geraten haben, halten Sie in Ihrer Lernnotiz fest, welche Begründung noch fehlt. Erstellen Sie zum Video in Damas ein Quiz mit erklärten Antworten und notieren Sie bei der nächsten Frage Ihre Antwort samt eigenem Grund, bevor Sie die Rückmeldung lesen. Vergleichen Sie anschließend beides mit Originaltranskript und Aufnahme. Eine richtige Markierung allein weist noch kein Verständnis nach.

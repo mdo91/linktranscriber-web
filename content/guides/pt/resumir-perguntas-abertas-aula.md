@@ -10,7 +10,7 @@ primaryQuery: "Como resumir as perguntas que ficaram em aberto em uma aula em v�
 topics: ["Resumos de vídeo"]
 sources: [{"title":"Damas na App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","webinar-questions-answers","lecture-argument-map"]
-translationKey: "resumir-perguntas-abertas-aula"
+translationKey: "summarize-lecture-open-questions"
 ---
 
 Para resumir as perguntas que ficaram em aberto em uma aula em vídeo, crie no Damas um resumo focado nas questões não resolvidas e confira na gravação cada pergunta, possível explicação e investigação proposta. Não transforme uma possibilidade em conclusão: se a aula não apresentar a resposta, preserve essa situação.

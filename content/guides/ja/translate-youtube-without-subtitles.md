@@ -10,7 +10,7 @@ primaryQuery: "youtube 字幕 なし 翻訳"
 topics: ["動画翻訳"]
 sources: [{"title":"App StoreのDamas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["translate-social-video-iphone","youtube-missing-transcript","transcript-translation-meaning-check"]
-translationKey: "translate-youtube-without-subtitles"
+translationKey: "youtube-translation-without-captions"
 ---
 
 字幕が見つからないYouTube動画でも、対応する公開録画に聞き取れる音声があれば、Damasで翻訳を試し、別の言語のテキストとして読めます。字幕がない理由や処理の成功は推測せず、得られた訳文は元の発言と照合してください。

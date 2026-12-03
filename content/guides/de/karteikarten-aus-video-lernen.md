@@ -10,7 +10,7 @@ primaryQuery: "karteikarten aus video erstellen"
 topics: ["Mit Videos lernen"]
 sources: [{"title":"Damas im App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["youtube-vorlesung-lernleitfaden","lecture-definition-boundaries","transcribe-social-video-link-iphone"]
-translationKey: "karteikarten-aus-video-lernen"
+translationKey: "flashcards-without-video-context"
 ---
 
 Um Karteikarten aus einem Video zu erstellen, transkribieren Sie den unterstützten Link in Damas und wählen in Insight Studio die integrierten Frage-Antwort-Karteikarten. Prüfen Sie anschließend, ob jede Frage auch ohne den umgebenden Vortrag verständlich ist und die Antwort von der Quelle gestützt wird.

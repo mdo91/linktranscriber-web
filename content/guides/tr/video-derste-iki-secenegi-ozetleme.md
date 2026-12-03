@@ -10,7 +10,7 @@ primaryQuery: "Bir video dersindeki iki seçeneği nasıl özetlerim?"
 topics: ["Video özetleri"]
 sources: [{"title":"App Store’da Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","product-demo-requirements","share-checked-video-notes"]
-translationKey: "video-derste-iki-secenegi-ozetleme"
+translationKey: "summarize-video-alternatives"
 ---
 
 Bir video dersindeki iki seçeneği özetlemek için Damas’ta uygulama içi bir özet oluşturun ve anlatıcının her ölçütte iki seçenek hakkında ne söylediğini kontrol edin. Koşulları ve karşılaştırılmayan noktaları koruyun: tek bir avantaj, her durumda kazananı belirlemez.

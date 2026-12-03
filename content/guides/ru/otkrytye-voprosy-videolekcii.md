@@ -10,7 +10,7 @@ primaryQuery: "Как кратко изложить вопросы, оставш
 topics: ["Краткое содержание видео"]
 sources: [{"title":"Damas в App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","webinar-questions-answers","lecture-argument-map"]
-translationKey: "otkrytye-voprosy-videolekcii"
+translationKey: "summarize-lecture-open-questions"
 ---
 
 Чтобы кратко изложить вопросы, оставшиеся открытыми в видеолекции, создайте в Damas резюме с фокусом на нерешённых вопросах, а затем сверьте каждый вопрос, возможное объяснение и предложенное исследование с записью. Не превращайте предположение в установленный вывод: если лекция не даёт ответа, сохраните это состояние.

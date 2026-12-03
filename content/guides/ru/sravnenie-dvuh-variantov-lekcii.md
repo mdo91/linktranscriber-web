@@ -10,7 +10,7 @@ primaryQuery: "Как кратко изложить сравнение двух 
 topics: ["Краткое содержание видео"]
 sources: [{"title":"Damas в App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","product-demo-requirements","share-checked-video-notes"]
-translationKey: "sravnenie-dvuh-variantov-lekcii"
+translationKey: "summarize-video-alternatives"
 ---
 
 Чтобы кратко изложить сравнение двух вариантов в видеолекции, создайте встроенное резюме в Damas и проверьте, что именно сказано о каждом варианте по каждому критерию. Сохраните условия и несравнённые пункты: отдельное преимущество ещё не определяет общего победителя.

@@ -10,7 +10,7 @@ primaryQuery: "Bagaimana meringkaskan soalan yang masih terbuka dalam kuliah vid
 topics: ["Ringkasan video"]
 sources: [{"title":"Damas di App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","webinar-questions-answers","lecture-argument-map"]
-translationKey: "ringkaskan-soalan-terbuka-kuliah"
+translationKey: "summarize-lecture-open-questions"
 ---
 
 Untuk meringkaskan soalan yang masih terbuka dalam kuliah video, buat ringkasan Damas dengan fokus pada soalan yang belum diselesaikan, kemudian semak soalan, penjelasan yang mungkin dan penyiasatan yang dicadangkan dengan rakaman asal. Jangan tukarkan kemungkinan menjadi kesimpulan pasti; jika kuliah tidak menjawabnya, kekalkan status itu.

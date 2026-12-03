@@ -10,7 +10,7 @@ primaryQuery: "Как кратко изложить видеолекцию, ес
 topics: ["Краткое содержание видео"]
 sources: [{"title": "Damas в App Store", "url": "https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone", "interview-theme-matrix", "verify-interview-quotes"]
-translationKey: "summarize-lecture-self-correction"
+translationKey: "summarize-video-corrections"
 ---
 
 Чтобы кратко изложить видеолекцию, в которой лектор исправил только часть утверждения, создайте в Damas короткое резюме с фокусом на поправке. Затем найдите первоначальную фразу, явное исправление и границу замены в полной расшифровке и записи. Измените затронутую часть итогового текста, сохранив остальные подтверждённые сведения.

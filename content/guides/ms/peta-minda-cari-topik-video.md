@@ -10,7 +10,7 @@ primaryQuery: "tukar video kepada peta minda"
 topics: ["Peta minda video"]
 sources: [{"title":"Damas di App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["lecture-argument-map","transcribe-social-video-link-iphone","summarize-video-transcript-iphone"]
-translationKey: "peta-minda-cari-topik-video"
+translationKey: "video-topic-navigation"
 ---
 
 Untuk membuat peta minda video yang membantu mencari semula topik, transkripsikan pautan yang disokong dalam Damas dan pilih peta minda boleh sunting yang terbina dalam. Susun penerangan berulang di bawah soalan yang sama, lalu simpan petikan yang disemak dalam nota iringan anda sendiri.

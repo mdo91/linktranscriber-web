@@ -10,7 +10,7 @@ primaryQuery: "buat kad imbas daripada video"
 topics: ["Belajar daripada video"]
 sources: [{"title":"Damas di App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["panduan-belajar-kuliah-youtube","lecture-definition-boundaries","transcribe-social-video-link-iphone"]
-translationKey: "kad-imbas-video-ulang-kaji"
+translationKey: "flashcards-without-video-context"
 ---
 
 Untuk membuat kad imbas daripada video, transkripsikan pautan yang disokong dalam Damas dan pilih kad imbas soal jawab dalam Insight Studio. Semak sama ada setiap soalan jelas tanpa konteks video dan sama ada jawapannya disokong oleh rakaman sebelum menggunakannya untuk ulang kaji.
