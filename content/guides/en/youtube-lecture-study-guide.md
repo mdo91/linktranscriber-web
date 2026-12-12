@@ -23,7 +23,7 @@ To turn a YouTube lecture into a study guide, open its completed transcript in D
 4. **Review the cost and generate the output.** Check the displayed Insight cost, then select **Generate**. Processing uses media minutes and Insight credits. The app shows available plans, balances and optional top-ups. You can leave the app while it processes and receive a completion notification if enabled.
 5. **Check the result in Outputs.** Damas saves the study guide separately from the original **Transcript**. Start with a learning objective and its explanation. If you see a **Source excerpt**, use it to locate the passage, then read the surrounding transcript or replay the video. Correct an unsupported detail with **Edit** where available, or flag it in your notes. Copy or share the material after checking it.
 
-![Learning objectives and key explanations in the Damas Study guide output on iPad](/assets/insight-studio-ipad-study-guide-1440.webp "iPad staging example; English interface. Study Guide output from the November 19, 2026 product-market fit talk capture. The workshop example below is fictional.")
+![Damas Study guide on iPad showing learning objectives and key explanations](/assets/insight-studio-ipad-study-guide-1440.webp "iPad staging example; English interface. Study Guide output from the November 19, 2026 product-market fit talk capture. The workshop example below is fictional.")
 
 ## Turn the guide into three short study sessions
 
