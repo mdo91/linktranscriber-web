@@ -1,63 +1,52 @@
 ---
 title: "How can I turn a YouTube lecture into a study guide?"
-description: "Use a lecture transcript and Damas study tools to prepare a focused guide, check its answers and plan a review."
+description: "Create a Study guide from a YouTube lecture in Damas, verify it against the recording, and practise recall in three short review sessions."
 slug: "youtube-lecture-study-guide"
 locale: "en"
 publishedAt: "2026-11-20"
-updatedAt: "2026-11-20"
+updatedAt: "2026-12-12"
 status: "published"
 primaryQuery: "youtube lecture to study guide"
 topics: ["Video study guides"]
-sources: [{"title":"Damas on the App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
-related: ["summarize-video-transcript-iphone","lecture-definition-boundaries","transcribe-social-video-link-iphone"]
+sources: [{"title":"Damas on the App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"},{"title":"The Critical Importance of Retrieval for Learning, Science (2008)","url":"https://doi.org/10.1126/science.1152408"}]
+related: ["transcribe-social-video-link-iphone","lecture-definition-boundaries","summarize-video-transcript-iphone"]
 translationKey: "youtube-lecture-study-guide"
 ---
 
-To turn a YouTube lecture into a study guide, transcribe an eligible public recording in Damas, open **Insight Studio** and choose **Study guide**. Review the saved result in **Outputs**, then use Damas quizzes and flashcards to practice recalling the material. Check important answers against the lecture.
+To turn a YouTube lecture into a study guide, open its completed transcript in Damas, choose **Insight Studio**, then pick **Study guide** under **Study**. Add one learning objective, review the displayed cost and select **Generate**. Find the saved guide in **Outputs**, check its explanations against the lecture, then use the three short sessions below to test what you can explain from memory.
 
-Damas supports public, on-demand YouTube, Instagram and X video links up to 90 minutes. Use only material you have permission to process. Private, restricted and live videos are unsupported, and a public link can also be inaccessible. Damas is available on compatible iPhone, iPad and Mac devices.
+## Create and check the study guide
 
-## Create a study guide in Insight Studio
+1. **Save the original lecture link and make a transcript.** Use a supported public, on-demand YouTube link you have permission to process. In Damas, sign in with Apple, review AI processing consent and choose **Transcribe**. Check the processing cost and your balance before confirming. Damas accepts supported public YouTube, Instagram and X videos up to 90 minutes. Online processing needs an internet connection.
+2. **Check the part of the lecture you want to study.** Open the completed transcript in **Library**. Locate the definition, example or rule you are studying and replay any unclear passage. Keep the wording of important conditions, numbers and exceptions. Write down the playback time yourself if it will help you return to a passage. Check diagrams and other visual details directly in the recording.
+3. **Give Insight Studio one objective.** In the transcript, select **Insight Studio**, the wand-and-stars control. Compact layouts may show only the icon. Under **Study**, choose **Study guide** and set **Output language**. In optional **Customize**, use **Topic focus** for the part you need and **Learning or exam objective** for what you want to be able to explain. For example, enter “Pilot testing a registration form” as the focus and “Explain what a pilot can reveal and what it cannot establish” as the objective.
+4. **Review the cost and generate the output.** Check the displayed Insight cost, then select **Generate**. Processing uses media minutes and Insight credits. The app shows available plans, balances and optional top-ups. You can leave the app while it processes and receive a completion notification if enabled.
+5. **Check the result in Outputs.** Damas saves the study guide separately from the original **Transcript**. Start with a learning objective and its explanation. If you see a **Source excerpt**, use it to locate the passage, then read the surrounding transcript or replay the video. Correct an unsupported detail with **Edit** where available, or flag it in your notes. Copy or share the material after checking it.
 
-1. Keep the lecture's original link and title. Write one learning goal, such as explaining a concept and distinguishing it from a similar one.
-2. Connect to the internet, sign in with Apple and add the supported link in Damas. Review the AI processing consent. Processing uses media minutes and Insight credits. Check your balances, usage history and the cost before confirming. Available plans and optional top-ups appear in the app.
-3. Create the original-language transcript, then open it and read important definitions, numbers and qualifications. Replay unclear passages and inspect diagrams or other screen-only information yourself.
-4. In the completed transcript, select **Insight Studio**, the wand-and-stars control. Compact views may show just the icon. Under **Study**, choose **Study guide** and set **Output language**. Use **Customize** to add a topic focus or a learning or exam objective. For example, ask for an explanation of one concept for a beginner that includes the conditions the lecturer gives.
-5. Review the displayed cost, then select **Generate**. Damas keeps the transcript and saves the guide separately. You can leave the app during online processing and receive a completion notification if enabled. Open **Outputs** to read the finished guide.
+![Learning objectives and key explanations in the Damas Study guide output on iPad](/assets/insight-studio-ipad-study-guide-1440.webp "iPad staging example; English interface. Study Guide output from the November 19, 2026 product-market fit talk capture. The workshop example below is fictional.")
 
-![Damas study-guide output on iPad showing learning objectives and explanations of the product-market fit pyramid.](/assets/insight-studio-ipad-study-guide-1440.webp)
+## Turn the guide into three short study sessions
 
-*Study-guide output from a product-market fit talk, captured in iPad staging on November 19. The fictional workshop exercise below is a separate example.*
+Pick one objective and keep a small note with a **question**, **my answer**, **source passage**, and **next check**. Use the same note each time. A study experiment found that repeatedly recalling vocabulary helped learners remember it on a later test. Adapt the timing below to your own schedule and source material. [Karpicke and Roediger's retrieval experiment](https://doi.org/10.1126/science.1152408)
 
-## Use the guide, quizzes and flashcards
+1. **After the lecture, write a question you can check.** Turn the objective into a question that asks for the main point and a condition or limit. Answer once with the source open. Record the playback time or a few words that locate the passage. Mark anything the recording leaves unclear so you can come back to it.
+2. **The next day, answer before you open the guide.** Hide the explanation and write or say your answer from memory. Compare it with the checked passage and mark your answer as complete, partial or unclear. For a partial answer, correct the exact missing condition, then try again from memory. For an unclear source, revisit the recording before treating the answer as settled.
+3. **A few days later, try a different case.** Write a fresh example and explain whether the same rule or limitation applies. Keep the source-backed point separate from your application of it. If you still miss a condition, schedule another short review of that passage. Move on when you can give the explanation and its limit in your own words.
 
-Read the study guide alongside the original transcript. If the guide shows a **Source excerpt**, read the surrounding passage and check it against the recording. Then edit, copy or share your checked text and notes.
+Insight Studio can also generate **Quiz** and **Flashcards** from the same transcript. A quiz gives you answer explanations. For a flashcard, say your answer before tapping **Reveal answer**, then use **Review again** on a card you want to revisit. Put the next session in your own calendar or notes and check important generated answers against the lecture.
 
-For practice, use Insight Studio to create a Quiz or Flashcards from the transcript:
+![A Damas flashcard on iPad with its answer revealed and the Review again control visible](/assets/insight-studio-ipad-flashcards-1440.webp "iPad staging example; English interface. A flashcard with one answer revealed from the November 19, 2026 product-market fit talk capture.")
 
-- In **Quiz**, answer the questions and read the explanations. Select **Try again** for another attempt. Check important explanations against the lecture, even when the app marks your selection correct.
-- In **Flashcards**, try to answer before selecting **Reveal answer**. Compare your response with the revealed answer and use **Review again** for cards you want to revisit.
+## Worked example from a fictional workshop lecture
 
-The exercise below helps you keep your own record of what to study next.
+Imagine a lecturer explains that a small pilot of a registration form can reveal confusing questions if the people testing it match the intended audience. The lecturer also says the pilot alone cannot establish the completion rate for the full audience.
 
-## A manual exercise to choose the next review
+- **After the lecture**, write “What can this pilot reveal, whom should we recruit and what remains unknown?” Record the passage covering both audience fit and the limit on the completion-rate claim.
+- **The next day**, suppose you remembered “confusing questions” and forgot who should test the form. Mark your answer partial. Replay that passage and try again with the missing condition included.
+- **A few days later**, imagine your classmates finish a form designed for parents. Explain why their feedback might flag a confusing question and why it cannot tell you how parents will respond. If you can explain the difference without the guide, move to your next objective.
 
-Identify the central idea and its stated conditions. Hide the explanation and answer a question in your own words, then compare your answer with the full checked passage. Record the question, your answer, its source passage and the next review needed. If the lecture does not explain a point, mark it “not stated”. This record is your own method, separate from the app's quiz feedback.
+Start with the [full transcription walkthrough](/guides/transcribe-social-video-link-iphone/) if you still need the text. Use the [definition exercise](/guides/lecture-definition-boundaries/) when a lecture gives several conditions, or the [summary workflow](/guides/summarize-video-transcript-iphone/) when you need a quick overview first.
 
-If your answer omits a stated condition, return to that condition and try again. If it adds a claim the lecture never makes, remove it and locate the actual supporting passage. If the audio itself is unclear, mark the source as unresolved before judging your answer. Recheck that question after revisiting the passage, keeping the earlier attempt beside the correction.
-
-## Example: a fictional lecture on organizing a workshop
-
-Imagine a lecturer explains that a materials list can reveal missing supplies but does not establish whether those supplies work. This is an invented teaching example, not a real lecture or app test.
-
-- Question: What does the list help reveal? Your answer should retain the stated purpose: missing supplies.
-- Follow-up: What does the list not establish? The stated limit is whether supplies work. Check the actual source before recording a similar answer for a real lecture.
-- Review decision: If you remembered the benefit but missed the limit, revisit both passages together. Do not turn the example into a claim that a list prevents every preparation problem.
-
-For your own lecture, retain the source link and enough surrounding words to find the explanation again. Use quotation marks only for exact speech checked against the recording. If the lecturer points to a diagram without explaining it aloud, read that diagram yourself and label it as a visual note.
-
-The [summary workflow](/guides/summarize-video-transcript-iphone/) helps you orient yourself before studying. For a definition with several conditions, use the [definition exercise](/guides/lecture-definition-boundaries/); start with [transcription](/guides/transcribe-social-video-link-iphone/) if you need the full text first.
-
-Accuracy and processing time vary. If the source becomes inaccessible, keep unfinished checks open. Damas does not download media, accept video file uploads, dub speech, embed subtitles or process offline. Share notes only within your reuse rights.
+Damas is available on compatible iPhone, iPad and Mac devices. Private, restricted or live links are unsupported, and a public link may become inaccessible. Processing time and accuracy vary. Keep unfinished checks in your notes when you cannot replay a passage. Use and share material within your reuse rights.
 
 Damas Technologies LLC
