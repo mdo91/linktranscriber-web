@@ -4,48 +4,49 @@ description: "Crie um guia de estudo e compare suas respostas com a aula para es
 slug: "guia-estudo-aula-youtube"
 locale: "pt"
 publishedAt: "2026-11-20"
-updatedAt: "2026-11-20"
+updatedAt: "2026-12-12"
 status: "published"
 primaryQuery: "guia de estudo de aula do youtube"
 topics: ["Guias de estudo em vídeo"]
-sources: [{"title":"Damas na App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
+sources: [{"title":"Damas na App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"},{"title":"The Critical Importance of Retrieval for Learning, Science (2008)","url":"https://doi.org/10.1126/science.1152408"}]
 related: ["summarize-video-transcript-iphone","lecture-definition-boundaries","transcribe-social-video-link-iphone"]
 translationKey: "youtube-lecture-study-guide"
 ---
 
-Para criar um guia de estudo de uma aula do YouTube, transcreva um vídeo público compatível no Damas e escolha o guia de estudo integrado. Informe o que deseja aprender como contexto, confira as respostas na gravação e use suas dificuldades para escolher o próximo trecho a revisar.
+Para transformar uma aula do YouTube em um guia de estudo, abra a transcrição concluída no Damas, entre em **Insight Studio** e escolha **Study guide** em **Study**. Acrescente um objetivo de aprendizagem, confira o custo exibido e selecione **Generate**. Abra o guia salvo em **Outputs**, compare as explicações com a aula e use as três sessões breves abaixo para praticar o que consegue explicar de memória. Os nomes dos controles correspondem à interface em inglês.
 
-O Damas aceita links compatíveis de vídeos públicos sob demanda do YouTube, Instagram e X de até 90 minutos. Processe apenas material autorizado. Vídeos privados, restritos e ao vivo não são compatíveis; fontes públicas também podem ficar inacessíveis. O Damas está disponível em iPhone, iPad e Mac compatíveis.
+## Crie e confira o guia de estudo
 
-## Prepare a aula e o guia
+1. **Salve o link original e transcreva a aula.** Use um link do YouTube compatível, público e sob demanda que você tenha permissão para processar. No Damas, inicie sessão com a Apple, leia a solicitação de consentimento para o processamento por IA e escolha **Transcribe**. Confira o custo e seu saldo antes de confirmar. O Damas aceita vídeos públicos compatíveis do YouTube, Instagram e X de até 90 minutos. O processamento online exige conexão à internet.
+2. **Confira a parte da aula que você quer estudar.** Abra a transcrição concluída em **Library**. Encontre a definição, o exemplo ou a regra que você está estudando e volte a ouvir os trechos pouco claros. Preserve a formulação das condições, dos números e das exceções importantes. Anote o tempo na gravação se isso ajudar a voltar ao trecho. Confira os diagramas e outros detalhes visuais no vídeo.
+3. **Dê um objetivo ao Insight Studio.** Na transcrição, selecione **Insight Studio**, o botão com uma varinha e estrelas. Em telas compactas, pode aparecer apenas o ícone. Em **Study**, escolha **Study guide** e defina **Output language**. Na opção **Customize**, use **Topic focus** para indicar o assunto e **Learning or exam objective** para registrar o que você quer conseguir explicar. Você pode digitar “Teste piloto de um formulário de inscrição” como tema e “Explicar o que um teste piloto pode revelar e o que fica em aberto” como objetivo.
+4. **Confira o custo e gere o guia.** Veja o custo exibido em créditos Insight e selecione **Generate**. O processamento usa minutos de mídia e créditos Insight. O app mostra os saldos, planos e opções de recarga. Você pode sair do app durante o processamento e receber um aviso de conclusão se as notificações estiverem ativadas.
+5. **Confira o resultado em Outputs.** O Damas salva o guia de estudo à parte de **Transcript**. Comece por um objetivo e sua explicação. Se aparecer **Source excerpt**, use o trecho para encontrar a passagem original, leia o texto ao redor ou volte ao vídeo. Corrija um detalhe sem apoio usando **Edit** quando estiver disponível ou marque o ponto nas suas notas. Copie ou compartilhe o conteúdo depois da conferência.
 
-1. Guarde o link original e o título. Escreva uma meta, como explicar um conceito e distingui-lo de outro parecido.
-2. Com internet, inicie sessão com a Apple para processamento online e informe o link compatível no Damas. Leia o consentimento de IA. O processamento usa minutos de mídia e créditos Insight; confira saldos, histórico e custo antes de confirmar. Planos e pacotes adicionais opcionais aparecem no app.
-3. Siga as instruções atuais para transcrição. Leia o texto original e ouça novamente definições, números, negativas e condições. Examine pessoalmente diagramas mostrados apenas na tela.
-4. Escolha o guia de estudo integrado e informe tema, público ou contexto e idioma de saída. Preserve a transcrição original e salve o resultado de IA separadamente. O processamento pode continuar ao sair do app; com notificações ativadas, você pode receber o aviso de conclusão.
-5. Leia o guia junto da transcrição e da gravação. Edite ou copie o que conferiu e mantenha trechos inaudíveis pendentes.
+![Guia de estudo do Damas no iPad com objetivos de aprendizagem e explicações principais](/assets/insight-studio-ipad-study-guide-1440.webp "Exemplo no iPad em ambiente de testes; interface em inglês. Guia de estudo gerado a partir de uma palestra sobre a adequação entre produto e mercado, com captura em 19 de novembro de 2026. O exemplo da oficina abaixo é fictício.")
 
-## Responda sem olhar e escolha a revisão
+## Divida a revisão em três sessões breves
 
-Primeiro identifique a ideia principal e suas condições. Depois oculte a explicação e responda a uma pergunta com suas próprias palavras. Por fim, compare sua resposta com o trecho completo conferido e anote a condição ou relação que faltou. Uma resposta gerada fluente não é, por si só, um gabarito confiável.
+Escolha um objetivo e mantenha uma nota curta com **pergunta**, **minha resposta**, **trecho da fonte** e **próxima conferência**. Use a mesma nota nas três sessões. Em um experimento de aprendizagem de vocabulário, recuperar repetidamente as respostas de memória ajudou a lembrá-las em um teste posterior. Ajuste os intervalos sugeridos abaixo à sua rotina e ao conteúdo da aula. [Experimento de Karpicke e Roediger sobre recuperar informações de memória](https://doi.org/10.1126/science.1152408)
 
-Para cada pergunta, registre sua resposta, o trecho de apoio e o próximo ponto de revisão em uma nota própria. Se a aula não responder, escreva “não informado” e procure outra fonte adequada quando necessário. O Damas também oferece testes com respostas explicadas e cartões de pergunta e resposta; confira essas respostas na gravação. A ficha de revisão é seu método manual, sem nota automática.
+1. **Depois da aula, escreva uma pergunta que você possa conferir.** Formule uma pergunta sobre a ideia principal e uma condição ou limite. Responda uma vez com a fonte aberta. Anote o tempo de reprodução ou algumas palavras que ajudem a localizar a passagem. Marque o que a gravação deixa pouco claro para poder conferir de novo.
+2. **No dia seguinte, responda antes de abrir o guia.** Oculte a explicação e escreva ou diga sua resposta de memória. Compare-a com o trecho que você já conferiu e marque a resposta como completa, parcial ou pouco clara. Se for parcial, corrija a condição que faltou e tente de novo de memória. Se a própria fonte estiver pouco clara, volte à gravação antes de considerar a resposta resolvida.
+3. **Alguns dias depois, tente um caso diferente.** Escreva um exemplo novo e explique se a mesma regra ou limitação se aplica. Mantenha o ponto sustentado pela fonte separado da sua interpretação no novo caso. Se ainda esquecer uma condição, marque outra revisão curta daquele trecho. Passe ao próximo objetivo quando conseguir explicar a ideia e seu limite com as suas palavras.
 
+O Insight Studio também pode gerar **Quiz** e **Flashcards** a partir da mesma transcrição. Os testes trazem explicações das respostas. Nos cartões, diga a sua resposta antes de tocar em **Reveal answer** e use **Review again** nos cartões que você quer rever. Registre a próxima sessão na sua agenda ou nas suas notas. Confira as respostas geradas importantes na aula original.
 
-Escolha a revisão em dois passos. Se sua resposta omitir uma condição mencionada, volte a ela e tente novamente. Se acrescentar uma afirmação que a aula não faz, retire-a e procure o trecho que realmente sustenta a explicação. Se o áudio estiver incerto, deixe a fonte pendente antes de julgar a resposta. Depois de rever o trecho, refaça apenas essa pergunta e guarde a primeira tentativa ao lado da correção.
+![Cartão de estudo do Damas no iPad com a resposta revelada e o controle Review again visível](/assets/insight-studio-ipad-flashcards-1440.webp "Exemplo no iPad em ambiente de testes; interface em inglês. Cartão com uma resposta revelada, gerado a partir da palestra sobre a adequação entre produto e mercado e capturado em 19 de novembro de 2026.")
 
-## Exemplo fictício: preparar uma oficina
+## Exemplo fictício de uma aula sobre como preparar uma oficina
 
-Imagine uma aula que explique que uma lista de materiais ajuda a perceber itens ausentes, mas não verifica seu estado. Este exemplo é inventado para ensinar o método; não é citação real nem teste do app.
+Imagine que a aula explique que um teste piloto com um pequeno grupo pode revelar perguntas confusas em um formulário de inscrição, desde que as pessoas que o testam sejam semelhantes ao público pretendido. A aula também diz que o teste sozinho não permite determinar qual porcentagem de todo o público preencherá o formulário até o fim.
 
-- Pergunta: o que a lista ajuda a identificar? Neste exemplo, materiais ausentes.
-- Pergunta seguinte: o que ela não verifica? Neste exemplo, o estado dos materiais. Na aula real, ouça o trecho antes de guardar uma resposta.
-- Decisão de revisão: se você lembrou o benefício, mas esqueceu o limite, reveja as duas explicações juntas. Não transforme a ideia em “a lista evita todos os problemas”.
+- **Depois da aula**, escreva “O que este teste pode revelar, quem devemos convidar e o que ainda fica em aberto?”. Anote o trecho que explica tanto o perfil de quem deve testar o formulário quanto o limite da estimativa de preenchimento.
+- **No dia seguinte**, suponha que você lembrou das “perguntas confusas”, mas esqueceu quem deveria testar o formulário. Marque a resposta como parcial. Ouça o trecho novamente e tente responder incluindo a condição que faltou.
+- **Alguns dias depois**, imagine que seus colegas preencham um formulário destinado a famílias. Explique por que os comentários dos colegas podem indicar uma pergunta confusa e por que esse teste não permite saber como as famílias vão responder. Se conseguir explicar a diferença com o guia fechado, passe ao próximo objetivo.
 
-Guarde o link e palavras próximas para reencontrar a passagem. Use aspas somente para palavras conferidas no áudio e identifique separadamente o que foi lido na imagem.
+Se ainda precisar do texto, comece pelo [passo a passo de transcrição](/pt/guides/transcribe-social-video-link-iphone/). Use o [exercício sobre as condições de uma definição](/pt/guides/lecture-definition-boundaries/) quando a aula trouxer várias delas, ou o [guia de resumos](/pt/guides/summarize-video-transcript-iphone/) quando precisar de uma visão geral antes de estudar.
 
-O [guia de resumo](/pt/guides/summarize-video-transcript-iphone/) ajuda com a visão geral. Para classificar casos segundo condições de uma definição, veja o [exercício de definição](/pt/guides/lecture-definition-boundaries/); comece pela [transcrição](/pt/guides/transcribe-social-video-link-iphone/) para obter o texto. Os recursos de estudo integrados não exigem outro LLM.
-
-Tempo e precisão variam. Se a fonte ficar inacessível, mantenha verificações incompletas pendentes e respeite seus direitos de reutilização. O Damas não baixa mídia, importa arquivos de vídeo, dubla, incorpora legendas nem processa offline.
+O Damas está disponível em iPhone, iPad e Mac compatíveis. Links privados, restritos ou ao vivo ficam de fora. Uma fonte pública também pode ficar inacessível. O tempo de processamento e a precisão variam. Deixe as verificações pendentes registradas quando não puder reproduzir um trecho. Use e compartilhe o material dentro dos seus direitos de reutilização.
 
 Damas Technologies LLC
