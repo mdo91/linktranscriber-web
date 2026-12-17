@@ -2,18 +2,18 @@
   "en": {
     "name": "English",
     "htmlLang": "en",
-    "title": "Damas — Video transcripts, translation and AI tools",
-    "description": "Turn public YouTube, Instagram and X video links into transcripts, translations, summaries, mind maps, checklists and study tools with Damas.",
+    "title": "Transcribe and Translate Video Links | Damas",
+    "description": "Transcribe public YouTube, Instagram and X videos from a link. Translate speech into one of 70 languages, then copy or share the text with Damas.",
     "eyebrow": "Damas · Link Transcriber",
-    "heroTitle": "Turn public video links into text you can use.",
-    "heroDescription": "Bring transcription, translation and AI tools together to understand ideas, make a plan and study what matters.",
+    "heroTitle": "transcribe any video link and translate to any language you want",
+    "heroDescription": "Paste a link to a public YouTube, Instagram or X video up to 90 minutes long. Get a transcript in the original language or a translation in one of 70 languages.",
     "heroNote": "Sign in with Apple. Internet required. Processing uses media minutes and Insight credits. Plans and packs are shown in the app.",
     "download": "Download on the App Store",
     "qrCodeLabel": "Scan to download",
     "languageLabel": "Language",
     "featuresTitle": "Understand it. Plan with it. Learn from it.",
     "featuresIntro": "Choose the tool that fits what you want to do with a video.",
-    "howTitle": "From a link to your next step.",
+    "howTitle": "Three steps in Damas",
     "screenshotsTitle": "A look inside Damas.",
     "screenshotsIntro": "Real iPhone screens with the English interface and original sample content.",
     "previewTitle": "See the workflow in motion.",
@@ -62,16 +62,16 @@
     ],
     "steps": [
       {
-        "title": "Add a public video link",
-        "body": "Choose a supported video you have permission to process, up to 90 minutes long."
+        "title": "Paste the video link",
+        "body": "Copy the link to a public YouTube, Instagram or X video you have permission to process. Paste it into Damas."
       },
       {
-        "title": "Get the text you need",
-        "body": "Choose transcription or translation, review the cost and confirm processing."
+        "title": "Choose the language",
+        "body": "Transcribe the speech as recorded or choose a language for the translation. Check the cost before you confirm."
       },
       {
-        "title": "Put the ideas to work",
-        "body": "Create AI outputs from your transcript, then review, edit and use the results."
+        "title": "Review and share the text",
+        "body": "Check names and numbers against the video. Edit the text, then copy it into your notes or share it."
       }
     ],
     "facts": [
@@ -95,7 +95,7 @@
     ],
     "faqs": [
       {
-        "q": "Which video links can I use?",
+        "q": "Which video links can I transcribe or translate?",
         "a": "Damas supports eligible public, on-demand X, YouTube and Instagram video links up to 90 minutes. Private, restricted and live content is unsupported. Only process content you have permission to use."
       },
       {
@@ -150,18 +150,18 @@
   "fr": {
     "name": "Français",
     "htmlLang": "fr",
-    "title": "Damas — Transcription vidéo, traduction et outils IA",
-    "description": "Transformez des liens vidéo publics YouTube, Instagram et X en transcriptions, traductions, résumés, cartes mentales et outils de révision avec Damas.",
+    "title": "Transcrire et traduire une vidéo à partir d’un lien | Damas",
+    "description": "Transcrivez une vidéo publique de YouTube, Instagram ou X à partir de son lien. Avec Damas, traduisez-la dans l’une des 70 langues proposées et partagez le texte.",
     "eyebrow": "Damas · Transcription de liens vidéo",
-    "heroTitle": "Transformez vos liens vidéo publics en textes utiles.",
-    "heroDescription": "Réunissez transcription, traduction et outils IA pour comprendre les idées, préparer un plan et étudier ce qui compte.",
+    "heroTitle": "Transcrivez n’importe quelle vidéo à partir de son lien et traduisez-la dans la langue de votre choix",
+    "heroDescription": "Collez le lien d’une vidéo publique de YouTube, Instagram ou X de 90 minutes maximum. Obtenez une transcription en langue originale ou une traduction dans l’une des 70 langues proposées.",
     "heroNote": "Connexion avec Apple. Internet requis. Le traitement utilise des minutes média et des crédits Insight. Offres et packs dans l’app.",
     "download": "Télécharger sur l’App Store",
     "qrCodeLabel": "Scannez pour télécharger",
     "languageLabel": "Langue",
     "featuresTitle": "Comprendre. Planifier. Apprendre.",
     "featuresIntro": "Choisissez l’outil adapté à ce que vous souhaitez faire d’une vidéo.",
-    "howTitle": "Du lien à la prochaine étape.",
+    "howTitle": "Trois étapes dans Damas",
     "screenshotsTitle": "Découvrez Damas.",
     "screenshotsIntro": "Écrans réels de l’app sur iPhone, avec interface anglaise et contenu d’exemple original.",
     "previewTitle": "Découvrez le fonctionnement en vidéo.",
@@ -210,16 +210,16 @@
     ],
     "steps": [
       {
-        "title": "Ajoutez un lien vidéo public",
-        "body": "Choisissez une vidéo compatible de 90 minutes maximum que vous avez le droit de traiter."
+        "title": "Collez le lien de la vidéo",
+        "body": "Choisissez une vidéo publique de YouTube, Instagram ou X que vous avez le droit de traiter."
       },
       {
-        "title": "Obtenez le texte voulu",
-        "body": "Choisissez la transcription ou la traduction, vérifiez le coût, puis confirmez le traitement."
+        "title": "Choisissez la langue",
+        "body": "Demandez une transcription en langue originale ou choisissez la langue de traduction. Vérifiez le coût, puis confirmez."
       },
       {
-        "title": "Mettez les idées à profit",
-        "body": "Créez des résultats IA à partir de la transcription, puis relisez-les, modifiez-les et utilisez-les."
+        "title": "Relisez le texte",
+        "body": "Vérifiez le texte à l’aide de la vidéo. Vous pouvez le modifier, le copier ou le partager."
       }
     ],
     "facts": [
@@ -243,7 +243,7 @@
     ],
     "faqs": [
       {
-        "q": "Quels liens vidéo puis-je utiliser ?",
+        "q": "Quels liens vidéo puis-je utiliser pour obtenir une transcription ou une traduction ?",
         "a": "Damas accepte les liens vidéo publics à la demande X, YouTube et Instagram compatibles, jusqu’à 90 minutes. Les contenus privés, restreints et en direct ne sont pas pris en charge. Traitez uniquement les contenus que vous avez le droit d’utiliser."
       },
       {
@@ -298,18 +298,18 @@
   "de": {
     "name": "Deutsch",
     "htmlLang": "de",
-    "title": "Damas — Videotranskripte, Übersetzung und KI-Tools",
-    "description": "Verwandle öffentliche YouTube-, Instagram- und X-Videolinks mit Damas in Transkripte, Übersetzungen, Zusammenfassungen, Mindmaps und Lernmaterial.",
+    "title": "Videos per Link transkribieren und übersetzen | Damas",
+    "description": "Transkribiere öffentliche Videos von YouTube, Instagram oder X per Link. Übersetze das Gesagte mit Damas in eine von 70 Sprachen und teile den Text.",
     "eyebrow": "Damas · Videolinks transkribieren",
-    "heroTitle": "Mach aus öffentlichen Videolinks Text, der dich weiterbringt.",
-    "heroDescription": "Transkription, Übersetzung und KI-Tools an einem Ort: Ideen verstehen, Schritte planen und gezielt lernen.",
+    "heroTitle": "Transkribiere jedes Video per Link und übersetze es in die Sprache deiner Wahl",
+    "heroDescription": "Füge den Link zu einem öffentlichen Video von YouTube, Instagram oder X ein. Bei Videos bis zu 90 Minuten erhältst du ein Transkript in der Originalsprache oder eine Übersetzung in eine von 70 Sprachen.",
     "heroNote": "Mit Apple anmelden. Internet erforderlich. Die Verarbeitung nutzt Medienminuten und Insight-Guthaben. Tarife und Pakete stehen in der App.",
     "download": "Im App Store laden",
     "qrCodeLabel": "Zum Laden scannen",
     "languageLabel": "Sprache",
     "featuresTitle": "Verstehen. Planen. Lernen.",
     "featuresIntro": "Wähle das Werkzeug, das zu deinem Vorhaben passt.",
-    "howTitle": "Vom Link zum nächsten Schritt.",
+    "howTitle": "In drei Schritten mit Damas",
     "screenshotsTitle": "Ein Blick in Damas.",
     "screenshotsIntro": "Echte iPhone-Ansichten mit englischer Oberfläche und eigens erstellten Beispielinhalten.",
     "previewTitle": "So sieht der Ablauf aus.",
@@ -358,16 +358,16 @@
     ],
     "steps": [
       {
-        "title": "Öffentlichen Videolink hinzufügen",
-        "body": "Wähle ein unterstütztes Video mit bis zu 90 Minuten Länge, das du verarbeiten darfst."
+        "title": "Videolink einfügen",
+        "body": "Wähle ein öffentliches Video von YouTube, Instagram oder X, das du verarbeiten darfst."
       },
       {
-        "title": "Den passenden Text erhalten",
-        "body": "Wähle Transkription oder Übersetzung, prüfe die Kosten und bestätige die Verarbeitung."
+        "title": "Sprache auswählen",
+        "body": "Wähle ein Transkript in der Originalsprache oder die Zielsprache für die Übersetzung. Prüfe die Kosten und bestätige den Auftrag."
       },
       {
-        "title": "Mit den Ideen arbeiten",
-        "body": "Erstelle KI-Ergebnisse aus dem Transkript. Prüfe sie, bearbeite sie und nutze sie weiter."
+        "title": "Text prüfen und teilen",
+        "body": "Vergleiche den Text mit dem Video. Du kannst ihn bearbeiten, kopieren oder teilen."
       }
     ],
     "facts": [
@@ -391,7 +391,7 @@
     ],
     "faqs": [
       {
-        "q": "Welche Videolinks kann ich verwenden?",
+        "q": "Welche Videos kann ich per Link transkribieren oder übersetzen?",
         "a": "Damas unterstützt geeignete öffentliche, abrufbare X-, YouTube- und Instagram-Videos mit bis zu 90 Minuten Länge. Private, eingeschränkte und live übertragene Inhalte werden nicht unterstützt. Verarbeite nur Inhalte, die du nutzen darfst."
       },
       {
@@ -446,18 +446,18 @@
   "ja": {
     "name": "日本語",
     "htmlLang": "ja",
-    "title": "Damas — 動画の文字起こし・翻訳・AIツール",
-    "description": "YouTube、Instagram、Xの公開動画リンクを、文字起こし、翻訳、要約、マインドマップ、チェックリスト、学習教材に。Damasで動画の内容を活用できます。",
+    "title": "リンクから動画を文字起こし・翻訳 | Damas",
+    "description": "YouTube、Instagram、Xの公開動画をリンクから文字起こし。Damasなら70言語から翻訳先を選び、訳文をコピーしたり共有したりできます。",
     "eyebrow": "Damas · 動画リンクの文字起こし",
-    "heroTitle": "公開動画リンクを、使えるテキストに。",
-    "heroDescription": "文字起こし、翻訳、AIツールをひとつに。内容を理解し、行動を計画し、大切なことを学べます。",
+    "heroTitle": "どんな動画もリンクから文字起こしして、好きな言語に翻訳。",
+    "heroDescription": "YouTube、Instagram、Xの最長90分の公開動画に対応。音声を元の言語で文字起こしするか、70言語から翻訳先を選べます。",
     "heroNote": "Appleでサインイン。インターネット接続が必要です。処理にはメディア分数とInsightクレジットを使用します。プランとパックはアプリ内で確認できます。",
     "download": "App Storeからダウンロード",
     "qrCodeLabel": "スキャンしてダウンロード",
     "languageLabel": "言語",
     "featuresTitle": "理解する。計画する。学ぶ。",
     "featuresIntro": "動画の内容をどう使いたいかに合わせて、ツールを選びましょう。",
-    "howTitle": "リンクから、次に使える形へ。",
+    "howTitle": "Damasの使い方は3ステップ",
     "screenshotsTitle": "Damasの画面を見る。",
     "screenshotsIntro": "実際のiPhone画面です。英語のインターフェースと独自に作成したサンプル内容を表示しています。",
     "previewTitle": "操作の流れを動画で。",
@@ -506,16 +506,16 @@
     ],
     "steps": [
       {
-        "title": "公開動画リンクを追加",
-        "body": "処理する権利のある、対応する最長90分の動画を選びます。"
+        "title": "公開動画のリンクを貼り付ける",
+        "body": "YouTube、Instagram、Xで、処理する権利のある動画のリンクをコピーし、Damasに貼り付けます。"
       },
       {
-        "title": "必要なテキストを取得",
-        "body": "文字起こしか翻訳を選び、費用を確認してから処理を確定します。"
+        "title": "文字起こしか翻訳を選ぶ",
+        "body": "元の言語で文字起こしするか、翻訳先の言語を選びます。費用を確認してから処理を確定します。"
       },
       {
-        "title": "アイデアを活用",
-        "body": "文字起こしからAIの出力を作成。内容を確認、編集して活用できます。"
+        "title": "テキストを確認する",
+        "body": "文字起こしや訳文を動画と照らし合わせ、必要に応じて編集してからコピーや共有ができます。"
       }
     ],
     "facts": [
@@ -539,7 +539,7 @@
     ],
     "faqs": [
       {
-        "q": "どの動画リンクを使えますか？",
+        "q": "どの動画サイトのリンクから文字起こしや翻訳ができますか？",
         "a": "対応するX、YouTube、Instagramの公開オンデマンド動画リンクを、最長90分まで利用できます。非公開、制限付き、ライブ配信のコンテンツには対応していません。利用する権利のあるコンテンツのみ処理してください。"
       },
       {
@@ -594,18 +594,18 @@
   "ko": {
     "name": "한국어",
     "htmlLang": "ko",
-    "title": "Damas — 동영상 받아쓰기, 번역 및 AI 도구",
-    "description": "공개 YouTube, Instagram, X 동영상 링크를 받아쓰기, 번역, 요약, 마인드맵, 체크리스트와 학습 자료로 바꿔 보세요. Damas에서 내용을 활용할 수 있습니다.",
+    "title": "링크로 동영상 받아쓰기 및 번역 | Damas",
+    "description": "YouTube, Instagram, X의 공개 동영상 링크를 Damas에 붙여넣어 음성을 텍스트로 변환하세요. 70개 언어 중 하나로 번역한 뒤 번역문을 복사하거나 공유할 수 있습니다.",
     "eyebrow": "Damas · 동영상 링크 받아쓰기",
-    "heroTitle": "공개 동영상 링크를 활용할 수 있는 텍스트로.",
-    "heroDescription": "받아쓰기, 번역과 AI 도구를 한곳에서. 아이디어를 이해하고, 계획을 세우고, 필요한 내용을 공부하세요.",
+    "heroTitle": "어떤 동영상이든 링크로 받아쓰고 원하는 언어로 번역하세요",
+    "heroDescription": "YouTube, Instagram, X에 공개된 최대 90분 길이의 동영상에서 음성을 원어로 받아쓰거나 70개 언어 중 하나로 번역할 수 있습니다.",
     "heroNote": "Apple로 로그인하세요. 인터넷 연결이 필요합니다. 처리에는 미디어 분과 Insight 크레딧이 사용됩니다. 요금제와 팩은 앱에서 확인하세요.",
     "download": "App Store에서 다운로드",
     "qrCodeLabel": "스캔하여 다운로드",
     "languageLabel": "언어",
     "featuresTitle": "이해하고, 계획하고, 배우세요.",
     "featuresIntro": "동영상으로 하려는 일에 맞는 도구를 선택하세요.",
-    "howTitle": "링크에서 다음 단계까지.",
+    "howTitle": "Damas 사용법 3단계",
     "screenshotsTitle": "Damas를 살펴보세요.",
     "screenshotsIntro": "영어 인터페이스와 직접 만든 예시 콘텐츠를 표시한 실제 iPhone 화면입니다.",
     "previewTitle": "사용 흐름을 영상으로 확인하세요.",
@@ -654,16 +654,16 @@
     ],
     "steps": [
       {
-        "title": "공개 동영상 링크 추가",
-        "body": "처리할 권한이 있는 지원 동영상을 선택하세요. 길이는 최대 90분입니다."
+        "title": "공개 동영상 링크 붙여넣기",
+        "body": "YouTube, Instagram, X에서 처리할 권한이 있는 동영상의 링크를 복사해 Damas에 붙여넣으세요."
       },
       {
-        "title": "필요한 텍스트 얻기",
-        "body": "받아쓰기 또는 번역을 선택하고 비용을 검토한 뒤 처리를 확인하세요."
+        "title": "받아쓰기 또는 번역 선택하기",
+        "body": "원어 그대로 받아쓰거나 번역할 언어를 선택하세요. 비용을 확인한 뒤 처리를 시작하세요."
       },
       {
-        "title": "아이디어 활용하기",
-        "body": "받아쓴 텍스트로 AI 결과를 만들고 내용을 검토하고 편집해 활용하세요."
+        "title": "텍스트 확인하기",
+        "body": "받아쓴 내용이나 번역문을 원본과 비교해 보세요. 필요한 부분을 수정한 뒤 복사하거나 공유할 수 있습니다."
       }
     ],
     "facts": [
@@ -687,7 +687,7 @@
     ],
     "faqs": [
       {
-        "q": "어떤 동영상 링크를 사용할 수 있나요?",
+        "q": "어떤 동영상 링크로 받아쓰기나 번역을 할 수 있나요?",
         "a": "최대 90분 길이의 지원되는 공개 주문형 X, YouTube, Instagram 동영상 링크를 사용할 수 있습니다. 비공개, 제한된 콘텐츠 및 실시간 방송은 지원하지 않습니다. 사용할 권한이 있는 콘텐츠만 처리하세요."
       },
       {
@@ -742,18 +742,18 @@
   "ms": {
     "name": "Bahasa Melayu",
     "htmlLang": "ms",
-    "title": "Damas — Transkrip video, terjemahan dan alat AI",
-    "description": "Tukar pautan video awam YouTube, Instagram dan X kepada transkrip, terjemahan, ringkasan, peta minda, senarai semak dan bahan belajar dengan Damas.",
+    "title": "Transkripsi dan terjemahan video melalui pautan | Damas",
+    "description": "Transkripsikan video awam YouTube, Instagram atau X melalui pautan dalam Damas. Pilih satu daripada 70 bahasa untuk terjemahan, lalu salin atau kongsi teks.",
     "eyebrow": "Damas · Transkripsi pautan video",
-    "heroTitle": "Tukar pautan video awam kepada teks yang boleh digunakan.",
-    "heroDescription": "Gabungkan transkripsi, terjemahan dan alat AI untuk memahami idea, merancang tindakan dan mempelajari perkara yang penting.",
+    "heroTitle": "Transkripsikan mana-mana video melalui pautan dan terjemahkannya ke dalam bahasa pilihan anda",
+    "heroDescription": "Damas menyokong video awam di YouTube, Instagram dan X yang berdurasi sehingga 90 minit. Dapatkan transkrip dalam bahasa asal atau terjemahan dalam satu daripada 70 bahasa.",
     "heroNote": "Log masuk dengan Apple. Internet diperlukan. Pemprosesan menggunakan minit media dan kredit Insight. Pelan dan pek dipaparkan dalam aplikasi.",
     "download": "Muat turun di App Store",
     "qrCodeLabel": "Imbas untuk muat turun",
     "languageLabel": "Bahasa",
     "featuresTitle": "Fahami. Rancang. Pelajari.",
     "featuresIntro": "Pilih alat yang sesuai dengan tujuan anda menggunakan sesebuah video.",
-    "howTitle": "Daripada pautan kepada langkah seterusnya.",
+    "howTitle": "Tiga langkah dalam Damas",
     "screenshotsTitle": "Lihat Damas dari dekat.",
     "screenshotsIntro": "Paparan iPhone sebenar dengan antara muka bahasa Inggeris dan kandungan contoh asli.",
     "previewTitle": "Lihat aliran penggunaan.",
@@ -802,16 +802,16 @@
     ],
     "steps": [
       {
-        "title": "Tambah pautan video awam",
-        "body": "Pilih video yang disokong, sepanjang maksimum 90 minit, yang anda berhak untuk proses."
+        "title": "Tampal pautan video awam",
+        "body": "Salin pautan video awam daripada YouTube, Instagram atau X dan tampalkannya dalam Damas. Pastikan anda mempunyai kebenaran untuk memproses video itu."
       },
       {
-        "title": "Dapatkan teks yang diperlukan",
-        "body": "Pilih transkripsi atau terjemahan, semak kos dan sahkan pemprosesan."
+        "title": "Pilih transkripsi atau terjemahan",
+        "body": "Pilih transkripsi dalam bahasa asal atau tentukan bahasa sasaran untuk terjemahan. Semak kos sebelum mengesahkan pemprosesan."
       },
       {
-        "title": "Gunakan idea tersebut",
-        "body": "Cipta hasil AI daripada transkrip, kemudian semak, sunting dan gunakannya."
+        "title": "Semak dan gunakan teks",
+        "body": "Bandingkan transkrip atau terjemahan dengan video asal. Sunting teks jika perlu, kemudian salin atau kongsikannya."
       }
     ],
     "facts": [
@@ -835,7 +835,7 @@
     ],
     "faqs": [
       {
-        "q": "Pautan video manakah yang boleh digunakan?",
+        "q": "Pautan video manakah yang boleh saya gunakan untuk transkripsi atau terjemahan?",
         "a": "Damas menyokong pautan video awam atas permintaan X, YouTube dan Instagram yang layak, sehingga 90 minit. Kandungan peribadi, terhad dan siaran langsung tidak disokong. Proses hanya kandungan yang anda berhak untuk gunakan."
       },
       {
@@ -890,18 +890,18 @@
   "pt": {
     "name": "Português",
     "htmlLang": "pt",
-    "title": "Damas — Transcrição de vídeo, tradução e ferramentas de IA",
-    "description": "Transforme links públicos de vídeos do YouTube, Instagram e X em transcrições, traduções, resumos, mapas mentais, listas e materiais de estudo com Damas.",
+    "title": "Transcreva e traduza vídeos pelo link | Damas",
+    "description": "Transcreva vídeos públicos do YouTube, Instagram ou X pelo link. Com o Damas, traduza a fala para um dos 70 idiomas disponíveis e compartilhe o texto.",
     "eyebrow": "Damas · Transcrição de links de vídeo",
-    "heroTitle": "Transforme links públicos de vídeo em texto para usar.",
-    "heroDescription": "Reúna transcrição, tradução e ferramentas de IA para entender ideias, montar um plano e estudar o que importa.",
+    "heroTitle": "Transcreva qualquer vídeo pelo link e traduza para o idioma que quiser",
+    "heroDescription": "Cole o link de um vídeo público de até 90 minutos do YouTube, Instagram ou X. Receba a transcrição no idioma original ou a tradução para um dos 70 idiomas disponíveis.",
     "heroNote": "Entre com a Apple. É preciso ter internet. O processamento usa minutos de mídia e créditos Insight. Planos e pacotes estão no app.",
     "download": "Baixar na App Store",
     "qrCodeLabel": "Escaneie para baixar",
     "languageLabel": "Idioma",
     "featuresTitle": "Entenda. Planeje. Aprenda.",
     "featuresIntro": "Escolha a ferramenta de acordo com o que você quer fazer com um vídeo.",
-    "howTitle": "Do link ao próximo passo.",
+    "howTitle": "Três passos no Damas",
     "screenshotsTitle": "Conheça o Damas por dentro.",
     "screenshotsIntro": "Telas reais de iPhone com a interface em inglês e conteúdo de exemplo original.",
     "previewTitle": "Veja como funciona.",
@@ -950,16 +950,16 @@
     ],
     "steps": [
       {
-        "title": "Adicione um link público de vídeo",
-        "body": "Escolha um vídeo compatível de até 90 minutos que você tenha permissão para processar."
+        "title": "Cole o link do vídeo",
+        "body": "Escolha um vídeo público do YouTube, Instagram ou X que você tenha permissão para processar."
       },
       {
-        "title": "Obtenha o texto de que precisa",
-        "body": "Escolha transcrição ou tradução, confira o custo e confirme o processamento."
+        "title": "Escolha o idioma",
+        "body": "Peça a transcrição no idioma original ou escolha o idioma da tradução. Confira o custo e confirme."
       },
       {
-        "title": "Coloque as ideias em prática",
-        "body": "Crie resultados de IA a partir da transcrição, depois revise, edite e aproveite o conteúdo."
+        "title": "Revise e compartilhe o texto",
+        "body": "Compare o texto com o vídeo. Você pode editar, copiar ou compartilhar o texto."
       }
     ],
     "facts": [
@@ -983,7 +983,7 @@
     ],
     "faqs": [
       {
-        "q": "Quais links de vídeo posso usar?",
+        "q": "Quais vídeos posso transcrever ou traduzir pelo link?",
         "a": "Damas aceita links públicos de vídeos sob demanda compatíveis do X, YouTube e Instagram, com até 90 minutos. Conteúdos privados, restritos e ao vivo não são aceitos. Processe apenas conteúdo que você tenha permissão para usar."
       },
       {
@@ -1038,18 +1038,18 @@
   "ru": {
     "name": "Русский",
     "htmlLang": "ru",
-    "title": "Damas — Расшифровка видео, перевод и ИИ-инструменты",
-    "description": "Превращайте публичные ссылки YouTube, Instagram и X в расшифровки, переводы, краткие изложения, интеллект-карты, списки действий и учебные материалы.",
+    "title": "Расшифровка и перевод видео по ссылке | Damas",
+    "description": "Расшифруйте общедоступное видео с YouTube, из Instagram или X по ссылке. В Damas можно перевести речь на один из 70 языков и поделиться текстом.",
     "eyebrow": "Damas · Расшифровка видео по ссылке",
-    "heroTitle": "Превращайте публичные видеоссылки в текст для ваших задач.",
-    "heroDescription": "Расшифровка, перевод и ИИ-инструменты в одном месте — чтобы разобраться в идеях, составить план и изучить важное.",
+    "heroTitle": "Расшифруйте любое видео по ссылке и переведите его на любой язык",
+    "heroDescription": "Вставьте ссылку на общедоступное видео с YouTube, из Instagram или X длительностью до 90 минут. Получите расшифровку на языке оригинала или перевод на один из 70 языков.",
     "heroNote": "Вход с Apple. Нужен интернет. Обработка расходует медиаминуты и кредиты Insight. Тарифы и пакеты указаны в приложении.",
     "download": "Загрузить в App Store",
     "qrCodeLabel": "Сканируйте для загрузки",
     "languageLabel": "Язык",
     "featuresTitle": "Понимайте. Планируйте. Учитесь.",
     "featuresIntro": "Выберите инструмент под задачу, которую хотите решить с помощью видео.",
-    "howTitle": "От ссылки к следующему шагу.",
+    "howTitle": "Три шага в Damas",
     "screenshotsTitle": "Знакомство с Damas.",
     "screenshotsIntro": "Настоящие экраны iPhone с английским интерфейсом и оригинальным демонстрационным материалом.",
     "previewTitle": "Посмотрите, как это работает.",
@@ -1098,16 +1098,16 @@
     ],
     "steps": [
       {
-        "title": "Добавьте публичную видеоссылку",
-        "body": "Выберите поддерживаемое видео до 90 минут, которое вы вправе обрабатывать."
+        "title": "Вставьте ссылку на видео",
+        "body": "Скопируйте ссылку на общедоступное видео с YouTube, из Instagram или X, которое вы вправе обрабатывать. Вставьте её в Damas."
       },
       {
-        "title": "Получите нужный текст",
-        "body": "Выберите расшифровку или перевод, проверьте стоимость и подтвердите обработку."
+        "title": "Выберите язык",
+        "body": "Запросите расшифровку на языке оригинала или укажите язык перевода. Проверьте стоимость и подтвердите обработку."
       },
       {
-        "title": "Используйте идеи",
-        "body": "Создавайте результаты ИИ на основе расшифровки, проверяйте, редактируйте и используйте их."
+        "title": "Проверьте текст и поделитесь им",
+        "body": "Сверьте имена и числа с видео. Внесите правки, а затем скопируйте текст в заметки или отправьте его друзьям."
       }
     ],
     "facts": [
@@ -1131,7 +1131,7 @@
     ],
     "faqs": [
       {
-        "q": "Какие видеоссылки можно использовать?",
+        "q": "Какие видео можно расшифровать или перевести по ссылке?",
         "a": "Damas поддерживает подходящие публичные записи видео из X, YouTube и Instagram длительностью до 90 минут. Закрытый контент, материалы с ограниченным доступом и прямые эфиры не поддерживаются. Обрабатывайте только контент, который вы вправе использовать."
       },
       {
@@ -1186,18 +1186,18 @@
   "zh-hans": {
     "name": "简体中文",
     "htmlLang": "zh-Hans",
-    "title": "Damas — 视频转文字、翻译与 AI 工具",
-    "description": "用 Damas 将 YouTube、Instagram 和 X 的公开视频链接转为文字、译文、摘要、思维导图、行动清单与学习资料，让视频内容派上用场。",
+    "title": "通过链接将视频转成文字并翻译 | Damas",
+    "description": "将 YouTube、Instagram 或 X 的公开视频链接粘贴到 Damas，即可将语音转成文字。你还可以从 70 种语言中选择一种进行翻译，再复制或分享译文。",
     "eyebrow": "Damas · 视频链接转文字",
-    "heroTitle": "把公开视频链接变成用得上的文字。",
-    "heroDescription": "将转写、翻译和 AI 工具放在一起，帮助你理解想法、制订计划，学习重要内容。",
+    "heroTitle": "粘贴任意视频链接，将语音转成文字，再翻译成你想要的语言。",
+    "heroDescription": "Damas 支持 YouTube、Instagram 和 X 上时长不超过 90 分钟的公开视频。你可以按原语言转写语音，也可以将其翻译成 70 种语言中的任意一种。",
     "heroNote": "使用 Apple 登录。需要互联网连接。处理会消耗媒体分钟数和 Insight 点数。套餐与加购包在 App 内显示。",
     "download": "在 App Store 下载",
     "qrCodeLabel": "扫码下载",
     "languageLabel": "语言",
     "featuresTitle": "理解、规划、学习。",
     "featuresIntro": "根据你想如何利用视频，选择合适的工具。",
-    "howTitle": "从一个链接，到下一步行动。",
+    "howTitle": "在 Damas 中只需三步",
     "screenshotsTitle": "看看 Damas 的实际界面。",
     "screenshotsIntro": "真实 iPhone 应用画面，使用英文界面和原创示例内容。",
     "previewTitle": "观看操作流程。",
@@ -1246,16 +1246,16 @@
     ],
     "steps": [
       {
-        "title": "添加公开视频链接",
-        "body": "选择你有权处理的受支持视频，时长不超过 90 分钟。"
+        "title": "粘贴公开视频链接",
+        "body": "在 YouTube、Instagram 或 X 上选择你有权处理的公开视频，复制链接并粘贴到 Damas。"
       },
       {
-        "title": "获取需要的文字",
-        "body": "选择转写或翻译，查看费用后再确认处理。"
+        "title": "选择转写或翻译",
+        "body": "选择按原语言转写，或指定要翻译成的语言。核对费用后，确认开始处理。"
       },
       {
-        "title": "让想法派上用场",
-        "body": "根据转写文字生成 AI 内容，再核对、编辑并使用结果。"
+        "title": "核对并使用文字",
+        "body": "对照原视频检查转写内容或译文，按需编辑后即可复制或分享。"
       }
     ],
     "facts": [
@@ -1279,7 +1279,7 @@
     ],
     "faqs": [
       {
-        "q": "可以使用哪些视频链接？",
+        "q": "哪些视频链接可以用来转写或翻译？",
         "a": "Damas 支持符合条件的 X、YouTube 和 Instagram 公开点播视频链接，最长 90 分钟。不支持私密、受限内容或直播。请仅处理你有权使用的内容。"
       },
       {
@@ -1334,18 +1334,18 @@
   "es": {
     "name": "Español",
     "htmlLang": "es",
-    "title": "Damas — Transcripción de vídeo, traducción e IA",
-    "description": "Convierte enlaces públicos de YouTube, Instagram y X en transcripciones, traducciones, resúmenes, mapas mentales, listas y material de estudio con Damas.",
+    "title": "Transcribe y traduce vídeos desde un enlace | Damas",
+    "description": "Transcribe vídeos públicos de YouTube, Instagram o X desde un enlace. Con Damas, traduce el audio a uno de los 70 idiomas disponibles y comparte el texto.",
     "eyebrow": "Damas · Transcripción de enlaces de vídeo",
-    "heroTitle": "Convierte enlaces públicos de vídeo en texto que puedes usar.",
-    "heroDescription": "Reúne transcripción, traducción y herramientas de IA para comprender ideas, preparar un plan y estudiar lo que importa.",
+    "heroTitle": "Transcribe cualquier vídeo desde su enlace y tradúcelo al idioma que quieras",
+    "heroDescription": "Pega el enlace de un vídeo público de YouTube, Instagram o X de hasta 90 minutos. Obtén la transcripción en el idioma original o una traducción a uno de los 70 idiomas disponibles.",
     "heroNote": "Inicia sesión con Apple. Se necesita internet. El procesamiento usa minutos multimedia y créditos Insight. Planes y paquetes en la app.",
     "download": "Descargar en el App Store",
     "qrCodeLabel": "Escanea para descargar",
     "languageLabel": "Idioma",
     "featuresTitle": "Comprende. Planifica. Aprende.",
     "featuresIntro": "Elige la herramienta según lo que quieras hacer con un vídeo.",
-    "howTitle": "Del enlace al siguiente paso.",
+    "howTitle": "Tres pasos en Damas",
     "screenshotsTitle": "Descubre Damas por dentro.",
     "screenshotsIntro": "Pantallas reales de iPhone con la interfaz en inglés y contenido de ejemplo original.",
     "previewTitle": "Mira cómo funciona.",
@@ -1394,16 +1394,16 @@
     ],
     "steps": [
       {
-        "title": "Añade un enlace público de vídeo",
-        "body": "Elige un vídeo compatible de hasta 90 minutos que tengas permiso para procesar."
+        "title": "Pega el enlace del vídeo",
+        "body": "Elige un vídeo público de YouTube, Instagram o X que tengas permiso para procesar."
       },
       {
-        "title": "Obtén el texto que necesitas",
-        "body": "Elige transcripción o traducción, revisa el coste y confirma el procesamiento."
+        "title": "Elige el idioma",
+        "body": "Pide una transcripción en el idioma original o elige el idioma de la traducción. Revisa el coste y confirma."
       },
       {
-        "title": "Pon las ideas en práctica",
-        "body": "Crea resultados de IA a partir de la transcripción, revísalos, edítalos y utilízalos."
+        "title": "Revisa y comparte el texto",
+        "body": "Compara el texto con el vídeo. Puedes editarlo, copiarlo o compartirlo."
       }
     ],
     "facts": [
@@ -1427,7 +1427,7 @@
     ],
     "faqs": [
       {
-        "q": "¿Qué enlaces de vídeo puedo usar?",
+        "q": "¿Qué vídeos puedo transcribir o traducir desde un enlace?",
         "a": "Damas admite enlaces públicos de vídeos bajo demanda compatibles de X, YouTube e Instagram, de hasta 90 minutos. No admite contenido privado, restringido ni emisiones en directo. Procesa solo contenido que tengas permiso para usar."
       },
       {
@@ -1482,18 +1482,18 @@
   "tr": {
     "name": "Türkçe",
     "htmlLang": "tr",
-    "title": "Damas — Video metinleri, çeviri ve yapay zekâ araçları",
-    "description": "Herkese açık YouTube, Instagram ve X video bağlantılarını Damas ile metne, çeviriye, özete, zihin haritasına, kontrol listesine ve çalışma materyaline dönüştürün.",
+    "title": "Video bağlantısıyla deşifre ve çeviri | Damas",
+    "description": "YouTube, Instagram ve X’teki herkese açık videoları bağlantıdan metne dönüştürün. Damas ile 70 dilden birine çevirin, metni kopyalayın veya paylaşın.",
     "eyebrow": "Damas · Video bağlantısını yazıya çevirme",
-    "heroTitle": "Herkese açık video bağlantılarını kullanabileceğiniz metne dönüştürün.",
-    "heroDescription": "Fikirleri anlamak, plan yapmak ve önemli konuları çalışmak için deşifre, çeviri ve yapay zekâ araçlarını bir arada kullanın.",
+    "heroTitle": "İstediğiniz videoyu bağlantıdan metne dönüştürün ve dilediğiniz dile çevirin",
+    "heroDescription": "YouTube, Instagram veya X’teki en fazla 90 dakikalık herkese açık bir videonun bağlantısını yapıştırın. Konuşmayı özgün dilinde metne dönüştürün veya 70 dilden birine çevirin.",
     "heroNote": "Apple ile giriş yapın. İnternet gerekir. İşlemlerde medya dakikaları ve Insight kredileri kullanılır. Plan ve paketler uygulamada gösterilir.",
     "download": "App Store’dan indirin",
     "qrCodeLabel": "İndirmek için tarayın",
     "languageLabel": "Dil",
     "featuresTitle": "Anlayın. Planlayın. Öğrenin.",
     "featuresIntro": "Videoyla ne yapmak istediğinize göre bir araç seçin.",
-    "howTitle": "Bağlantıdan bir sonraki adıma.",
+    "howTitle": "Damas’ta üç adım",
     "screenshotsTitle": "Damas’a yakından bakın.",
     "screenshotsIntro": "İngilizce arayüz ve özgün örnek içerikle gösterilen gerçek iPhone ekranları.",
     "previewTitle": "İşleyişi videoda görün.",
@@ -1542,16 +1542,16 @@
     ],
     "steps": [
       {
-        "title": "Herkese açık video bağlantısı ekleyin",
-        "body": "İşleme hakkınız olan, desteklenen ve 90 dakikayı aşmayan bir video seçin."
+        "title": "Video bağlantısını yapıştırın",
+        "body": "YouTube, Instagram veya X’te işleme izniniz olan herkese açık bir videonun bağlantısını kopyalayıp Damas’a yapıştırın."
       },
       {
-        "title": "İhtiyacınız olan metni alın",
-        "body": "Deşifre veya çeviriyi seçin, maliyeti inceleyin ve işlemi onaylayın."
+        "title": "Dili seçin",
+        "body": "Özgün dilde deşifreyi seçin veya çeviri için hedef dili belirleyin. Onaylamadan önce işlem ücretini kontrol edin."
       },
       {
-        "title": "Fikirleri kullanın",
-        "body": "Deşifre metninden yapay zekâ çıktıları oluşturun; sonuçları inceleyin, düzenleyin ve kullanın."
+        "title": "Metni gözden geçirin ve paylaşın",
+        "body": "Metindeki adları ve sayıları videoyla karşılaştırın. Gerekli düzeltmeleri yaptıktan sonra metni kopyalayabilir veya paylaşabilirsiniz."
       }
     ],
     "facts": [
@@ -1575,7 +1575,7 @@
     ],
     "faqs": [
       {
-        "q": "Hangi video bağlantılarını kullanabilirim?",
+        "q": "Hangi video bağlantılarını metne dönüştürebilir veya çevirebilirim?",
         "a": "Damas; herkese açık, isteğe bağlı izlenebilen ve desteklenen X, YouTube ve Instagram video bağlantılarını 90 dakikaya kadar işler. Özel, erişimi kısıtlı içerikler ve canlı yayınlar desteklenmez. Yalnızca kullanma hakkınız olan içerikleri işleyin."
       },
       {

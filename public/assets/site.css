@@ -201,12 +201,11 @@
 }
 @layer components {
   .hero { grid-template-columns:1.04fr 1fr; gap:2.5rem; padding-block:72px 68px; }
-  .hero h1 { font-size:clamp(3rem, 4.8vw, 4.4rem); line-height:1.08; letter-spacing:-.055em; }
+  .hero h1 { font-size:clamp(2.4rem, 4.3vw, 3.8rem); line-height:1.1; letter-spacing:-.04em; }
   .hero .lead { font-size:1.15rem; max-width:32em; margin-block:1.8rem; }
   .hero-kicker { display:flex; align-items:center; gap:.6rem; letter-spacing:.1em; }
   .hero-kicker > span { color:#a25a38; font-size:1.6rem; line-height:1; }
-  .marked { position:relative; isolation:isolate; }
-  .marked::after { content:''; position:absolute; z-index:-1; height:.16em; background:#ebc3a6; border-radius:65% 35% 55% 30%; left:-.03em; right:-.03em; bottom:.05em; transform:rotate(-1deg); }
+  .marked { background:linear-gradient(#ebc3a6 0 0) left bottom .08em / 100% .12em no-repeat; }
   .hero-art { position:relative; isolation:isolate; background:transparent; box-shadow:none; border-radius:0; overflow:visible; }
   .hero-art picture { display:block; width:100%; max-width:540px; margin:auto; }
   .hero-art img { aspect-ratio:3 / 2; object-fit:contain; width:100%; }
@@ -285,7 +284,7 @@
   @media (min-width:1450px) { .hero { padding-block:82px 76px; } }
   @media (max-width:1020px) {
     .hero { gap:1.5rem; }
-    .hero h1 { font-size:clamp(2.8rem,5vw,3.6rem); }
+    .hero h1 { font-size:clamp(2rem,4.5vw,2.8rem); }
     .outcome { grid-template-columns:1fr; gap:2.5rem; }
     .outcome-copy { max-width:680px; }
     .screens-pair { width:min(100%,620px); margin-inline:auto; }
@@ -298,7 +297,7 @@
     .site-header { padding-block:15px; }
     .site-header nav { font-size:.8rem; }
     .hero { grid-template-columns:1fr; padding-block:42px 36px; gap:2.3rem; }
-    .hero h1 { font-size:clamp(2.75rem,9.4vw,4rem); }
+    .hero h1 { font-size:clamp(2rem,9.5vw,3.25rem); }
     .hero .lead { font-size:1.08rem; margin-block:1.5rem; }
     .hero-art { width:min(100%,440px); margin-inline:auto; }
     .hero-art picture { width:min(100%,380px); }
