@@ -35,7 +35,7 @@ test('all localized landing pages expose the complete feature story and navigati
     import {load} from 'cheerio';
     import {loadPosts} from './src/posts.ts';
     import {home} from './src/render.ts';
-    import {locales,localPath,origin} from './src/site.ts';
+    import {locales,localPath,origin,texts} from './src/site.ts';
     const copy=JSON.parse(readFileSync('src/content/landing.json','utf8'));
     const posts=loadPosts();
     for(const locale of locales){
@@ -46,6 +46,21 @@ test('all localized landing pages expose the complete feature story and navigati
       assert.equal(l.controls.length,3);
       assert.ok(l.faqs.length>=6);
       assert.equal($('h1').length,1);
+      assert.equal($('h1').text(),texts[locale].heroTitle,locale+' headline');
+      assert.equal($('.hero .lead').text(),l.heroDescription);
+      for (const term of ['YouTube','Instagram','X','70']) {
+        assert.ok(l.heroDescription.includes(term),locale+' missing '+term+' in the introduction');
+        assert.ok(l.description.includes(term),locale+' missing '+term+' in the search description');
+      }
+      assert.ok(l.heroDescription.includes('90'),locale+' missing video length limit');
+      assert.equal($('title').text(),l.title);
+      assert.equal($('meta[name="description"]').attr('content'),l.description);
+      for (const [attr,prefix] of [['property','og'],['name','twitter']]) {
+        const meta=key=>$('meta['+attr+'="'+prefix+':'+key+'"]').attr('content');
+        assert.equal(meta('title'),l.title);
+        assert.equal(meta('description'),l.description);
+        assert.equal(meta('image:alt'),l.heroArtAlt);
+      }
       assert.equal($('#features').length,1);
       assert.equal($('.outcome').length,3);
       assert.equal($('.app-screen').length,6);
@@ -60,9 +75,14 @@ test('all localized landing pages expose the complete feature story and navigati
       }
       const graph=JSON.parse($('script[type="application/ld+json"]').text())['@graph'];
       const app=graph.find(item=>item['@type']==='MobileApplication');
+      assert.equal(app.description,l.description);
       assert.equal(app.screenshot.length,5);
       for(const url of app.screenshot) assert.ok(existsSync('public'+new URL(url).pathname));
-      assert.ok($('.featured-guides .guide-card').length>=3&&$('.featured-guides .guide-card').length<=6);
+      const featured=$('.featured-guides .guide-card').toArray().map(card=>$(card).attr('href'));
+      assert.equal(featured.length,6);
+      for(const slug of ['transcribe-instagram-reel','transcribe-x-video','translate-social-video-iphone']){
+        assert.ok(featured.includes(localPath(locale,'/guides/'+slug+'/')),locale+' missing featured guide '+slug);
+      }
       assert.equal($('.all-guides a').attr('href'),localPath(locale,'/guides/'));
       assert.equal($('video').length,0,'Outdated preview should remain download-only');
       assert.equal($('script:not([type="application/ld+json"])').length,0);
