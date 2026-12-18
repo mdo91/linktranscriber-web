@@ -4,7 +4,7 @@ description: "Séparez la parole d’un Reel public des textes visibles, vérifi
 slug: "instagram-speech-caption-check"
 locale: "fr"
 publishedAt: "2026-10-29"
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-18"
 status: "published"
 primaryQuery: "transcription vidéo instagram"
 topics: ["Parole et texte à l’écran"]
@@ -13,7 +13,7 @@ related: ["transcribe-social-video-link-iphone","translate-social-video-iphone",
 translationKey: "instagram-speech-caption-check"
 ---
 
-Pour obtenir une transcription vidéo Instagram sans mélanger les sources, utilisez Damas pour transcrire la parole d’un Reel public compatible, puis regardez vous-même les textes à l’écran. Conservez séparément les mots entendus, les mots lus et leurs éventuels désaccords. Damas fournit un texte modifiable et copiable ; cette comparaison reste manuelle.
+Pour obtenir une transcription vidéo Instagram sans mélanger les sources, utilisez Damas pour transcrire la parole d’un Reel public compatible, puis regardez vous-même les textes à l’écran. Conservez séparément les mots entendus, les mots lus et leurs éventuels désaccords. Damas fournit un texte modifiable et copiable ; cette comparaison reste manuelle. La légende de la publication est une troisième source : lisez-la séparément de la voix et du texte incrusté dans la vidéo.
 
 Sur iPhone, il faut iOS 18.6 ou ultérieur et Internet. Connectez-vous avec Apple pour le traitement en ligne et les achats, puis consultez le consentement au traitement par IA. Le traitement utilise des minutes de média et des crédits Insight : vérifiez vos soldes, l’historique et le coût avant de confirmer. Les offres et recharges facultatives sont présentées dans l’app.
 
@@ -27,7 +27,7 @@ Damas accepte les liens vidéo publics à la demande de YouTube, Instagram et X 
 4. Attendez le résultat, puis réécoutez la vidéo en lisant le texte. Corrigez seulement ce que le son permet de confirmer.
 5. Regardez le même passage et relevez les textes visibles dans une note séparée, avant de modifier et copier votre note finale.
 
-Cette image illustre la lecture d’une transcription sur iPhone. Elle ne montre pas une extraction de sous-titres ni une fonction de comparaison.
+Par exemple, dans un Reel de cuisine fictif, la voix dit « cuire 20 minutes », l’écran affiche « 25 minutes » et la légende de la publication indique « vérifier après 15 minutes ». Réécoutez la consigne et lisez séparément les deux textes. Notez chaque durée avec sa source, sans remplacer la parole par l’une des deux autres. Si la différence compte, demandez une précision à la personne qui a publié le Reel avant de cuisiner ou de traduire la consigne.
 
 ## Trois rubriques pour les passages discordants
 

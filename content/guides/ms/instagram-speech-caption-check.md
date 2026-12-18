@@ -4,7 +4,7 @@ description: "Asingkan pertuturan Reel awam daripada tulisan pada skrin dan simp
 slug: "instagram-speech-caption-check"
 locale: "ms"
 publishedAt: "2026-10-29"
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-18"
 status: "published"
 primaryQuery: "tukar pertuturan dalam Instagram Reels awam kepada teks"
 topics: ["Pertuturan dan teks pada skrin"]
@@ -13,7 +13,7 @@ related: ["transcribe-social-video-link-iphone","translate-social-video-iphone",
 translationKey: "instagram-speech-caption-check"
 ---
 
-Untuk menukar pertuturan dalam Instagram Reels awam kepada teks, gunakan transkripsi Damas bagi pautan yang disokong, kemudian baca teks pada skrin sendiri. Catat pertuturan, tulisan yang dilihat dan percanggahan secara berasingan. Damas menyediakan teks boleh sunting dan salin; perbandingan ini ialah kerja manual anda.
+Untuk menukar pertuturan dalam Instagram Reels awam kepada teks, gunakan transkripsi Damas bagi pautan yang disokong, kemudian baca teks pada skrin sendiri. Catat pertuturan, tulisan yang dilihat dan percanggahan secara berasingan. Damas menyediakan teks boleh sunting dan salin; perbandingan ini ialah kerja manual anda. Kapsyen kiriman ialah sumber ketiga: baca secara berasingan daripada suara dan tulisan dalam video.
 
 Pada iPhone, gunakan iOS 18.6 atau lebih baharu dan internet. Daftar masuk dengan Apple untuk pemprosesan dalam talian dan pembelian, serta semak persetujuan pemprosesan AI. Pemprosesan menggunakan minit media dan kredit Insight: semak baki, sejarah penggunaan dan kos sebelum mengesahkan. Pelan dan pek tambah nilai pilihan ditunjukkan dalam app.
 
@@ -27,7 +27,7 @@ Damas menyokong pautan video awam atas permintaan YouTube, Instagram dan X sehin
 4. Tunggu hasil, kemudian dengar semula rakaman sambil membaca transkrip. Betulkan perkataan hanya apabila audio menyokong pembetulan itu.
 5. Tonton bahagian yang sama untuk membaca teks pada skrin. Simpan maklumat visual dalam nota berasingan sebelum menyunting dan menyalin nota akhir.
 
-Imej ini menunjukkan paparan transkrip iPhone, bukan demonstrasi pengekstrakan sari kata atau ciri perbandingan.
+Contohnya, dalam Reel masakan rekaan, suara berkata “bakar 20 minit”, skrin memaparkan “25 minit”, dan kapsyen kiriman menyebut “periksa selepas 15 minit”. Dengar semula arahan dan baca kedua-dua teks secara berasingan. Catat setiap masa bersama sumbernya tanpa menggantikan masa yang disebut. Jika perbezaan itu penting, tanyakan kepada penerbit sebelum memasak atau menterjemahkan arahan.
 
 ## Tiga catatan apabila maklumat berbeza
 

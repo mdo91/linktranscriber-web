@@ -4,7 +4,7 @@ description: "Separa la voz de un Reel público de sus textos en pantalla, compr
 slug: "instagram-speech-caption-check"
 locale: "es"
 publishedAt: "2026-10-29"
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-18"
 status: "published"
 primaryQuery: "transcribir video instagram"
 topics: ["Voz y texto en pantalla"]
@@ -13,7 +13,7 @@ related: ["transcribe-social-video-link-iphone","translate-social-video-iphone",
 translationKey: "instagram-speech-caption-check"
 ---
 
-Para transcribir un vídeo de Instagram sin mezclar fuentes, usa Damas para obtener la voz de un Reel público compatible y lee los textos en pantalla por separado. Registra lo que has oído, lo que has leído y las discrepancias en campos distintos. Damas proporciona texto editable y copiable; la comparación es manual.
+Para transcribir un vídeo de Instagram sin mezclar fuentes, usa Damas para obtener la voz de un Reel público compatible y lee los textos en pantalla por separado. Registra lo que has oído, lo que has leído y las discrepancias en campos distintos. Damas proporciona texto editable y copiable; la comparación es manual. La descripción de la publicación es una tercera fuente: léela por separado de la voz y del texto dentro del vídeo.
 
 En iPhone necesitas iOS 18.6 o posterior e internet. Inicia sesión con Apple para el procesamiento en línea y las compras, y revisa el consentimiento de IA. El procesamiento utiliza minutos de contenido y créditos Insight: comprueba saldos, historial y coste antes de confirmar. Los planes y las recargas opcionales se muestran en la app.
 
@@ -27,7 +27,7 @@ Damas admite enlaces de vídeos públicos bajo demanda de YouTube, Instagram y X
 4. Espera al resultado y escucha la fuente mientras lees el texto. Corrige palabras dudosas solo cuando el audio respalde la corrección.
 5. Mira el mismo pasaje y anota los textos visibles por separado antes de editar y copiar la nota final.
 
-La imagen ilustra la vista de transcripción del iPhone. No demuestra extracción de subtítulos ni una función de comparación.
+Por ejemplo, imagina un Reel de cocina ficticio en el que la voz dice «hornea 20 minutos», la pantalla muestra «25 minutos» y la descripción de la publicación indica «comprueba a los 15 minutos». Vuelve a escuchar la instrucción y lee los dos textos por separado. Anota cada tiempo con su fuente, sin sustituir el tiempo pronunciado por otro. Si la diferencia importa, pide una aclaración a quien lo publicó antes de cocinar o traducir la instrucción.
 
 ## Tres campos para los pasajes discrepantes
 
