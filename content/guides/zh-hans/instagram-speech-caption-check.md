@@ -4,7 +4,7 @@ description: "把公开 Reel 的语音与画面字幕分开核查，保留分歧
 slug: "instagram-speech-caption-check"
 locale: "zh-hans"
 publishedAt: "2026-10-29"
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-18"
 status: "published"
 primaryQuery: "公开 Instagram Reels 语音转文字"
 topics: ["语音与画面文字"]
@@ -13,7 +13,7 @@ related: ["transcribe-social-video-link-iphone","translate-social-video-iphone",
 translationKey: "instagram-speech-caption-check"
 ---
 
-把公开 Instagram Reels 语音转文字时，先用 Damas 转写支持的公开链接，再自己查看画面字幕。将听到的发言、看到的文字和两者的分歧分别记录，避免把屏幕上的字当成原话。Damas 提供可编辑、可复制的文字稿，这种对照记录由您手动完成。
+把公开 Instagram Reels 语音转文字时，先用 Damas 转写支持的公开链接，再自己查看画面字幕。将听到的发言、看到的文字和两者的分歧分别记录，避免把屏幕上的字当成原话。Damas 提供可编辑、可复制的文字稿，这种对照记录由您手动完成。 帖子的配文是第三种来源，要与声音和视频画面中的文字分开阅读。
 
 在 iPhone 上需要 iOS 18.6 或更高版本和互联网连接。在线处理和购买需要通过 Apple 登录，并查看 AI 处理同意说明。处理使用媒体分钟数和 Insight 点数：确认前请检查余额、使用记录和处理费用。可用方案和可选加购包会在应用内显示。
 
@@ -27,7 +27,7 @@ Damas 支持最长 90 分钟的 YouTube、Instagram 和 X 公开点播视频链�
 4. 等待完成，边读文字稿边重听原视频。只在音频能够支持时修正不确定的词。
 5. 查看同一段画面的字幕，把只在画面出现的信息另记，再编辑、复制最终笔记。
 
-此图展示 iPhone 的文字稿视图，并不演示字幕提取或对照功能。
+例如，在一个虚构的烹饪 Reel 中，声音说“烤20分钟”，画面写“25分钟”，帖子配文却说“15分钟后检查”。重听这条指示，分别阅读两处文字，并给每个时间标明来源；不要用文字中的时间替换听到的时间。如果差异会影响操作，请在烹饪或翻译指示前向发布者确认。
 
 ## 遇到分歧时保留三项记录
 

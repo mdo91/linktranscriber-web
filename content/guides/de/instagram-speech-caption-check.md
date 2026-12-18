@@ -4,7 +4,7 @@ description: "Trennen Sie gesprochene Wörter und Einblendungen eines öffentlic
 slug: "instagram-speech-caption-check"
 locale: "de"
 publishedAt: "2026-10-29"
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-18"
 status: "published"
 primaryQuery: "instagram video transkribieren"
 topics: ["Sprache und Bildschirmtext"]
@@ -13,7 +13,7 @@ related: ["transcribe-social-video-link-iphone","translate-social-video-iphone",
 translationKey: "instagram-speech-caption-check"
 ---
 
-Um ein Instagram-Video zu transkribieren, ohne Quellen zu vermischen, lassen Sie Damas die Sprache eines unterstützten öffentlichen Reels verschriftlichen. Lesen Sie eingeblendete Texte anschließend selbst. Halten Sie Gehörtes, Gelesenes und mögliche Widersprüche getrennt fest. Damas liefert bearbeitbaren und kopierbaren Text; den Vergleich führen Sie selbst durch.
+Um ein Instagram-Video zu transkribieren, ohne Quellen zu vermischen, lassen Sie Damas die Sprache eines unterstützten öffentlichen Reels verschriftlichen. Lesen Sie eingeblendete Texte anschließend selbst. Halten Sie Gehörtes, Gelesenes und mögliche Widersprüche getrennt fest. Damas liefert bearbeitbaren und kopierbaren Text; den Vergleich führen Sie selbst durch. Die Beitragsbeschreibung ist eine dritte Quelle: Lesen Sie sie getrennt von der Stimme und dem Text im Video.
 
 Auf dem iPhone benötigen Sie iOS 18.6 oder neuer und Internet. Melden Sie sich für die Online-Verarbeitung und Käufe mit Apple an und lesen Sie die Einwilligung zur KI-Verarbeitung. Die Verarbeitung nutzt Medienminuten und Insight-Guthaben: Prüfen Sie Guthaben, Nutzungsverlauf und Kosten vor der Bestätigung. Verfügbare Tarife und optionale Zusatzpakete stehen in der App.
 
@@ -27,7 +27,7 @@ Damas unterstützt öffentliche YouTube-, Instagram- und X-Videolinks auf Abruf 
 4. Warten Sie auf das Ergebnis und hören Sie die Quelle beim Lesen erneut an. Ändern Sie unsichere Wörter nur, wenn der Ton die Korrektur stützt.
 5. Sehen Sie dieselbe Stelle an und notieren Sie eingeblendete Wörter getrennt, bevor Sie die fertige Notiz bearbeiten und kopieren.
 
-Das Bild zeigt die Transkriptansicht auf dem iPhone. Es belegt keine Texterkennung aus Bildern oder Vergleichsfunktion.
+In einem erfundenen Koch-Reel sagt die Stimme zum Beispiel „20 Minuten backen“, im Bild stehen „25 Minuten“ und in der Beitragsbeschreibung „nach 15 Minuten prüfen“. Hören Sie die Anweisung erneut und lesen Sie beide Texte getrennt. Notieren Sie jede Zeit mit ihrer Quelle, ohne die gesprochene Zeit durch eine andere zu ersetzen. Ist der Unterschied entscheidend, fragen Sie vor dem Backen oder Übersetzen bei der veröffentlichenden Person nach.
 
 ## Drei Einträge für widersprüchliche Stellen
 

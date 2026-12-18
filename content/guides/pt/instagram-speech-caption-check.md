@@ -4,7 +4,7 @@ description: "Separe a fala de um Reel público dos textos na tela, confira dive
 slug: "instagram-speech-caption-check"
 locale: "pt"
 publishedAt: "2026-10-29"
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-18"
 status: "published"
 primaryQuery: "transcrever vídeo instagram"
 topics: ["Fala e texto na tela"]
@@ -13,7 +13,7 @@ related: ["transcribe-social-video-link-iphone","translate-social-video-iphone",
 translationKey: "instagram-speech-caption-check"
 ---
 
-Para transcrever um vídeo do Instagram sem misturar fontes, use o Damas para obter a fala de um Reel público compatível e leia os textos na tela separadamente. Registre o que ouviu, o que leu e as divergências em campos distintos. O Damas fornece texto editável e copiável; essa comparação é manual.
+Para transcrever um vídeo do Instagram sem misturar fontes, use o Damas para obter a fala de um Reel público compatível e leia os textos na tela separadamente. Registre o que ouviu, o que leu e as divergências em campos distintos. O Damas fornece texto editável e copiável; essa comparação é manual. A legenda da publicação é uma terceira fonte: leia-a separadamente da voz e do texto dentro do vídeo.
 
 No iPhone, use iOS 18.6 ou posterior e internet. Inicie sessão com a Apple para processamento online e compras e confira o consentimento de IA. O processamento usa minutos de mídia e créditos Insight: confira saldos, histórico e custo antes de confirmar. Os planos e pacotes adicionais opcionais aparecem no app.
 
@@ -27,7 +27,7 @@ O Damas aceita links de vídeos públicos sob demanda do YouTube, Instagram e X 
 4. Aguarde o resultado e ouça a fonte enquanto lê o texto. Corrija palavras incertas somente quando o áudio sustentar a correção.
 5. Assista ao mesmo trecho e anote o texto visível separadamente antes de editar e copiar a nota final.
 
-A imagem ilustra a visualização da transcrição no iPhone. Não demonstra extração de legendas nem um recurso de comparação.
+Por exemplo, imagine um Reel fictício de culinária em que a voz diz “asse por 20 minutos”, a tela mostra “25 minutos” e a legenda da publicação diz “verifique após 15 minutos”. Ouça a instrução de novo e leia os dois textos separadamente. Anote cada tempo com sua fonte, sem substituir o tempo falado por um dos outros. Se a diferença for importante, peça esclarecimento a quem publicou antes de cozinhar ou traduzir a instrução.
 
 ## Três campos para trechos divergentes
 

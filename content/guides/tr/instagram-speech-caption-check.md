@@ -4,7 +4,7 @@ description: "Reels konuşmasını ekran yazısından ayırın; uyuşmazlıklar�
 slug: "instagram-speech-caption-check"
 locale: "tr"
 publishedAt: "2026-10-29"
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-18"
 status: "published"
 primaryQuery: "instagram video metne çevirme"
 topics: ["Konuşma ve ekran yazısı"]
@@ -13,7 +13,7 @@ related: ["transcribe-social-video-link-iphone","translate-social-video-iphone",
 translationKey: "instagram-speech-caption-check"
 ---
 
-Instagram videosunu metne çevirirken konuşmayla ekran yazısını ayırmak için, desteklenen herkese açık Reels bağlantısını Damas’ta yazıya çevirin; ekrandaki yazıları ayrıca kendiniz okuyun. Duyduğunuzu, gördüğünüzü ve aradaki uyuşmazlığı ayrı kaydedin. Damas düzenlenip kopyalanabilen metin sağlar; bu karşılaştırmayı elle yaparsınız.
+Instagram videosunu metne çevirirken konuşmayla ekran yazısını ayırmak için, desteklenen herkese açık Reels bağlantısını Damas’ta yazıya çevirin; ekrandaki yazıları ayrıca kendiniz okuyun. Duyduğunuzu, gördüğünüzü ve aradaki uyuşmazlığı ayrı kaydedin. Damas düzenlenip kopyalanabilen metin sağlar; bu karşılaştırmayı elle yaparsınız. Gönderi açıklaması üçüncü bir kaynaktır; onu ses ve videonun içindeki yazıdan ayrı okuyun.
 
 iPhone’da iOS 18.6 veya sonrası ve internet bağlantısı gerekir. Çevrimiçi işleme ve satın almalar için Apple ile giriş yapın ve yapay zekâ işleme onayını inceleyin. İşleme, medya dakikaları ve Insight kredileri kullanır: onaylamadan önce bakiyeleri, kullanım geçmişini ve maliyeti kontrol edin. Planlar ve isteğe bağlı ek paketler uygulamada gösterilir.
 
@@ -27,7 +27,7 @@ Damas, YouTube, Instagram ve X üzerindeki 90 dakikaya kadar herkese açık, ist
 4. İşleme bitince dökümü okurken kaynağı yeniden dinleyin. Belirsiz sözcükleri yalnızca ses düzeltmeyi destekliyorsa değiştirin.
 5. Aynı bölümü izleyip görünen yazıları ayrı not edin. Ardından son notu düzenleyip kopyalayın.
 
-Görsel iPhone döküm görünümünü gösterir. Altyazı çıkarma veya karşılaştırma özelliğinin gösterimi değildir.
+Örneğin kurmaca bir yemek Reels videosunda ses “20 dakika pişirin”, ekran “25 dakika”, gönderi açıklaması ise “15 dakika sonra kontrol edin” desin. Talimatı yeniden dinleyin ve iki yazıyı ayrı ayrı okuyun. Her süreyi kaynağıyla not edin; söylenen süreyi yazılı olanla değiştirmeyin. Fark önemliyse pişirmeden veya talimatı çevirmeden önce paylaşan kişiden açıklama isteyin.
 
 ## Uyuşmayan bölüm için üç kayıt tutun
 

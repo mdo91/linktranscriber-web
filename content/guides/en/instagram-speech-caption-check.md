@@ -4,7 +4,7 @@ description: "Keep a public Reel’s spoken words separate from visible captions
 slug: "instagram-speech-caption-check"
 locale: "en"
 publishedAt: "2026-10-29"
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-18"
 status: "published"
 primaryQuery: "instagram video transcript"
 topics: ["Speech and captions"]
@@ -13,7 +13,7 @@ related: ["transcribe-social-video-link-iphone","translate-social-video-iphone",
 translationKey: "instagram-speech-caption-check"
 ---
 
-To make an Instagram video transcript without mixing sources, use Damas to transcribe the speech from a supported public Reel, then inspect the visible captions yourself. Keep what you heard, what you read on screen and any disagreement in separate records. Damas supplies editable, copyable text; this comparison is your manual work.
+To make an Instagram video transcript without mixing sources, use Damas to transcribe the speech from a supported public Reel, then inspect the visible captions yourself. Keep what you heard, what you read on screen and any disagreement in separate records. Damas supplies editable, copyable text; this comparison is your manual work. The post caption is a third source: read it separately from the voice and the words inside the video.
 
 On iPhone, use iOS 18.6 or later and an internet connection. Sign in with Apple for online processing and purchases, and review the AI processing consent. Processing uses media minutes and Insight credits: check balances, usage history and the cost before confirming. Available plans and optional top-up packs are shown in the app.
 
@@ -27,7 +27,7 @@ Damas supports public, on-demand YouTube, Instagram and X video links up to 90 m
 4. Wait for processing, then replay the source while reading the transcript. Correct uncertain words only when the audio supports the correction.
 5. Watch the same passage for visible captions. Record screen-only information separately before editing and copying your final note.
 
-The existing image illustrates the iPhone transcript view. It does not demonstrate caption extraction or a comparison feature.
+For example, imagine a cooking Reel where the speaker says “bake for 20 minutes”, the screen says “25 minutes”, and the post caption says “check after 15 minutes”. Replay the instruction and read both texts separately. Record each with its source; do not replace the spoken time with either written time. If the difference matters, ask the creator before cooking or translating the instruction.
 
 ## Keep three records when the words disagree
 
