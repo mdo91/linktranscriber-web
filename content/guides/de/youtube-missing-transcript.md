@@ -4,7 +4,7 @@ description: "Prüfen Sie fehlenden Plattformtext, Quellzugang und hörbare Spra
 slug: "youtube-missing-transcript"
 locale: "de"
 publishedAt: "2026-11-17"
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-19"
 status: "published"
 primaryQuery: "Was prüfen, wenn ein öffentliches YouTube Video kein verfügbares Transkript hat?"
 topics: ["Fehlende Videotranskripte"]
@@ -25,6 +25,8 @@ Auf dem iPhone benötigen Sie iOS 18.6 oder neuer und Internet. Melden Sie sich 
 | Zugang zur Aufnahme | Bei privater, eingeschränkter, live übertragener oder unzugänglicher Quelle stoppen. |
 | Sprache: nur Musik und Schrift | Schrift selbst im Bild lesen; Sprachtranskription belegt keine Texterkennung aus Bildern. |
 | Ein wichtiges Wort ist nicht hörbar | Ungeklärt lassen; ein plausibler erzeugter Satz bestätigt es nicht. |
+
+Beispiel: Eine öffentliche Anleitung spielt ab, aber ein Transkript ist nicht auffindbar. Prüfen Sie, ob im Player Untertitel verfügbar sind und die gesuchte Stelle abdecken. Fehlt auch dort Text, kopieren Sie den Videolink für den unten beschriebenen Transkriptionsversuch. Ist schon das Video nicht zugänglich, bitten Sie die veröffentlichende Person um eine zugängliche Quelle; eine fehlende Textansicht ist kein Beleg für eine Zugangssperre.
 
 Notieren Sie Link, Titel, Dauer und benötigte Passage. Beschreiben Sie nur Beobachtungen, ohne Gründe für fehlende Untertitel zu vermuten. Damas umgeht keine Zugangssperren.
 

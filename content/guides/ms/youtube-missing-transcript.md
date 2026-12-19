@@ -4,7 +4,7 @@ description: "Semak akses sumber dan pertuturan apabila teks YouTube tiada, kemu
 slug: "youtube-missing-transcript"
 locale: "ms"
 publishedAt: "2026-11-17"
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-19"
 status: "published"
 primaryQuery: "Apa yang perlu disemak apabila video YouTube awam tiada transkrip yang boleh dibaca?"
 topics: ["Masalah transkrip video"]
@@ -25,6 +25,8 @@ Pada iPhone, gunakan iOS 18.6 atau lebih baharu dan internet. Daftar masuk denga
 | Rakaman peribadi, terhad, langsung atau tidak boleh diakses | Berhenti; Damas tidak memintas sekatan akses. |
 | Hanya muzik dan tulisan skrin | Baca sendiri; transkripsi pertuturan tidak membuktikan pengekstrakan teks imej. |
 | Perkataan penting tidak dapat didengar | Biarkan belum disahkan; ayat terjana yang lancar bukan bukti audio. |
+
+Contohnya, jika kuliah awam boleh dimainkan tetapi transkrip tidak ditemui, semak sama ada sari kata tersedia dalam pemain dan meliputi bahagian yang diperlukan. Jika sari kata juga tiada tetapi suara kedengaran, salin pautan video dan semak syarat sebelum mencuba aliran di bawah. Jika video sendiri tidak boleh dibuka, minta sumber yang boleh diakses daripada penerbit.
 
 Simpan pautan asal, tajuk, tempoh dan bahagian diperlukan. Jangan teka sebab sari kata tiada. Catat hanya perkara yang dapat diperhatikan.
 

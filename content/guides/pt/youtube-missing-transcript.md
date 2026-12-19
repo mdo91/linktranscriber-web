@@ -4,7 +4,7 @@ description: "Confira acesso e fala quando o texto do YouTube não aparece. Deci
 slug: "youtube-missing-transcript"
 locale: "pt"
 publishedAt: "2026-11-17"
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-19"
 status: "published"
 primaryQuery: "O que verificar quando um vídeo público do YouTube não tem transcrição disponível?"
 topics: ["Problemas com transcrições"]
@@ -25,6 +25,8 @@ No iPhone, use iOS 18.6 ou posterior e internet. Inicie sessão com a Apple para
 | Gravação privada, restrita, ao vivo ou inacessível | Pare; o Damas não contorna restrições de acesso. |
 | Só música e escrita na imagem | Leia por conta própria; transcrever fala não comprova extração de texto da imagem. |
 | Uma palavra importante não pode ser ouvida | Deixe pendente; uma frase gerada plausível não confirma o áudio. |
+
+Por exemplo, se uma aula pública reproduz normalmente, mas a transcrição não aparece, confira se o player oferece legendas e se elas cobrem o trecho necessário. Se também faltarem legendas, mas a fala for audível, copie o link do vídeo e confira os requisitos antes de tentar o fluxo abaixo. Se o próprio vídeo não abrir, peça ao responsável uma fonte acessível.
 
 Guarde link original, título, duração e trecho necessário. Não atribua uma causa à ausência de legendas. Registre apenas o que você observou.
 

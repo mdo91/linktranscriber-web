@@ -4,7 +4,7 @@ description: "Separate a missing YouTube transcript from an inaccessible source 
 slug: "youtube-missing-transcript"
 locale: "en"
 publishedAt: "2026-11-04"
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-19"
 status: "published"
 primaryQuery: "youtube video doesn t have transcript"
 topics: ["Missing transcript"]
@@ -27,6 +27,8 @@ Open the original video and listen to the passage you need. Keep its link and ti
 | The recording is private, restricted, live or inaccessible | Stop this workflow. Damas cannot bypass those source restrictions. |
 | The passage contains only music and written information | Read the visual information yourself within your permissions. Speech transcription does not establish extraction of writing from the image. |
 | Speech is present but a crucial word cannot be heard | Keep that word unresolved. A generated sentence cannot verify audio you cannot check. |
+
+For example, if a public workshop recording plays but its transcript is missing, check whether captions are available in the player and whether they cover the passage you need. Captions and a readable transcript are different views; either may be unavailable to you. If the audio plays, copy the video link and try the eligible speech workflow below. If the video itself cannot be opened, stop and ask the owner for an accessible source instead.
 
 These are manual decisions, not an automatic diagnostic feature. The published product facts do not establish why a particular YouTube transcript is absent or whether a particular link will process successfully. There is no verified YouTube menu repair procedure in this guide.
 

@@ -4,7 +4,7 @@ description: "Distinguez sous-titres absents, source inaccessible et parole ince
 slug: "youtube-translation-without-captions"
 locale: "fr"
 publishedAt: "2026-11-04"
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-19"
 status: "published"
 primaryQuery: "traduire une video youtube sans sous titre"
 topics: ["Traduction sans sous-titres disponibles"]
@@ -43,6 +43,8 @@ Damas accepte les liens vidéo publics à la demande compatibles de YouTube, Ins
 Si une demande échoue, vérifiez le lien, l’accès, la durée, la connexion et les conditions affichées dans l’application. Notez le message réel pour votre suivi. N’attribuez pas l’échec aux sous-titres absents sans preuve et ne multipliez pas les demandes inchangées sur une source inaccessible. Choisissez une autre source autorisée si nécessaire.
 
 ## Sans texte source lisible, garder des contrôles séparés
+
+Par exemple, dans une consigne fictive en anglais, « do not heat the mixture » peut devenir à tort « chauffez le mélange ». Avant de suivre la consigne en français, faites écouter la phrase entière à une personne qui comprend les deux langues et vérifiez la négation. Si elle reste inaudible, notez « consigne incertaine » et ne déduisez pas une action du texte traduit.
 
 Créez deux états de contrôle dans votre note : « texte obtenu » et « sens vérifié ». Le premier constate un résultat technique ; le second exige une vérification de la parole et du sens. Deux textes IA cohérents ne remplacent pas cette vérification. L’absence de sous-titres ne rend pas la transcription générée automatiquement fiable.
 
