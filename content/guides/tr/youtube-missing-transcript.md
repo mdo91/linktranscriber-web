@@ -4,7 +4,7 @@ description: "YouTube metni yoksa erişimi ve duyulan konuşmayı kontrol edin. 
 slug: "youtube-missing-transcript"
 locale: "tr"
 publishedAt: "2026-11-17"
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-19"
 status: "published"
 primaryQuery: "Herkese açık YouTube videosunda döküm bulunamadığında önce ne kontrol edilmeli?"
 topics: ["Video dökümü sorunları"]
@@ -25,6 +25,8 @@ iPhone’da iOS 18.6 veya sonrası ve internet bağlantısı gerekir. Çevrimiç
 | Kayıt özel, kısıtlı, canlı veya erişilemez | Durun; Damas erişim kısıtlarını aşmaz. |
 | Yalnızca müzik ve ekranda yazı var | Kendiniz okuyun; konuşma dökümü görüntüden yazı çıkarıldığını göstermez. |
 | Önemli sözcük duyulamıyor | Belirsiz bırakın; akıcı üretilmiş cümle sesi doğrulamaz. |
+
+Örneğin herkese açık bir ders oynuyor ama dökümü bulunamıyorsa oynatıcıda altyazı olup olmadığını ve gereken bölümü kapsayıp kapsamadığını kontrol edin. Altyazı da yoksa ama konuşma duyuluyorsa video bağlantısını kopyalayıp aşağıdaki denemeden önce koşulları kontrol edin. Videonun kendisi açılmıyorsa yayıncıdan erişilebilir bir kaynak isteyin.
 
 Özgün bağlantıyı, başlığı, süreyi ve gereken bölümü saklayın. Altyazının neden eksik olduğunu tahmin etmek yerine gözlediğiniz durumu kaydedin.
 

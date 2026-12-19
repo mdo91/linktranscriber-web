@@ -1,10 +1,10 @@
 ---
-title: "¿Qué puedo hacer si un vídeo de YouTube no tiene subtítulos para obtener su texto?"
+title: "¿Cómo obtener el texto de un vídeo de YouTube sin subtítulos?"
 description: "Distingue la ausencia de subtítulos, un enlace inaccesible y una voz inaudible antes de intentar una transcripción con Damas."
 slug: "youtube-missing-transcript"
 locale: "es"
 publishedAt: "2026-11-04"
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-19"
 status: "published"
 primaryQuery: "transcribir video de youtube a texto sin subtitulos"
 topics: ["Texto sin subtítulos disponibles"]
@@ -27,6 +27,8 @@ Abre el vídeo original y escucha el pasaje necesario. Guarda enlace y título e
 | El vídeo es privado, restringido, está en directo o no es accesible | Detén este método. Damas no evita esas restricciones. |
 | El pasaje solo contiene música y texto en pantalla | Lee la información visual por tu cuenta dentro de tus permisos. Transcribir la voz no establece extracción de letras de una imagen. |
 | Hay voz, pero una palabra importante no se entiende | Déjala pendiente. Una frase generada no permite verificar un audio que no puedes comprobar. |
+
+Por ejemplo, si una clase pública se reproduce pero no ves subtítulos, comprueba si hay una transcripción disponible y si incluye el pasaje que necesitas. Si tampoco encuentras texto, pero sí oyes la voz, copia el enlace del vídeo y comprueba los requisitos antes de probar el flujo siguiente. Si el vídeo mismo no se abre, pide al autor una fuente accesible.
 
 Estas decisiones son manuales, sin diagnóstico automático. La información pública del producto no explica por qué falta el texto de un vídeo concreto ni demuestra que ese enlace vaya a procesarse. Este método tampoco proporciona una reparación verificada de los menús de YouTube.
 
