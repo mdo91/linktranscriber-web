@@ -4,7 +4,7 @@ description: "Traduza a fala de um vídeo público do YouTube para texto no Dama
 slug: "translate-social-video-iphone"
 locale: "pt"
 publishedAt: "2026-10-20"
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-20"
 status: "published"
 primaryQuery: "traduzir vídeo youtube"
 topics: ["traduzir vídeo do YouTube", "tradução de fala", "iPhone"]
@@ -20,6 +20,10 @@ No iPhone, use iOS 18.6 ou posterior e internet. Inicie sessão com a Apple para
 ## Prepare um link compatível
 
 O vídeo precisa ser público, estar disponível sob demanda e ter até 90 minutos. Conteúdo privado, restrito e ao vivo não é compatível.
+
+Se não encontrar transcrição ou legendas no YouTube, reproduza o vídeo e confira se há fala audível. Se o próprio vídeo estiver inacessível, pare e peça ao responsável uma fonte acessível. Se a gravação pública for compatível e tiver fala, informe o link no Damas e tente a transcrição no idioma original; escolha a tradução quando quiser ler em outro idioma. Um link público também pode falhar: confira acesso, duração e conexão sem atribuir a falha à ausência de legendas.
+
+Exemplo fictício: em uma aula de jardinagem, a pessoa diz “regue somente quando a terra estiver seca”, mas a tradução omite “somente”. Ouça a frase completa, confira a transcrição original no áudio e compare a condição com o texto traduzido. Se não puder confirmar as palavras, deixe a instrução pendente ou peça ajuda a alguém que domine os dois idiomas antes de usá-la.
 
 O app tem 11 idiomas de interface. Essa lista é diferente dos 70 idiomas de tradução: mudar o idioma da interface não é a mesma tarefa que escolher o idioma do texto traduzido.
 
