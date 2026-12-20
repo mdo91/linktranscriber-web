@@ -1,10 +1,10 @@
 ---
-title: "iPhone 上的 YouTube 视频翻译：将语音转换为译文"
+title: "如何在 iPhone 上把 YouTube 视频语音翻译成文字？"
 description: "使用 iPhone 上的 Damas 将公开 YouTube 视频中的语音翻译成文字，从 70 种语言中选择目标语言，并对照来源检查含义。"
 slug: "translate-social-video-iphone"
 locale: "zh-hans"
 publishedAt: "2026-10-20"
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-20"
 status: "published"
 primaryQuery: "YouTube 视频翻译"
 topics: ["YouTube视频翻译", "视频语音翻译", "iPhone"]
@@ -20,6 +20,10 @@ translationKey: "translate-social-video-iphone"
 ## 准备符合要求的链接
 
 视频必须为公开点播内容，时长不超过 90 分钟。不支持私密、受限或直播内容。
+
+如果找不到 YouTube 文字稿或字幕，先播放视频，确认能否听到说话声。如果视频本身无法访问，就停止处理并向发布者请求可访问的来源。如果公开录播符合条件且能听到语音，把链接输入 Damas，尝试生成原语言文字稿；需要用另一种语言阅读时再选择翻译。公开链接也可能处理失败，应检查访问情况、时长和网络，不要断定字幕缺失就是失败原因。
+
+虚构示例：园艺课中讲者说“只有土干了才浇水”，译文却漏掉“只有”。回听完整句子，先把原语言文字稿与音频对照，再比较译文里的条件。如果无法确认原话，就暂缓使用这条指示，或请熟悉两种语言的人帮助核查。
 
 应用有 11 种界面语言。这与 70 种翻译语言是不同的列表：更改界面显示语言，与选择译文语言是两个不同的操作。
 

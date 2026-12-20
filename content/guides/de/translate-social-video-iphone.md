@@ -1,10 +1,10 @@
 ---
-title: "YouTube-Video auf dem iPhone übersetzen: Sprache zu Text"
+title: "Wie übersetze ich ein YouTube-Video auf dem iPhone in Text?"
 description: "Übersetzen Sie die Sprache eines öffentlichen YouTube-Videos mit Damas auf dem iPhone in Text. Wählen Sie aus 70 Sprachen und prüfen Sie den Sinn."
 slug: "translate-social-video-iphone"
 locale: "de"
 publishedAt: "2026-10-20"
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-20"
 status: "published"
 primaryQuery: "youtube video übersetzen"
 topics: ["YouTube-Video übersetzen", "Videoübersetzung", "iPhone"]
@@ -20,6 +20,10 @@ Auf dem iPhone benötigen Sie iOS 18.6 oder neuer und Internet. Melden Sie sich 
 ## Einen geeigneten Link vorbereiten
 
 Das Video muss öffentlich, auf Abruf verfügbar und höchstens 90 Minuten lang sein. Private, eingeschränkte und Live-Inhalte werden nicht unterstützt.
+
+Fehlen auf YouTube Transkript oder Untertitel, spielen Sie zunächst das Video ab und hören Sie, ob Sprache zu verstehen ist. Ist schon das Video unzugänglich, beenden Sie den Versuch und bitten Sie die veröffentlichende Person um eine zugängliche Quelle. Ist es öffentlich, geeignet und hörbar, kopieren Sie den Link in Damas und versuchen Sie eine Transkription in der Originalsprache. Wählen Sie anschließend die Übersetzung, wenn Sie den Text in einer anderen Sprache lesen möchten. Auch ein öffentlicher Link kann scheitern; prüfen Sie Zugang, Dauer und Verbindung, ohne fehlende Untertitel als Ursache zu behaupten.
+
+Fiktives Beispiel: In einem Gartenkurs heißt es „nur gießen, wenn die Erde trocken ist“, doch eine Übersetzung lässt „nur“ weg. Hören Sie den ganzen Satz erneut, prüfen Sie das Originaltranskript am Ton und vergleichen Sie die Bedingung mit der Übersetzung. Bleibt der Wortlaut unklar, lassen Sie die Anweisung offen oder bitten Sie eine sprachkundige Person um Hilfe.
 
 Die App hat 11 Oberflächensprachen. Diese unterscheiden sich von den 70 Übersetzungssprachen: Die Sprache der Bedienoberfläche zu ändern ist eine andere Aufgabe als die Zielsprache des Textes auszuwählen.
 

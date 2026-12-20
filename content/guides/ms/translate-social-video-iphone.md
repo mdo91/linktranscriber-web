@@ -4,7 +4,7 @@ description: "Terjemahkan pertuturan video YouTube awam kepada teks dengan Damas
 slug: "translate-social-video-iphone"
 locale: "ms"
 publishedAt: "2026-10-20"
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-20"
 status: "published"
 primaryQuery: "terjemah video youtube"
 topics: ["terjemah video YouTube", "terjemahan pertuturan", "iPhone"]
@@ -20,6 +20,10 @@ Pada iPhone, gunakan iOS 18.6 atau lebih baharu dan internet. Daftar masuk denga
 ## Sediakan pautan yang sesuai
 
 Video mestilah awam, tersedia atas permintaan dan tidak melebihi 90 minit. Kandungan peribadi, terhad dan langsung tidak disokong.
+
+Jika transkrip atau sari kata YouTube tidak ditemui, mainkan video dahulu dan dengar sama ada ada pertuturan. Jika video itu sendiri tidak dapat diakses, hentikan dan minta sumber yang boleh diakses daripada pemiliknya. Jika rakaman awam yang sesuai boleh didengar, masukkan pautannya dalam Damas dan cuba transkripsi bahasa asal; pilih terjemahan apabila anda mahu membaca dalam bahasa lain. Pautan awam juga boleh gagal, jadi semak akses, tempoh dan sambungan tanpa menganggap sari kata yang tiada sebagai puncanya.
+
+Contoh rekaan: dalam pelajaran berkebun, penutur berkata “siram hanya apabila tanah kering”, tetapi terjemahan menggugurkan “hanya”. Dengar ayat penuh semula, bandingkan transkrip asal dengan audio, kemudian periksa syarat dalam terjemahan. Jika perkataan tidak dapat dipastikan, tangguhkan penggunaan arahan itu atau minta bantuan orang yang memahami kedua-dua bahasa.
 
 Aplikasi ini mempunyai 11 bahasa antara muka. Senarai itu berbeza daripada 70 bahasa terjemahan: menukar bahasa paparan aplikasi bukan tugas yang sama dengan memilih bahasa teks terjemahan.
 

@@ -4,7 +4,7 @@ description: "Damas ile herkese açık YouTube videosundaki konuşmayı iPhone�
 slug: "translate-social-video-iphone"
 locale: "tr"
 publishedAt: "2026-10-20"
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-20"
 status: "published"
 primaryQuery: "youtube video çeviri"
 topics: ["YouTube video çeviri", "konuşma çevirisi", "iPhone"]
@@ -20,6 +20,10 @@ iPhone’da iOS 18.6 veya sonrası ve internet bağlantısı gerekir. Çevrimiç
 ## Uygun bir bağlantı hazırlayın
 
 Video herkese açık, isteğe bağlı izlenen ve en fazla 90 dakika uzunluğunda olmalıdır. Özel, erişimi kısıtlı ve canlı içerikler desteklenmez.
+
+YouTube’da döküm veya altyazı bulamazsanız önce videoyu oynatıp konuşmanın duyulup duyulmadığını kontrol edin. Videonun kendisine erişemiyorsanız işlemi durdurup yayıncıdan erişilebilir bir kaynak isteyin. Herkese açık kayıt uygunsa ve konuşma duyuluyorsa bağlantıyı Damas’a girerek özgün dilde dökümü deneyin; başka bir dilde okumak istediğinizde çeviriyi seçin. Herkese açık bağlantı da başarısız olabilir; altyazı eksikliğini neden saymadan erişimi, süreyi ve bağlantıyı kontrol edin.
+
+Kurmaca örnek: Bir bahçecilik dersinde “yalnızca toprak kuruyunca sulayın” deniyor, fakat çeviri “yalnızca” sözcüğünü atlıyor. Cümlenin tamamını yeniden dinleyin, özgün dökümü sesle karşılaştırın ve koşulu çeviri metninde kontrol edin. Sözcükleri doğrulayamıyorsanız yönergeyi kullanmayı erteleyin veya iki dili bilen birinden yardım isteyin.
 
 Uygulamanın 11 arayüz dili vardır. Bu liste, 70 çeviri dilinden ayrıdır: uygulamanın ekran dilini değiştirmek ile çevrilen metnin dilini seçmek aynı işlem değildir.
 
