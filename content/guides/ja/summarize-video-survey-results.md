@@ -10,7 +10,7 @@ primaryQuery: "動画のアンケート結果を対象を広げすぎずに要�
 topics: ["動画の要約"]
 sources: [{"title":"App StoreのDamas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone", "interview-numerical-comparisons", "share-checked-video-notes"]
-translationKey: "summarize-video-survey-results-ja"
+translationKey: "summarize-video-survey-sample"
 ---
 
 動画のアンケート結果は、Insight Studioで要約を作り、質問、回答者、結果の対象範囲を元の動画と照らし合わせます。回答した人についての結果を、参加者全員や社会全体の意見に広げず、情報が足りない点もメモに残しましょう。

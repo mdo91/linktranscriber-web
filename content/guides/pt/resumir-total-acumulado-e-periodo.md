@@ -10,7 +10,7 @@ primaryQuery: "resumir total acumulado e valor de período apresentados em víde
 topics: ["Resumo de números em vídeo"]
 sources: [{"title":"Damas na App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","interview-numerical-comparisons","share-checked-video-notes"]
-translationKey: "resumir-total-acumulado-e-periodo"
+translationKey: "summarize-video-cumulative-period-counts"
 ---
 
 Para resumir um total acumulado e um valor de período apresentados em vídeo, crie um resumo curto no Insight Studio do Damas e confira os limites de tempo na transcrição e na gravação. Se o total já inclui o período mencionado, somar os dois valores conta a mesma parte duas vezes.

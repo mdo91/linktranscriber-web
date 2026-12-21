@@ -10,7 +10,7 @@ primaryQuery: "resumir pesquisa em vídeo sem generalizar além dos respondentes
 topics: ["Resumo de pesquisas em vídeo"]
 sources: [{"title":"Damas na App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone", "interview-numerical-comparisons", "share-checked-video-notes"]
-translationKey: "resumir-pesquisa-video"
+translationKey: "summarize-video-survey-sample"
 ---
 
 Para resumir uma pesquisa apresentada em vídeo, crie um resumo focado no Insight Studio e confira na gravação a pergunta, os respondentes e o alcance do resultado. Mantenha separadas as opiniões de quem respondeu das de um grupo maior e registre o que a fonte não esclarece.

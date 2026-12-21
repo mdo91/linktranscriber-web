@@ -10,7 +10,7 @@ primaryQuery: "gerundete Messwerte aus einem Video zusammenfassen"
 topics: ["Videozusammenfassungen"]
 sources: [{"title":"Damas im App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","interview-numerical-comparisons","share-checked-video-notes"]
-translationKey: "gerundete-messwerte-video-zusammenfassen"
+translationKey: "summarize-approximate-measurements"
 ---
 
 Um gerundete Messwerte aus einem Video zusammenzufassen, erstellen Sie in Insight Studio eine gezielte Zusammenfassung und prüfen anschließend Wert, Einheit und Näherungsangabe an der Aufnahme. Übernehmen Sie „etwa“ und ausdrücklich genannte Rundungen; fehlende Genauigkeit bleibt offen, statt aus einer glatten Zahl eine exakte Messung zu machen.

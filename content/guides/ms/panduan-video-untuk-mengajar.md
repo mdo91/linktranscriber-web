@@ -10,7 +10,7 @@ primaryQuery: "panduan langkah demi langkah daripada video"
 topics: ["Mengajar dengan video"]
 sources: [{"title":"Damas di App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["tutorial-checked-checklist","tutorial-result-mismatch","transcribe-social-video-link-iphone"]
-translationKey: "panduan-video-untuk-mengajar"
+translationKey: "video-steps-teaching-handoff"
 ---
 
 Untuk menyediakan langkah bagi orang lain, buat panduan langkah demi langkah daripada transkrip dalam Damas Insight Studio dan nyatakan latar belakang pelajar sebagai konteks. Semak langkah dengan video, kemudian kenal pasti penerangan yang masih perlu anda sediakan sebelum berkongsi bahan.

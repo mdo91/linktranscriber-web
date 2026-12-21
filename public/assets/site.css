@@ -102,6 +102,11 @@
   .breadcrumbs { display: flex; flex-wrap: wrap; gap: .5rem; color: var(--muted); font-size: .76rem; margin-bottom: 2.5rem; }
   .library > .lead { max-width: 750px; margin-block: 1.5rem 3rem; }
   .library h1, .legal-wrap h1 { max-width: 1000px; }
+  .topic-nav { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .topic-nav a { padding: .55rem 1rem; border: 1px solid var(--line); border-radius: 2rem; font-size: .92rem; text-decoration: none; overflow-wrap: anywhere; }
+  .topic-nav a:hover, .topic-nav a:focus-visible { color: var(--plum); background: var(--wash); }
+  .guide-topic { margin-top: 3.5rem; }
+  .guide-topic h2 { margin-bottom: 1.5rem; font-size: clamp(1.65rem, 3vw, 2.2rem); }
   .article-heading { max-width: 990px; margin-bottom: 3.5rem; }
   .article-heading h1 { font-size: clamp(2.5rem, 4.8vw, 4.35rem); }
   .article-heading .lead { margin-block: 1.5rem; }
@@ -130,6 +135,8 @@
   .sources { padding-top: 1.5rem; border-top: 1px solid var(--line); font-size: .88rem; }
   .related { margin-top: 5rem; border-top: 1px solid var(--line); padding-top: 3rem; }
   .related h2 { margin-bottom: 2rem; }
+  .related .guide-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); }
+  .related .guide-card:only-child { max-width: 48rem; }
   .media-art { margin-block: 3rem; }
   .media-art img { border-radius: 20px; }
   .media-art p { margin-block: 1rem; }

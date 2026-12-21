@@ -10,7 +10,7 @@ primaryQuery: "怎样用学习指南比较两场视频讲座的解释？"
 topics: ["视频学习指南"]
 sources: [{"title":"App Store 中的 Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["youtube-lecture-study-guide","study-guide-observation-hypothesis","transcribe-social-video-link-iphone"]
-translationKey: "compare-two-lecture-study-guides-zh-hans"
+translationKey: "compare-lecture-study-guides"
 ---
 
 先在 Damas 的 Insight Studio 中为两场讲座分别生成学习指南，并指定相同的学习目标。将每份指南的解释与各自的文字稿和原视频核对，再用自己的笔记比较条件与依据，就能保留不同讲者的说法。

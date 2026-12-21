@@ -1,54 +1,44 @@
 ---
-title: "Comment résumer les questions et réponses d’un webinaire sans combler les silences ?"
-description: "Pour résumer un webinaire en conservant ses questions et réponses, préparez la transcription et le résumé intégré dans Damas, puis reliez chaque question réellement entendue à la réponse correspondante."
+title: "Comment résumer les questions et réponses d’un webinaire ?"
+description: "Préparez un compte rendu du webinaire dans Damas. Retrouvez chaque réponse dans le replay et repérez les questions à transmettre aux intervenants."
 slug: "webinar-questions-answers"
 locale: "fr"
 publishedAt: "2026-10-26"
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-21"
 status: "published"
 primaryQuery: "résumer un webinaire"
 topics: ["résumer un webinaire","Damas"]
 sources: [{"title":"Damas — App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
-related: ["transcribe-social-video-link-iphone","summarize-video-transcript-iphone","webinar-checked-actions"]
+related: ["summarize-video-transcript-iphone","personnaliser-resume-video-deux-publics"]
 translationKey: "webinar-questions-answers"
 ---
 
-Pour résumer un webinaire en conservant ses questions et réponses, préparez la transcription et le résumé intégré dans Damas, puis reliez chaque question réellement entendue à la réponse correspondante. Notez ce qui est répondu, partiel ou sans réponse. Ce relevé se construit à la main à partir du texte modifiable et copiable ; Damas ne crée pas automatiquement ce format.
+Pour résumer un webinaire, ouvrez sa transcription dans Damas et demandez un **Résumé détaillé** centré sur la séance de questions. Dans votre compte rendu, consacrez une ligne à chaque point soulevé. Vous verrez ainsi quelles réponses transmettre et quelles précisions demander aux intervenants.
 
-Sur iPhone, il faut iOS 18.6 ou ultérieur et Internet. Connectez-vous avec Apple pour le traitement en ligne et les achats, puis consultez le consentement au traitement par IA. Le traitement utilise des minutes de média et des crédits Insight : vérifiez vos soldes, l’historique et le coût avant de confirmer. Les offres et recharges facultatives sont présentées dans l’app.
+## Résumer le replay en français
 
-## Choisir une source compatible
+Damas accepte les enregistrements publics compatibles de YouTube, Instagram et X, d’une durée maximale de 90 minutes. Les directs et les vidéos privées ou restreintes sont exclus. Utilisez une vidéo que vous avez l’autorisation de traiter. Sur iPhone, il vous faut iOS 18.6 ou une version ultérieure, une connexion Internet, une connexion avec Apple et votre accord pour le traitement par IA.
 
-Damas accepte les liens vidéo publics à la demande de YouTube, Instagram et X, jusqu’à 90 minutes. Les contenus privés, restreints et en direct sont exclus. Envoyez uniquement des contenus que vous êtes autorisé à traiter.
+1. Ouvrez la transcription terminée dans la **Bibliothèque**. Si vous partez d’un lien, suivez les étapes pour [transcrire la vidéo dans sa langue d’origine](/fr/guides/transcribe-social-video-link-iphone/) et vérifiez le coût en minutes avant de confirmer.
+2. Dans le **Studio d’idées**, sous **Comprendre**, choisissez **Résumé détaillé**. Choisissez le style **Standard** et le français comme **Langue du résultat**.
+3. Dans **Contexte (facultatif)**, indiquez par exemple « Résume la séance de questions sur l’utilisation hors connexion. Pour chaque question, relève la réponse de l’intervenante et les conditions qu’elle précise. »
+4. Vérifiez le coût en analyses, puis touchez **Générer**. Comparez le texte dans **Résultats** avec les échanges dans **Transcription**. Une question absente du résumé peut avoir reçu une réponse dans le webinaire.
 
-## Construire un aperçu utile
+Si vous avez besoin de relire l’intégralité des échanges d’un webinaire YouTube dans une autre langue, voici [comment obtenir le texte en français](/fr/guides/translate-youtube-video-to-french/).
 
-1. Copiez le lien de la vidéo admissible et fournissez-le dans Damas sur iPhone.
-2. Utilisez les tâches de transcription et de résumé disponibles, en suivant les indications actuelles et en lisant le consentement IA.
-3. Attendez le traitement. La source, le son et la connexion influencent sa durée ; le traitement en arrière-plan et les notifications facilitent votre retour.
-4. Lisez le résumé avec la transcription ou l’enregistrement à portée de main.
-5. Modifiez et copiez vos notes après avoir vérifié les points importants.
+## Exemple de compte rendu pour une question en deux parties
 
-## Construire un relevé des questions
+**Exemple fictif.** À la 32ᵉ minute, une personne demande « Peut-on consulter le document sans connexion et garder sa mise en page ? » L’intervenante répond « Oui, vous pouvez le lire hors connexion si vous l’avez ouvert une première fois en ligne. »
 
-Créez une fiche par question réellement posée : question avec vos mots, passage de la question, passage de la réponse, conditions et état. Une question à deux volets doit garder deux lignes de suivi. Marquez chaque volet « répondu », « partiel » ou « sans réponse dans l’enregistrement », après avoir écouté la réponse entière et la fin de la discussion.
+Remplissez à la main une ligne par point, en gardant le minutage pour retrouver la réponse.
 
-Une réponse à une question voisine ne répond pas forcément à celle-ci. Ne fusionnez deux questions que si leur portée et leurs conditions concordent. Gardez les passages justificatifs séparés, même quand les questions se ressemblent. Si la question est seulement affichée à l’écran et jamais lue, regardez la vidéo et indiquez que vous l’avez relevée dans l’image ; ne l’attribuez pas à la transcription.
+| Question à 32 min | Réponse entendue | Suite à donner |
+| --- | --- | --- |
+| Peut-on lire le document hors connexion ? | Oui, après une première ouverture en ligne. | Inclure cette condition dans le compte rendu. |
+| La mise en page est-elle conservée ? | La réponse porte seulement sur la lecture hors connexion. | Écouter la suite, puis demander une précision si le point reste ouvert. |
 
-## Exemple fictif : deux volets, une seule réponse
+Si une question apparaît uniquement dans le chat visible à l’écran, relevez-la directement dans la vidéo et indiquez son origine. Si le son coupe pendant la réponse, marquez « passage inaudible ». Réservez la mention « sans réponse dans l’enregistrement » aux questions qui restent ouvertes après avoir écouté la fin des échanges.
 
-Cet exemple pédagogique est inventé et ne cite aucun webinaire réel. Une personne demande si une méthode fonctionne sans connexion et si elle conserve la mise en page. La réponse ne traite que de la connexion. Le relevé doit alors séparer les deux points :
-
-- Connexion : résumer uniquement la réponse réellement donnée, avec sa condition et son passage d’appui.
-- Mise en page : « sans réponse dans l’enregistrement », même si le résumé général paraît positif.
-- Si la réponse renvoie à une ressource externe, noter ce renvoi sans présenter le contenu non consulté comme une réponse vérifiée.
-
-## Vérifier avant de partager
-
-Reprenez chaque fiche avec la vidéo : la réponse porte-t-elle sur la bonne question, ses négations et ses conditions sont-elles conservées ? Un passage inaudible reste « à vérifier », ce qui est différent d’une question restée sans réponse. Réservez les guillemets aux mots contrôlés à l’écoute ; les formulations courtes sont des reformulations. N’inventez ni faits, ni citations, ni responsables ou échéances pour fermer un point ouvert.
-
-Conservez le lien original, le titre et les questions ouvertes avec le relevé. Pour obtenir le texte, consultez la [transcription](/fr/guides/transcribe-social-video-link-iphone/). Le [résumé général](/fr/guides/summarize-video-transcript-iphone/) aide à vous orienter ; pour préparer ensuite des propositions de travail, consultez les [actions de webinaire](/fr/guides/webinar-checked-actions/).
-
-La précision et le temps de traitement varient. Damas ne télécharge pas les médias, n’incruste pas de sous-titres et ne traite pas hors connexion. Si la vidéo disparaît, les vérifications inachevées restent ouvertes.
+Avant de partager vos notes, ajoutez le titre et le lien du replay. Si un intervenant s’engage à revenir vers les participants, [reportez cet engagement dans un plan d’action](/fr/guides/webinar-checked-actions/) en conservant la date annoncée.
 
 Damas Technologies LLC

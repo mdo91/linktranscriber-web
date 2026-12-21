@@ -10,7 +10,7 @@ primaryQuery: "videodan adım adım rehber"
 topics: ["Videoyla öğretim"]
 sources: [{"title":"App Store’da Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["tutorial-checked-checklist","tutorial-result-mismatch","transcribe-social-video-link-iphone"]
-translationKey: "video-adimlari-baskasina-ogretmek"
+translationKey: "video-steps-teaching-handoff"
 ---
 
 Bir videodaki adımları başkasına öğretmek için Damas Insight Studio’da dökümden adım adım rehber oluşturun ve öğrenen kişinin deneyimini bağlam olarak belirtin. Adımları kayıtla karşılaştırın; paylaşmadan önce kendinizin hazırlaması gereken açıklamaları belirleyin.

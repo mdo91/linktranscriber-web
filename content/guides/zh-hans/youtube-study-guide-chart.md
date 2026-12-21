@@ -10,7 +10,7 @@ primaryQuery: "怎样用学习指南解释 YouTube 讲座里的图表？"
 topics: ["视频学习指南"]
 sources: [{"title":"App Store 上的 Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["youtube-lecture-study-guide","transcribe-social-video-link-iphone","bilingual-lecture-recall"]
-translationKey: "youtube-study-guide-chart-zh-hans"
+translationKey: "study-guide-lecture-chart"
 ---
 
 要解释 YouTube 讲座里的图表，先用 Damas 根据口头讲解创建学习指南，再回看原视频中的图表，把讲者的比较与实际可见的坐标轴、单位和数值对应起来。看不清的标签应留待核查；基于语音文字稿的指南不能证实没有说出来的画面信息。

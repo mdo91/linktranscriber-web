@@ -10,7 +10,7 @@ primaryQuery: "YouTube講義の学習ガイドを使って図表を説明する�
 topics: ["動画の学習ガイド"]
 sources: [{"title":"App StoreのDamas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["youtube-lecture-study-guide","youtube-missing-transcript","lecture-definition-boundaries"]
-translationKey: "youtube-lecture-study-chart"
+translationKey: "study-guide-lecture-chart"
 ---
 
 YouTube講義の図表を説明するには、Damasの学習ガイドで話者の説明を整理し、図表自体を元動画で見直します。説明と目で読んだ軸や単位を対応させ、読めない値は保留してください。文字起こしから作られたガイドだけで、読み上げられなかった情報を補うことはできません。

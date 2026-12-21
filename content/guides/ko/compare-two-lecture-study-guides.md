@@ -10,7 +10,7 @@ primaryQuery: "두 강의 영상의 학습 가이드로 설명을 어떻게 비�
 topics: ["영상 학습 가이드"]
 sources: [{"title":"App Store의 Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["youtube-lecture-study-guide","youtube-study-guide-chart","transcribe-social-video-link-iphone"]
-translationKey: "compare-two-lecture-study-guides-ko"
+translationKey: "compare-lecture-study-guides"
 ---
 
 두 강의의 설명을 비교하려면 Damas Insight Studio에서 강의마다 학습 가이드를 만들고 같은 학습 목표를 지정하세요. 각각을 원본 전사문과 영상에서 확인한 다음 조건과 근거를 직접 비교하면 출처가 다른 주장을 섞지 않고 복습할 수 있습니다.

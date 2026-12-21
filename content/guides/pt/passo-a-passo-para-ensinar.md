@@ -10,7 +10,7 @@ primaryQuery: "guia passo a passo de vídeo"
 topics: ["Ensinar com vídeo"]
 sources: [{"title":"Damas na App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["tutorial-checked-checklist","tutorial-result-mismatch","transcribe-social-video-link-iphone"]
-translationKey: "passo-a-passo-para-ensinar"
+translationKey: "video-steps-teaching-handoff"
 ---
 
 Para ensinar outra pessoa com um vídeo, crie um guia passo a passo no Insight Studio do Damas a partir da transcrição e descreva o público no contexto. Confira as instruções na gravação e identifique as explicações que você precisa preparar antes de compartilhar o material.

@@ -10,7 +10,7 @@ primaryQuery: "¿Cómo usar un cuestionario de una clase en vídeo para revisar 
 topics: ["Cuestionarios para estudiar vídeos"]
 sources: [{"title":"Damas en el App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["guia-estudio-clase-youtube","tarjetas-estudio-video-contexto","transcribe-social-video-link-iphone"]
-translationKey: "es-video-quiz-reasoning-review"
+translationKey: "video-quiz-answer-reasoning"
 ---
 
 Para revisar tu razonamiento con un cuestionario de una clase en vídeo, crea el cuestionario integrado de Damas, anota por qué eliges una respuesta y compara tu explicación con la del resultado y con la grabación. Acertar por casualidad no demuestra que hayas entendido la condición. Damas admite enlaces compatibles de vídeos públicos bajo demanda de YouTube, Instagram y X de hasta 90 minutos.

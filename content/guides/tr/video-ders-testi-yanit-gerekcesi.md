@@ -10,7 +10,7 @@ primaryQuery: "Video dersinden oluşturduğum testte yanıtımın gerekçesini n
 topics: ["Videoyla sınav soruları ve tekrar"]
 sources: [{"title":"App Store’da Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["youtube-ders-calisma-rehberi","video-bilgi-karti-baglam","transcribe-social-video-link-iphone"]
-translationKey: "tr-video-quiz-reasoning-review"
+translationKey: "video-quiz-answer-reasoning"
 ---
 
 Video dersinden oluşturduğunuz testte gerekçenizi incelemek için Damas’ın açıklamalı testini hazırlayın, seçiminizin nedenini yazın ve bunu test açıklamasıyla özgün kayıtla karşılaştırın. Doğru seçeneği rastlantıyla bulmak koşulu anladığınızı göstermez. Damas, YouTube, Instagram ve X’teki 90 dakikaya kadar desteklenen herkese açık video bağlantılarını işler.

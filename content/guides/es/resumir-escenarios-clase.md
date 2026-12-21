@@ -10,7 +10,7 @@ primaryQuery: "resumir escenarios de un vídeo sin confundirlos con pronósticos
 topics: ["Resumen de vídeos"]
 sources: [{"title":"Damas en el App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","resumir-dos-opciones-clase","resumir-preguntas-abiertas-clase"]
-translationKey: "resumir-escenarios-clase"
+translationKey: "lecture-scenarios-summary"
 ---
 
 Para resumir escenarios de una clase, crea en Insight Studio un resumen centrado en ellos y comprueba en la grabación los supuestos y el resultado condicionado de cada uno. Separa lo que podría suceder de un pronóstico que la persona realmente formule y de un resultado ya observado.

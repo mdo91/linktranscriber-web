@@ -10,7 +10,7 @@ primaryQuery: "Как сравнить темы двух видео с помо�
 topics: ["Интеллект-карты видео"]
 sources: [{"title":"Damas в App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["intellekt-karta-poisk-tem-video","lecture-argument-map","transcribe-social-video-link-iphone"]
-translationKey: "sravnit-dve-karty-video"
+translationKey: "banding-peta-minda-dua-video"
 ---
 
 Создайте в Insight Studio отдельную интеллект-карту для каждого видео и сравните ветви, отвечающие на общий вопрос. Проверьте каждое объяснение по соответствующей расшифровке и записи, а в собственной заметке сохраните условия и ссылку на каждый источник.

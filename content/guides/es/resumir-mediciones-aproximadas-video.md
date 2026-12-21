@@ -10,7 +10,7 @@ primaryQuery: "resumir mediciones aproximadas de un vídeo sin inventar su preci
 topics: ["Resumen de mediciones en vídeo"]
 sources: [{"title":"Damas en el App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","interview-numerical-comparisons","share-checked-video-notes"]
-translationKey: "resumir-mediciones-aproximadas-video-es"
+translationKey: "summarize-approximate-measurements"
 ---
 
 Para resumir mediciones aproximadas de un vídeo, crea un resumen breve en Insight Studio de Damas y contrasta el valor, la unidad y expresiones como «aproximadamente» con la grabación. Si la fuente no explica el redondeo o la precisión, déjalos sin determinar.

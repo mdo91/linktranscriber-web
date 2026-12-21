@@ -10,7 +10,7 @@ primaryQuery: "Szenarien einer Videovorlesung zusammenfassen ohne sie als Vorher
 topics: ["Videozusammenfassungen"]
 sources: [{"title":"Damas im App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","vorlesung-zwei-optionen-vergleichen","offene-fragen-vorlesung-zusammenfassen"]
-translationKey: "szenarien-videovorlesung-zusammenfassen"
+translationKey: "lecture-scenarios-summary"
 ---
 
 Um Szenarien einer Videovorlesung zusammenzufassen, erstellen Sie in Insight Studio eine gezielte Zusammenfassung und prüfen anschließend die Annahmen und Folgen jedes Szenarios an der Aufnahme. Trennen Sie eine bedingte Möglichkeit von einer ausdrücklich genannten Vorhersage und einem bereits eingetretenen Ergebnis.

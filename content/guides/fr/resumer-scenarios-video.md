@@ -10,7 +10,7 @@ primaryQuery: "résumer les scénarios d’une vidéo sans les prendre pour des 
 topics: ["Résumés vidéo"]
 sources: [{"title":"Damas sur l’App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","resumer-comparaison-options-video","resumer-questions-ouvertes-cours-video"]
-translationKey: "resumer-scenarios-video"
+translationKey: "lecture-scenarios-summary"
 ---
 
 Pour résumer les scénarios d’une vidéo, créez un résumé ciblé dans Insight Studio, puis vérifiez les hypothèses et les conséquences de chaque scénario dans l’enregistrement. Séparez ce qui pourrait arriver sous une condition, ce que la personne prévoit réellement et ce qui s’est déjà produit.

@@ -1,40 +1,41 @@
 ---
-title: "Comment transcrire une vidéo en texte sur iPhone"
-description: "Transcrivez un lien vidéo public de YouTube, Instagram ou X en texte avec Damas sur iPhone. Vérifiez les conditions et le résultat à la source."
+title: "Comment transcrire une vidéo en texte sur iPhone ?"
+description: "Transformez les paroles d’une vidéo YouTube, d’un Reel Instagram ou d’une vidéo sur X en texte sur iPhone. Vérifiez le passage avant de le citer ou de le traduire."
 slug: "transcribe-social-video-link-iphone"
 locale: "fr"
 publishedAt: "2026-10-20"
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-21"
 status: "published"
 primaryQuery: "transcrire vidéo en texte"
 topics: ["transcrire une vidéo en texte", "transcription vidéo", "iPhone"]
 sources: [{"title": "Damas sur l’App Store", "url": "https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
-related: ["translate-social-video-iphone", "summarize-video-transcript-iphone"]
+related: ["transcribe-instagram-reel","transcribe-x-video","summarize-video-transcript-iphone"]
 translationKey: "transcribe-social-video-link-iphone"
 ---
 
-Pour transcrire une vidéo en texte sur iPhone, copiez un lien public compatible de YouTube, Instagram ou X dans Damas, puis utilisez le parcours de transcription. Vous obtenez une version écrite de la parole à vérifier avec la vidéo avant de modifier ou copier vos notes.
+Pour transcrire une vidéo en texte sur iPhone, copiez son lien et choisissez **Ajouter un lien vidéo** dans la bibliothèque de Damas. Collez le lien, puis sélectionnez **Transcrire** pour obtenir les paroles dans leur langue d’origine.
 
-Sur iPhone, il faut iOS 18.6 ou ultérieur et Internet. Connectez-vous avec Apple pour le traitement en ligne et les achats, puis consultez le consentement au traitement par IA. Le traitement utilise des minutes de média et des crédits Insight : vérifiez vos soldes, l’historique et le coût avant de confirmer. Les offres et recharges facultatives sont présentées dans l’app.
+Si votre objectif est de lire une vidéo en anglais directement en français, vous pouvez aussi [traduire le lien YouTube sur iPhone](/fr/guides/translate-social-video-iphone/). Pour citer le texte original et sa traduction côte à côte, commencez par la transcription.
 
-## Vérifier la vidéo avant de commencer
+## Copier le bon lien vidéo
 
-Choisissez une vidéo publique à la demande de 90 minutes maximum. Les contenus privés, soumis à des restrictions et en direct ne sont pas pris en charge. Ne traitez que des contenus pour lesquels vous avez l’autorisation nécessaire : un lien accessible ne constitue pas, à lui seul, une permission.
+Choisissez une vidéo publique à la demande de 90 minutes maximum que vous avez l’autorisation de traiter. Damas accepte les liens compatibles de YouTube, Instagram et X. Les vidéos privées, restreintes ou diffusées en direct sont exclues.
 
-Vérifiez ces conditions avant d’envoyer une longue vidéo.
+- **YouTube** — Ouvrez la vidéo, touchez **Partager**, puis **Copier le lien**. Si le lecteur ne propose aucun texte, [vérifiez ce que vous pouvez faire sans sous-titres](/fr/guides/youtube-translation-without-captions/).
+- **Instagram** — Ouvrez le Reel à transcrire et copiez son lien depuis le menu de partage. Vérifiez que vous entendez la phrase recherchée. Un titre affiché à l’écran peut être absent de la bande-son.
+- **X** — Ouvrez la publication qui contient la vidéo, écoutez le début du passage et copiez le lien de cette publication.
 
-## Du lien à la transcription
+## Obtenir et vérifier le texte dans Damas
 
-1. Ouvrez la vidéo admissible sur sa plateforme d’origine et copiez son lien.
-2. Ouvrez Damas sur votre iPhone et fournissez le lien.
-3. Choisissez la tâche de transcription disponible et lisez le consentement au traitement par IA.
-4. Patientez pendant le traitement. Le travail en arrière-plan et les notifications facilitent le retour au résultat.
-5. Relisez le texte en consultant la vidéo. Vous pouvez modifier et copier vos notes.
+Sur iPhone, il vous faut iOS 18.6 ou une version ultérieure et une connexion Internet. Connectez-vous avec Apple et donnez votre accord pour le traitement par IA.
 
-Ces étapes décrivent le parcours général. Les intitulés et la disposition des écrans peuvent évoluer ; suivez les indications de la version actuelle de l’application.
+1. Dans la **Bibliothèque**, touchez **Ajouter un lien vidéo** et collez le lien. Vérifiez la plateforme indiquée.
+2. Sous **Action**, sélectionnez **Transcrire**, puis suivez les indications à l’écran.
+3. Si l’écran **Vérifier le temps média** s’affiche, contrôlez la durée, les minutes nécessaires et votre solde. Touchez **Confirmer et traiter** si la durée correspond à la vidéo choisie.
+4. Le traitement peut continuer en arrière-plan. Une fois la transcription disponible, ouvrez-la dans la **Bibliothèque** et réécoutez les passages que vous souhaitez conserver.
 
-## Vérifier les passages importants
+**Exemple fictif.** Dans un webinaire, la personne dit « On passe de quinze à cinquante dossiers par jour. » Gardez les deux chiffres et le groupe de mots « par jour » avec le minutage. S’il vous manque le début de la phrase, indiquez que le chiffre de départ reste à confirmer. Pour une citation, [vérifiez aussi qui parle et quelle question précède la réponse](/fr/guides/verify-interview-quotes/).
 
-Contrôlez les noms, les chiffres, les termes spécialisés et les passages où plusieurs personnes parlent. Réécoutez les passages incertains plutôt que de deviner. Conservez le lien original avec vos notes pour retrouver le contexte.
+Pour préparer un compte rendu, utilisez cette même transcription afin de [résumer les questions et réponses du webinaire](/fr/guides/webinar-questions-answers/). Le coût en analyses s’affiche avant de générer le résumé.
 
-La disponibilité et le délai de traitement varient selon la source, le son et la connexion. Une transcription générée peut contenir des erreurs. Pour citer quelqu’un, vérifiez les mots exacts dans l’enregistrement. Une fois le texte relu, vous pouvez passer à la traduction ou au résumé.
+Damas Technologies LLC

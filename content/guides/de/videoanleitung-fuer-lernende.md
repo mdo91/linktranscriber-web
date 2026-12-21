@@ -10,7 +10,7 @@ primaryQuery: "schritt für schritt anleitung aus video"
 topics: ["Anleitungen zum Lernen"]
 sources: [{"title":"Damas im App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["tutorial-checked-checklist","tutorial-result-mismatch","transcribe-social-video-link-iphone"]
-translationKey: "videoanleitung-fuer-lernende"
+translationKey: "video-steps-teaching-handoff"
 ---
 
 Erstellen Sie in Damas Insight Studio eine Schritt-für-Schritt-Anleitung aus dem Videotranskript und beschreiben Sie dabei Ihre Zielgruppe. Vergleichen Sie das Ergebnis mit der Aufnahme und ergänzen Sie eigene, klar gekennzeichnete Erklärungen, wo Lernenden Hintergrundwissen fehlt.

@@ -10,7 +10,7 @@ primaryQuery: "Wie erkenne ich Voraussetzungen für Aufgaben aus einem Webinar?"
 topics: ["Aktionschecklisten aus Webinaren"]
 sources: [{"title":"Damas im App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["webinar-checked-actions","tutorial-checked-checklist","transcribe-social-video-link-iphone"]
-translationKey: "webinar-aufgaben-voraussetzungen"
+translationKey: "webinar-action-prerequisites"
 ---
 
 Erstellen Sie in Damas Insight Studio eine Aktionscheckliste aus dem Webinartranskript und prüfen Sie anschließend, welche Voraussetzungen die sprechende Person für jede Handlung nennt. Halten Sie Vorschläge getrennt von vereinbarter Arbeit und klären Sie offene Voraussetzungen, bevor Sie eine Handlung beginnen.

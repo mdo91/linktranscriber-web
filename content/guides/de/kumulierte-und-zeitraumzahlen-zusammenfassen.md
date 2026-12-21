@@ -10,7 +10,7 @@ primaryQuery: "kumulierte Zahlen und Zeitraumzahlen aus einem Video zusammenfass
 topics: ["Videozusammenfassungen"]
 sources: [{"title":"Damas im App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","interview-numerical-comparisons","share-checked-video-notes"]
-translationKey: "kumulierte-und-zeitraumzahlen-zusammenfassen"
+translationKey: "summarize-video-cumulative-period-counts"
 ---
 
 Um kumulierte Zahlen und Zahlen für einzelne Zeiträume aus einem Video zusammenzufassen, erstellen Sie in Insight Studio eine gezielte Zusammenfassung und prüfen anschließend die zeitlichen Grenzen jeder Angabe an Transkript und Aufnahme. Prüfen Sie vor einer Addition, ob die Gesamtsumme den genannten Zeitraum schon enthält: Sonst zählen Sie dieselben Fälle möglicherweise doppelt.

@@ -10,7 +10,7 @@ primaryQuery: "videodaki birikimli toplamı ve dönem sayısını özetleme"
 topics: ["Videodaki sayıları özetleme"]
 sources: [{"title":"App Store’da Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","interview-numerical-comparisons","share-checked-video-notes"]
-translationKey: "birikimli-toplam-donem-sayisi-ozetleme"
+translationKey: "summarize-video-cumulative-period-counts"
 ---
 
 Videodaki birikimli toplamı ve tek bir döneme ait sayıyı özetlemek için Damas Insight Studio’da kısa özet oluşturun; her sayının zaman sınırını döküm ve kayıtla karşılaştırın. Dönem zaten birikimli toplamın içindeyse iki sayıyı toplamak o dönemi iki kez sayar.

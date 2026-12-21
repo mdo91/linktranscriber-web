@@ -10,7 +10,7 @@ primaryQuery: "Как использовать тест по видеолекц�
 topics: ["Тесты для повторения видео"]
 sources: [{"title":"Damas в App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["uchebnoe-rukovodstvo-lekciya-youtube","transcribe-social-video-link-iphone","kartochki-video-bez-konteksta"]
-translationKey: "ru-video-quiz-explanation-review"
+translationKey: "video-quiz-answer-reasoning"
 ---
 
 Чтобы проверить объяснение ответа по видеолекции, создайте в Damas встроенный тест с объяснениями, запишите свою причину выбора и сравните её с объяснением и исходной записью. Правильный выбор наугад ещё не показывает, что вы поняли условие. Damas поддерживает публичные ссылки YouTube, Instagram и X на видео по запросу длительностью до 90 минут.

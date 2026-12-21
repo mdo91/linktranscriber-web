@@ -10,7 +10,7 @@ primaryQuery: "кратко изложить приблизительные из
 topics: ["Краткое изложение чисел из видео"]
 sources: [{"title":"Damas в App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","interview-numerical-comparisons","share-checked-video-notes"]
-translationKey: "priblizitelnye-izmereniya-video"
+translationKey: "summarize-approximate-measurements"
 ---
 
 Чтобы кратко изложить приблизительные измерения из видео, создайте короткое резюме в Insight Studio Damas и проверьте по записи число, единицу и слова вроде «около». Если источник не объясняет округление или точность измерения, оставьте эти сведения неизвестными.

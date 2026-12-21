@@ -10,7 +10,7 @@ primaryQuery: "ringkaskan ukuran anggaran dalam video tanpa menetapkan ketepatan
 topics: ["Ringkasan angka video"]
 sources: [{"title":"Damas di App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","interview-numerical-comparisons","share-checked-video-notes"]
-translationKey: "ringkaskan-ukuran-anggaran-video"
+translationKey: "summarize-approximate-measurements"
 ---
 
 Untuk meringkaskan ukuran anggaran dalam video, buat ringkasan pendek dalam Insight Studio Damas, kemudian semak nilai, unit dan ungkapan seperti “kira-kira” dengan rakaman asal. Jika sumber tidak menjelaskan pembundaran atau ketepatan ukuran, nyatakan perkara itu masih belum diketahui.

@@ -10,7 +10,7 @@ primaryQuery: "Como explicar um gráfico de uma aula do YouTube usando um guia d
 topics: ["Guias de estudo em vídeo"]
 sources: [{"title":"Damas na App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["guia-estudo-aula-youtube","youtube-missing-transcript","lecture-definition-boundaries"]
-translationKey: "guia-estudo-grafico-aula"
+translationKey: "study-guide-lecture-chart"
 ---
 
 Para explicar um gráfico de uma aula do YouTube, crie no Damas um guia de estudo da explicação falada e examine o gráfico na gravação original. Relacione a comparação feita na aula aos eixos, às unidades e aos valores visíveis. Um rótulo ilegível continua pendente: o guia criado da transcrição não comprova informações visuais que não foram ditas.

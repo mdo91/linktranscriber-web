@@ -10,7 +10,7 @@ primaryQuery: "Wie erkläre ich ein Diagramm aus einer YouTube-Vorlesung mit ein
 topics: ["Lernleitfäden aus Videos"]
 sources: [{"title":"Damas im App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["youtube-vorlesung-lernleitfaden","lecture-definition-boundaries","transcribe-social-video-link-iphone"]
-translationKey: "lernleitfaden-vorlesung-diagramm"
+translationKey: "study-guide-lecture-chart"
 ---
 
 Erstellen Sie in Damas einen Lernleitfaden zur gesprochenen Erklärung der Vorlesung und sehen Sie sich das Diagramm anschließend selbst in der Aufnahme an. Ordnen Sie jeder Aussage die sichtbare Information zu, die sie stützt. Nur gezeigte Achsen und Werte halten Sie getrennt fest: Ein Leitfaden aus dem Transkript kann nicht zuverlässig ergänzen, was niemand ausgesprochen hat.

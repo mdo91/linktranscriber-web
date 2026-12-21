@@ -10,7 +10,7 @@ primaryQuery: "웨비나 실행 항목을 요약할 때 사전 조건을 어떻�
 topics: ["웨비나 실행 체크리스트"]
 sources: [{"title":"App Store의 Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["webinar-checked-actions", "tutorial-checked-checklist", "transcribe-social-video-link-iphone"]
-translationKey: webinar-action-prerequisites-ko
+translationKey: "webinar-action-prerequisites"
 ---
 
 웨비나 실행 항목을 정리할 때는 Damas Insight Studio에서 실행 체크리스트를 만들고, 각 행동에 앞서 발표자가 명시한 조건을 원본 녹화에서 확인하세요. 조건이 충족됐는지 모르면 실행 완료로 표시하지 말고 확인할 질문으로 남깁니다.

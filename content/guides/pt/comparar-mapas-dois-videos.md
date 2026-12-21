@@ -10,7 +10,7 @@ primaryQuery: "Como comparar assuntos de dois vídeos com mapas mentais?"
 topics: ["Mapas mentais de vídeos"]
 sources: [{"title":"Damas na App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["mapa-mental-encontrar-topicos-video","lecture-argument-map","transcribe-social-video-link-iphone"]
-translationKey: "comparar-mapas-dois-videos"
+translationKey: "banding-peta-minda-dua-video"
 ---
 
 Crie no Insight Studio um mapa mental para cada vídeo e compare os ramos que respondem à mesma pergunta. Confira cada explicação na transcrição e na gravação correspondentes; depois mantenha em uma nota própria as condições e o link de cada fonte.

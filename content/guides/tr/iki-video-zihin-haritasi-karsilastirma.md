@@ -10,7 +10,7 @@ primaryQuery: "İki video için zihin haritası oluşturup konuları nasıl kar�
 topics: ["Video zihin haritaları"]
 sources: [{"title":"App Store’da Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["video-konu-zihin-haritasi","lecture-argument-map","transcribe-social-video-link-iphone"]
-translationKey: "iki-video-zihin-haritasi-karsilastirma"
+translationKey: "banding-peta-minda-dua-video"
 ---
 
 Insight Studio’da her video için ayrı bir zihin haritası oluşturun ve aynı soruyu yanıtlayan dalları karşılaştırın. Her açıklamayı kendi dökümü ve kaydıyla kontrol edin; ardından koşulları ve kaynak bağlantılarını kendi notunuzda ayrı tutun.

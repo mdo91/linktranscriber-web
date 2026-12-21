@@ -10,7 +10,7 @@ primaryQuery: "Umfrageergebnisse aus einem Video zusammenfassen ohne sie unzulä
 topics: ["Videozusammenfassungen"]
 sources: [{"title":"Damas im App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","interview-numerical-comparisons","share-checked-video-notes"]
-translationKey: "umfrageergebnisse-video-zusammenfassen"
+translationKey: "summarize-video-survey-sample"
 ---
 
 Um Umfrageergebnisse aus einem Video zusammenzufassen, erstellen Sie in Insight Studio eine gezielte Zusammenfassung und prüfen anschließend, wer geantwortet hat, welche Frage gestellt wurde und wie das Ergebnis beschrieben wird. Unterscheiden Sie die antwortende Gruppe von einer größeren Bevölkerung; fehlen Angaben zur Auswahl, halten Sie diese Grenze in Ihrer Kurzfassung fest.

@@ -6,6 +6,7 @@ import { tmpdir } from 'node:os';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { tsImport } from 'tsx/esm/api';
+import { load } from 'cheerio';
 
 const { validateGuideDiscovery } = await tsImport('../scripts/guide-discovery.ts', import.meta.url);
 const repository = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -97,6 +98,43 @@ test('source guides must retain HTML, canonical URLs, sitemap entries and manife
   for (const expected of ['missing HTML', 'publication manifest', 'canonical URL in sitemap', 'no visible followed link to published guide']) assert.ok(failures.some(error => error.includes(expected)), expected);
 });
 
+function checkTopics(index, readPage, basePath) {
+  const $ = load(readPage(index));
+  const base = basePath.replace(/\/$/, '');
+  const cards = $('.guide-topic .guide-card').toArray().map(card => $(card).attr('href'));
+  assert.equal(new Set(cards).size, cards.length, index);
+  const assigned = new Set();
+  for (const section of $('.guide-topic').toArray()) {
+    const id = $(section).attr('id');
+    const jump = $('.topic-nav a[href="#' + id + '"]');
+    assert.equal(jump.length, 1);
+    assert.ok(jump.text().trim());
+    assert.equal(jump.text(), $(section).find('h2').text());
+    if (id !== 'other') $(section).find('.guide-card').each((_, card) => { assigned.add($(card).attr('href')); });
+  }
+  assert.ok(assigned.size > 0);
+  assert.equal($('#other .guide-card[href="' + base + index + 'test-discovery-published/"]').length, 1);
+  const inbound = new Set();
+  for (const route of cards) {
+    assert.ok(route.startsWith(base + index), route);
+    const article = load(readPage(route.slice(base.length)));
+    const linked = new Set();
+    for (const anchor of article('.prose a[href], .related a[href]').toArray()) {
+      const href = new URL(article(anchor).attr('href'), origin);
+      if (href.origin !== origin) continue;
+      const target = href.pathname;
+      if (article(anchor).closest('.related').length) {
+        assert.ok(cards.includes(target), route + ' has a non-local recommendation ' + target);
+        assert.notEqual(target, route);
+        assert.ok(!linked.has(target), route + ' repeated ' + target);
+      }
+      linked.add(target);
+      if (target !== route) inbound.add(target);
+    }
+  }
+  for (const route of assigned) assert.ok(inbound.has(route), 'No other guide links to ' + route);
+}
+
 test('the actual generator automatically discovers a new published guide in all eleven locales while excluding drafts at both bases', t => {
   const directory = mkdtempSync(resolve(tmpdir(), 'damas-guide-discovery-'));
   t.after(() => rmSync(directory, { recursive: true, force: true }));
@@ -137,6 +175,14 @@ test('the actual generator automatically discovers a new published guide in all 
       assert.ok(!existsSync(fileFor(draftPath)), `${locale}: draft rendered HTML`);
       assert.ok(!input.sitemapXml.includes(canonicalOrigin + draftPath), `${locale}: draft entered sitemap`);
       assert.ok(!input.readPage(prefix + '/guides/').includes('test-discovery-draft'), `${locale}: draft entered index`);
+      checkTopics(prefix + '/guides/', input.readPage, basePath);
     }
+    const survey = load(input.readPage('/fr/guides/resumer-resultats-sondage-video/'));
+    const translated = '/guides/summarize-video-survey-sample/';
+    assert.equal(survey('link[hreflang="en"]').attr('href'), origin + translated);
+    assert.equal(survey('.languages a[lang="en"]').attr('href'), basePath.slice(0, -1) + translated);
+    const trials = load(input.readPage('/fr/guides/resumer-variations-essais-video/'));
+    assert.equal(trials('link[hreflang="en"]').attr('href'), origin + '/guides/summarize-repeated-trial-variation/');
+    assert.notEqual(trials('link[hreflang="de"]').attr('href'), origin + '/de/guides/gerundete-messwerte-video-zusammenfassen/', 'Approximate measurements are a different task');
   }
 });

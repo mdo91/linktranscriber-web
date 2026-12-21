@@ -10,7 +10,7 @@ primaryQuery: "動画の概数を精度を決めつけずに要約する"
 topics: ["動画の要約"]
 sources: [{"title":"App StoreのDamas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","interview-numerical-comparisons","share-checked-video-notes"]
-translationKey: "yakusuuchi-video-yoyaku"
+translationKey: "summarize-approximate-measurements"
 ---
 
 動画の概数を要約するときは、DamasのInsight Studioで短い要約を作り、数値と単位だけでなく「約」などの表現も元の録画で確認します。丸め方や測定精度が示されていなければ、その不明点を残します。

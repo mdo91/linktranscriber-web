@@ -10,7 +10,7 @@ primaryQuery: "Bagaimana menyemak prasyarat tindakan susulan daripada webinar?"
 topics: ["Tindakan susulan webinar"]
 sources: [{"title":"Damas di App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["webinar-checked-actions", "tutorial-checked-checklist", "transcribe-social-video-link-iphone"]
-translationKey: prasyarat-tindakan-webinar-ms
+translationKey: "webinar-action-prerequisites"
 ---
 
 Untuk menyemak prasyarat tindakan susulan webinar, buat senarai semak tindakan dalam Insight Studio Damas dan bandingkan setiap tindakan dengan syarat yang benar-benar disebut dalam rakaman. Jika anda belum tahu sama ada syarat dipenuhi, catat soalan untuk diselesaikan sebelum bertindak.

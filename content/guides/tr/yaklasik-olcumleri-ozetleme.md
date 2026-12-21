@@ -10,7 +10,7 @@ primaryQuery: "videodaki yaklaşık ölçümleri kesinlik uydurmadan özetleme"
 topics: ["Videodaki ölçümleri özetleme"]
 sources: [{"title":"App Store’da Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","interview-numerical-comparisons","share-checked-video-notes"]
-translationKey: "yaklasik-olcumleri-ozetleme-tr"
+translationKey: "summarize-approximate-measurements"
 ---
 
 Videodaki yaklaşık ölçümleri özetlemek için Damas Insight Studio’da kısa özet oluşturun; değeri, birimi ve “yaklaşık” gibi ifadeleri kayıttan kontrol edin. Kaynak yuvarlama yöntemini veya ölçümün kesinliğini açıklamıyorsa bunları bilinmiyor olarak bırakın.

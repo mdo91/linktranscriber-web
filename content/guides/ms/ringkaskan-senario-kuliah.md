@@ -10,7 +10,7 @@ primaryQuery: "meringkaskan senario dalam kuliah video tanpa menganggapnya sebag
 topics: ["Ringkasan video"]
 sources: [{"title":"Damas di App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","ringkaskan-perbandingan-dua-pilihan","ringkaskan-soalan-terbuka-kuliah"]
-translationKey: "ringkaskan-senario-kuliah"
+translationKey: "lecture-scenarios-summary"
 ---
 
 Untuk meringkaskan senario dalam kuliah video, buat ringkasan berfokus dalam Insight Studio Damas, kemudian semak andaian dan hasil bersyarat setiap senario dengan rakaman asal. Asingkan contoh tentang perkara yang mungkin berlaku daripada ramalan yang benar-benar dibuat dan hasil yang telah berlaku.

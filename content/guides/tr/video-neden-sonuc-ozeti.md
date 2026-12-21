@@ -10,7 +10,7 @@ primaryQuery: "Bir video dersindeki neden-sonuç açıklamasını nasıl özetle
 topics: ["Video derslerinde neden ve sonuç"]
 sources: [{"title":"App Store’da Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","lecture-argument-map","summarize-experiment-prediction-results"]
-translationKey: "tr-video-causal-explanation-summary"
+translationKey: "summarize-video-causal-claims"
 ---
 
 Bir video dersindeki neden-sonuç açıklamasını özetlemek için Damas Insight Studio’da o ilişkiye odaklanan kısa bir özet oluşturun. Ardından kayıttaki gözlenen değişimi, önerilen nedeni ve sunulan dayanağı ayırın. İki olayın art arda gerçekleşmesi, ilkinin ikincisine neden olduğunu tek başına göstermez.

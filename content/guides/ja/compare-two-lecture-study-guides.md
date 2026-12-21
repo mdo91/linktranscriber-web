@@ -10,7 +10,7 @@ primaryQuery: "二つの講義動画の学習ガイドで、説明の違いを�
 topics: ["動画の学習ガイド"]
 sources: [{"title":"App StoreのDamas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["youtube-lecture-study-guide","study-guide-observation-hypothesis","transcribe-social-video-link-iphone"]
-translationKey: "compare-two-lecture-study-guides-ja"
+translationKey: "compare-lecture-study-guides"
 ---
 
 二つの講義を比べるには、それぞれの文字起こしからDamasのInsight Studioで学習ガイドを作り、共通の学習目標を指定します。各説明を元の文字起こしと録画で確認した後、条件や根拠を自分のノートで比較しましょう。
