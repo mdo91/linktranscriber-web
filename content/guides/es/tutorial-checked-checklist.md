@@ -4,7 +4,7 @@ description: "Separa requisitos, pasos condicionales y comprobaciones del result
 slug: "tutorial-checked-checklist"
 locale: "es"
 publishedAt: "2026-10-23"
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-21"
 status: "published"
 primaryQuery: "crear lista de pasos de un tutorial en vídeo"
 topics: ["crear lista de pasos de un tutorial en vídeo", "Damas"]
@@ -17,6 +17,9 @@ Para crear una lista de pasos de un tutorial de YouTube, obtén y revisa la tran
 
 En iPhone necesitas iOS 18.6 o posterior e internet. Inicia sesión con Apple para el procesamiento en línea y las compras, y revisa el consentimiento de IA. El procesamiento utiliza minutos de contenido y créditos Insight: comprueba saldos, historial y coste antes de confirmar. Los planes y las recargas opcionales se muestran en la app.
 
+
+Que YouTube no muestre transcripción o subtítulos no significa por sí solo que el vídeo sea inaccesible. Comprueba que se reproduce y que el enlace es público y bajo demanda; después intenta transcribir la voz con ese enlace en Damas. Si el acceso está restringido o la fuente no se abre, utiliza otra fuente accesible que estés autorizado a usar. Traduce el texto revisado si necesitas otro idioma y contrasta los términos técnicos con el original.
+
 ## Prepara la fuente y el texto
 
 Damas admite enlaces de vídeos públicos bajo demanda de YouTube, Instagram y X de hasta 90 minutos. Procesa solo material autorizado. Los vídeos privados, restringidos y en directo no son compatibles; una fuente pública inaccesible también puede fallar.
@@ -26,6 +29,9 @@ Damas admite enlaces de vídeos públicos bajo demanda de YouTube, Instagram y X
 3. Espera al resultado. Comprueba palabras dudosas, cifras y unidades con el audio antes de editar y copiar el texto.
 4. Mira la demostración y los rótulos en pantalla. Una configuración no mencionada puede faltar en la transcripción de la voz.
 5. Usa el resumen integrado para orientarte, pero vuelve a la explicación completa para conservar el orden y las excepciones.
+
+
+Por ejemplo, si el tutorial dice «aplica el filtro» pero muestra su valor solo en pantalla, vuelve a ese momento y anota el valor legible junto a la acción. Si no se puede leer, deja el paso pendiente en vez de adivinarlo a partir de la transcripción. Registra por separado la revisión de la fuente y tu ejecución.
 
 ## Convierte explicaciones en acciones comprobables
 
@@ -45,6 +51,10 @@ Este ejemplo didáctico es inventado y no cita un vídeo real. Imagina que el tu
 En tu lista real, utiliza solo comprobaciones respaldadas por el vídeo. No inventes responsables, plazos, hechos ni citas ausentes de la fuente.
 
 ## Orienta el resultado de IA en Damas
+
+![Lista de acciones de Insight Studio en iPad](/assets/insight-studio-ipad-checklist-1440.webp "Ejemplo de iPad en un entorno de pruebas; interfaz en inglés. Ejemplo independiente; la lista continúa debajo de la pantalla.")
+
+Abre desde Library una transcripción terminada y no vacía y selecciona el control Insight Studio con la varita y las estrellas. Elige una lista de acciones y el idioma de salida; añade contexto si lo necesitas. Revisa el coste Insight mostrado y selecciona Generate. El resultado se abre en Outputs y la transcripción sigue disponible.
 
 Elige la herramienta de IA adecuada en Damas e indica el tema, el público o el contexto y el idioma de salida. El ejemplo siguiente ilustra un contexto centrado en la fuente; revisa el resultado con la transcripción y el vídeo. Conserva la transcripción original y guarda el resultado de IA por separado.
 

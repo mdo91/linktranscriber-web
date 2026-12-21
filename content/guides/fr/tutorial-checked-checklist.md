@@ -4,7 +4,7 @@ description: "Préparez une checklist avec prérequis, étapes conditionnelles e
 slug: "tutorial-checked-checklist"
 locale: "fr"
 publishedAt: "2026-10-23"
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-21"
 status: "published"
 primaryQuery: "créer une checklist à partir d’un tutoriel vidéo"
 topics: ["créer une checklist à partir d’un tutoriel vidéo", "Damas"]
@@ -16,6 +16,9 @@ translationKey: "tutorial-checked-checklist"
 Pour créer une checklist à partir d’un tutoriel YouTube, obtenez et vérifiez la transcription dans Damas, puis créez une liste d’actions ou un guide étape par étape dans l’app. Indiquez votre objectif comme contexte et choisissez la langue de sortie. Comparez chaque action à la vidéo en distinguant prérequis, étapes conditionnelles et informations absentes.
 
 Sur iPhone, il faut iOS 18.6 ou ultérieur et Internet. Connectez-vous avec Apple pour le traitement en ligne et les achats, puis consultez le consentement au traitement par IA. Le traitement utilise des minutes de média et des crédits Insight : vérifiez vos soldes, l’historique et le coût avant de confirmer. Les offres et recharges facultatives sont présentées dans l’app.
+
+
+L’absence de transcription ou de sous-titres sur YouTube ne signifie pas à elle seule que la vidéo est inaccessible. Vérifiez que la vidéo se lit et que le lien est public et à la demande, puis essayez de transcrire la parole avec ce lien dans Damas. Si l’accès est restreint ou la source inaccessible, choisissez une source accessible que vous êtes autorisé à utiliser. Traduisez le texte relu si nécessaire et comparez les libellés techniques à l’original.
 
 ## Préparer le texte et la vidéo
 
@@ -31,7 +34,7 @@ Damas accepte les liens vidéo publics à la demande de YouTube, Instagram et X 
 
 Procédez en trois passages : relevez les prérequis, ordonnez les actions, puis associez un critère de contrôle à chaque action. Notez la condition, l’action et le résultat réellement montré ou annoncé. Si le résultat manque, écrivez « contrôle non précisé ». Une alternative conditionnelle ne doit pas devenir une étape obligatoire après l’autre branche.
 
-Gardez deux états distincts : « vérifié dans la source » et « réalisé par moi ». Un texte correctement transcrit ne prouve pas que vous avez exécuté l’action. Laissez les réglages inconnus en attente.
+Par exemple, si le tutoriel dit « appliquez le filtre » mais ne montre sa valeur qu’à l’écran, revoyez ce passage et notez la valeur à côté de l’action. Si elle est illisible, laissez l’étape en attente au lieu de la deviner à partir de la transcription. Distinguez la vérification de la source de l’exécution de l’étape.
 
 ## Exemple fictif : un tutoriel de tableur
 
@@ -46,7 +49,9 @@ Dans votre cas réel, retenez uniquement les contrôles étayés par la vidéo. 
 
 ## Guider le résultat IA dans Damas
 
-Choisissez l’outil IA adapté dans Damas, précisez le sujet, le public ou le contexte et la langue de sortie. L’exemple suivant illustre un contexte centré sur la source ; vérifiez le résultat avec la transcription et la vidéo. Conservez la transcription originale et enregistrez le résultat IA séparément.
+![Liste d’actions dans Insight Studio sur iPad](/assets/insight-studio-ipad-checklist-1440.webp "Exemple iPad en environnement de test ; interface en anglais. Exemple distinct ; la liste continue sous la partie visible.")
+
+Ouvrez une transcription terminée et non vide depuis Library, puis le bouton Insight Studio en forme de baguette et d’étoiles. Choisissez une liste d’actions et la langue de sortie ; ajoutez éventuellement du contexte. Vérifiez le coût Insight affiché puis choisissez Generate. Le résultat s’ouvre dans Outputs et la transcription reste disponible. L’exemple suivant illustre un contexte centré sur la source ; vérifiez le résultat avec la transcription et la vidéo. Conservez la transcription originale et enregistrez le résultat IA séparément.
 
 > À partir de cette transcription vérifiée uniquement, sépare les prérequis, les actions ordonnées et les branches conditionnelles. Pour chaque action, conserve le passage justificatif et un critère de contrôle seulement s’il est indiqué. Écris « non précisé » pour les lacunes. N’invente aucun réglage, responsable, délai, fait ou citation. Distingue vérification de la source et exécution. Lien : [lien]. Texte : [transcription].
 
