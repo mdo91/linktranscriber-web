@@ -10,7 +10,7 @@ primaryQuery: "Как объяснить график лекции YouTube с п
 topics: ["Учебные руководства по видео"]
 sources: [{"title":"Damas в App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["uchebnoe-rukovodstvo-lekciya-youtube","youtube-missing-transcript"]
-translationKey: "uchebnoe-rukovodstvo-grafik-lekcii"
+translationKey: "study-guide-lecture-chart"
 ---
 
 Чтобы объяснить график из лекции YouTube, создайте в Damas учебное руководство по устному объяснению и отдельно изучите график в исходной записи. Сопоставьте сравнение лектора с видимыми осями, единицами и значениями. Неразборчивую подпись оставьте непроверенной: руководство по расшифровке не подтверждает то, что показано, но не произнесено.

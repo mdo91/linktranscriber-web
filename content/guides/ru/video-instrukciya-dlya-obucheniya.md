@@ -10,7 +10,7 @@ primaryQuery: "пошаговая инструкция из видео"
 topics: ["Обучение по видео"]
 sources: [{"title":"Damas в App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["tutorial-checked-checklist","tutorial-result-mismatch","transcribe-social-video-link-iphone"]
-translationKey: "video-instrukciya-dlya-obucheniya"
+translationKey: "video-steps-teaching-handoff"
 ---
 
 Чтобы подготовить шаги для другого человека, создайте пошаговое руководство по расшифровке видео в Insight Studio Damas и укажите аудиторию в контексте. Сверьте инструкции с записью и определите, какие объяснения нужно подготовить самостоятельно перед передачей материала.

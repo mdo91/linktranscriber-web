@@ -10,7 +10,7 @@ primaryQuery: "summarize scenarios in a video without treating them as forecasts
 topics: ["Video summaries"]
 sources: [{"title":"Damas on the App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","summarize-video-alternatives","summarize-video-risks-mitigations"]
-translationKey: "summarize-video-scenarios"
+translationKey: "lecture-scenarios-summary"
 ---
 
 To summarize scenarios in a video, create a focused summary in Damas Insight Studio, then check each scenario's assumptions and conditional outcome against the original recording. Keep an illustration of what might happen separate from a speaker's forecast and from a result that has already occurred.

@@ -10,7 +10,7 @@ primaryQuery: "Bagaimana menerangkan carta kuliah YouTube menggunakan panduan be
 topics: ["Panduan belajar daripada video"]
 sources: [{"title":"Damas di App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["panduan-belajar-kuliah-youtube","youtube-missing-transcript","lecture-definition-boundaries"]
-translationKey: "panduan-belajar-carta-kuliah"
+translationKey: "study-guide-lecture-chart"
 ---
 
 Untuk menerangkan carta kuliah YouTube, buat panduan belajar dalam Damas bagi penerangan lisan, kemudian lihat carta sendiri dalam rakaman asal. Padankan perbandingan yang disebut dengan paksi, unit dan nilai yang kelihatan. Jika label tidak dapat dibaca, biarkan belum disahkan: panduan daripada transkrip tidak membuktikan maklumat visual yang tidak disebut.

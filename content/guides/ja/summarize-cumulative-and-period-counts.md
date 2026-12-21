@@ -10,7 +10,7 @@ primaryQuery: "動画の累計と期間別の数値を要約する"
 topics: ["動画の要約"]
 sources: [{"title":"App StoreのDamas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","interview-numerical-comparisons","share-checked-video-notes"]
-translationKey: "summarize-cumulative-and-period-counts"
+translationKey: "summarize-video-cumulative-period-counts"
 ---
 
 動画の累計と期間別の数値を要約するには、DamasのInsight Studioで短い要約を作り、各数値の対象期間と重なりを文字起こしと元の映像で確認します。累計に同じ期間が含まれていれば、期間別の数値をもう一度足すと二重計上になります。

@@ -10,7 +10,7 @@ primaryQuery: "영상의 대략적인 측정값을 정확도를 단정하지 않
 topics: ["영상 수치 요약"]
 sources: [{"title":"App Store의 Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","interview-numerical-comparisons","share-checked-video-notes"]
-translationKey: "summarize-approximate-measurements-ko"
+translationKey: "summarize-approximate-measurements"
 ---
 
 영상의 대략적인 측정값을 요약하려면 Damas Insight Studio에서 짧은 요약을 만든 뒤 숫자와 단위, ‘약’이라는 표현을 원본에서 확인하세요. 반올림 기준이나 측정 정밀도가 나오지 않았다면 빈칸으로 남기고 임의의 오차 범위를 만들지 않습니다.

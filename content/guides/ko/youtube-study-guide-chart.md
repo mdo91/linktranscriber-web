@@ -10,7 +10,7 @@ primaryQuery: "유튜브 강의 학습 가이드로 도표를 설명하려면 �
 topics: ["영상 학습 가이드"]
 sources: [{"title":"App Store의 Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["youtube-lecture-study-guide","youtube-missing-transcript","lecture-definition-boundaries"]
-translationKey: "youtube-study-guide-chart"
+translationKey: "study-guide-lecture-chart"
 ---
 
 유튜브 강의의 도표를 설명하려면 Damas 학습 가이드로 발표자의 말을 정리한 뒤 원본 영상에서 도표를 직접 보세요. 설명과 눈으로 확인한 축, 단위, 비교 대상을 연결하고 읽을 수 없는 값은 미확인으로 남깁니다. 전사문으로 만든 가이드가 말하지 않은 시각 정보를 보충해 주는 것은 아닙니다.

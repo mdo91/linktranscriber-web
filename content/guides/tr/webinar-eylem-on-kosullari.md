@@ -10,7 +10,7 @@ primaryQuery: "Webinardan çıkarılan eylem maddelerinin ön koşullarını nas
 topics: ["Webinar eylemleri"]
 sources: [{"title":"App Store’da Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["webinar-checked-actions", "tutorial-checked-checklist", "transcribe-social-video-link-iphone"]
-translationKey: webinar-eylem-on-kosullari-tr
+translationKey: "webinar-action-prerequisites"
 ---
 
 Webinardan çıkarılan eylem maddelerinin ön koşullarını kontrol etmek için Damas Insight Studio’da bir eylem kontrol listesi oluşturun; her önerinin hangi şartla yapıldığını döküm ve kayıtla karşılaştırın. Şartın gerçekleştiğine dair kanıt yoksa adımı hazır saymak yerine kontrol bekliyor olarak bırakın.

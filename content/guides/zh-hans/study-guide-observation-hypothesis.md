@@ -10,7 +10,7 @@ primaryQuery: "怎样用 YouTube 讲座学习指南区分观察与假设？"
 topics: ["视频学习指南"]
 sources: [{"title":"App Store 上的 Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["youtube-lecture-study-guide", "summarize-experiment-prediction-results", "transcribe-social-video-link-iphone"]
-translationKey: study-guide-observation-hypothesis-zh-hans
+translationKey: "study-guide-hypothesis-observation"
 ---
 
 要用 YouTube 讲座学习指南区分观察与假设，先在 Damas 的 Insight Studio 创建学习指南，再对照原视频核查哪些内容是讲者报告的观察，哪些是尚待检验的解释。复述时分别说出观察、假设和还需要什么依据。

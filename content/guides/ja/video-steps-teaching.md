@@ -10,7 +10,7 @@ primaryQuery: "動画 から 手順 ガイド を 作る"
 topics: ["動画を使った指導"]
 sources: [{"title":"DamasのApp Storeページ","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["tutorial-checked-checklist","tutorial-result-mismatch","transcribe-social-video-link-iphone"]
-translationKey: "video-steps-teaching"
+translationKey: "video-steps-teaching-handoff"
 ---
 
 人に教える手順を用意するには、DamasのInsight Studioで動画の文字起こしから手順ガイドを作り、学ぶ人の背景を指定します。生成された操作を元動画と照合し、不足する説明や自分で作る練習を区別してから渡しましょう。

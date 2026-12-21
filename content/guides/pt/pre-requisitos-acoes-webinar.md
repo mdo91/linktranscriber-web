@@ -10,7 +10,7 @@ primaryQuery: "Como verificar os pré-requisitos das ações de um webinar?"
 topics: ["Ações de webinar"]
 sources: [{"title":"Damas na App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["webinar-checked-actions", "tutorial-checked-checklist", "transcribe-social-video-link-iphone"]
-translationKey: pre-requisitos-acoes-webinar-pt
+translationKey: "webinar-action-prerequisites"
 ---
 
 Para verificar os pré-requisitos das ações de um webinar, crie uma lista de ações no Insight Studio do Damas e confira na gravação as condições que a pessoa mencionou antes de cada ação. Se você ainda não souber se uma condição foi atendida, registre uma pergunta para esclarecer antes de agir.

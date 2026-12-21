@@ -10,7 +10,7 @@ primaryQuery: "video dersindeki senaryoları tahminlerle karıştırmadan özetl
 topics: ["Video özeti"]
 sources: [{"title":"App Store’da Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","video-derste-iki-secenegi-ozetleme","dersin-acik-sorularini-ozetleme"]
-translationKey: "video-ders-senaryolari-ozeti"
+translationKey: "lecture-scenarios-summary"
 ---
 
 Bir video dersindeki senaryoları özetlemek için Insight Studio’da senaryolara odaklanan bir özet oluşturun ve her varsayım ile ona bağlı sonucu özgün kayıttan kontrol edin. Olası bir durumu, anlatıcının açıkça yaptığı tahminden ve gerçekleşmiş bir sonuçtan ayrı tutun.

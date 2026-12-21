@@ -10,7 +10,7 @@ primaryQuery: "教程 视频 整理 成 步骤"
 topics: ["分步指南与教学"]
 sources: [{"title":"App Store 上的 Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["tutorial-checked-checklist","tutorial-result-mismatch","transcribe-social-video-link-iphone"]
-translationKey: "video-steps-for-teaching"
+translationKey: "video-steps-teaching-handoff"
 ---
 
 想用教程视频教别人，可以在 Damas 的 Insight Studio 中根据文字稿生成分步指南，并在背景中说明学习者的经验。对照原视频核查步骤，再找出需要自己补充的解释，最后把材料交给对方。

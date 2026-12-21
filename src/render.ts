@@ -4,6 +4,7 @@ import product from './content/product-facts.json';
 import landing from './content/landing.json';
 import platformAssets from './content/platform-assets.json';
 import type { Post } from './posts';
+import { guideSections, relatedGuides } from './guide-topics';
 import { guideImageReferences, reviewedGuideImage } from './guide-media';
 import type { LegalPageContent, PageSubsection } from './content/legal/types';
 import { appUrl, campaign, date, escape as e, localPath, locales, origin, siteName, sitePath, texts, type Locale } from './site';
@@ -13,6 +14,16 @@ const asset = (name: string) => sitePath(`/assets/${name}`);
 const link = (url: string, label: string, attrs = '') => `<a href="${e(url)}" ${attrs}>${e(label)}</a>`;
 const download = (locale: Locale, placement: string, slug = '') => link(campaign(locale, placement, slug), texts[locale].download, 'class="button" data-download="true"');
 class GuideRenderer extends Renderer {
+  readonly linkedSlugs = new Set<string>();
+  constructor(private locale: Locale) { super(); }
+  link(token: Tokens.Link) {
+    const url = new URL(token.href, origin);
+    const prefix = localPath(this.locale, '/guides/');
+    if (url.origin === origin && url.pathname.startsWith(prefix)) {
+      this.linkedSlugs.add(url.pathname.slice(prefix.length).split('/')[0]);
+    }
+    return super.link(token);
+  }
   image(token: Tokens.Image) {
     const size = reviewedGuideImage(token);
     let image = super.image(token).replace(/^<img /, `<img width="${size.width}" height="${size.height}" loading="lazy" decoding="async" `);
@@ -106,14 +117,23 @@ export function breadcrumbs(locale: Locale, title: string, path: string, guide =
 }
 export function guideIndex(locale: Locale, posts: Post[]) {
   const t = texts[locale], path = localPath(locale, '/guides/'), crumb = breadcrumbs(locale, t.nav.guides, path);
-  return page(locale, path, `${t.guidesTitle} | Damas`, t.guidesIntro, `<section class="wrap library">${crumb.html}<p class="eyebrow">Damas</p><h1>${e(t.guidesTitle)}</h1><p class="lead">${e(t.guidesIntro)}</p>${guideCards(locale, posts)}</section>`, { alternates: Object.fromEntries(locales.map(l => [l, localPath(l, '/guides/')])), schema: [crumb.schema] });
+  const sections = guideSections(posts);
+  const navigation = `<nav class="topic-nav" aria-label="${e(t.nav.guides)}">${sections.map(({ id }) =>
+    link('#' + id, t.guideTopics[id])).join('')}</nav>`;
+  const library = sections.map(({ id, guides }) =>
+    `<section class="guide-topic" id="${id}"><h2>${e(t.guideTopics[id])}</h2>${guideCards(locale, guides)}</section>`
+  ).join('');
+  return page(locale, path, `${t.guidesTitle} | Damas`, t.guidesIntro, `<section class="wrap library">${crumb.html}<p class="eyebrow">Damas</p><h1>${e(t.guidesTitle)}</h1><p class="lead">${e(t.guidesIntro)}</p>${navigation}${library}</section>`, { alternates: Object.fromEntries(locales.map(l => [l, localPath(l, '/guides/')])), schema: [crumb.schema] });
 }
 export function article(post: Post, posts: Post[]) {
   const t = texts[post.locale], path = localPath(post.locale, `/guides/${post.slug}/`), crumb = breadcrumbs(post.locale, post.title, path, true);
   const firstImage = guideImageReferences(post.body)[0];
   const alternates = Object.fromEntries(posts.filter(p => p.translationKey === post.translationKey).map(p => [p.locale, localPath(p.locale, `/guides/${p.slug}/`)]));
-  const body = marked.parse(post.body, { async: false, renderer: new GuideRenderer() }).replace('</p>', `</p><p class="guide-action">${download(post.locale, 'guide-intro', post.slug)}</p>`).replace(/(href|src)="(\/(?!\/)[^"]*)"/g, (_, attribute, route) => `${attribute}="${sitePath(route)}"`);
-  const content = `<section class="wrap article-wrap">${crumb.html}<header class="article-heading"><p class="eyebrow">${e(t.nav.guides)} · Damas</p><h1>${e(post.title)}</h1><p class="lead">${e(post.description)}</p><p class="byline">Damas Technologies LLC · ${e(t.published)} <time datetime="${post.publishedAt}">${e(date(post.publishedAt, post.locale))}</time>${post.updatedAt !== post.publishedAt ? ` · ${e(t.updated)} <time datetime="${post.updatedAt}">${e(date(post.updatedAt, post.locale))}</time>` : ''}</p></header><div class="article-layout"><article class="prose">${body}<aside class="article-download"><h2>${e(t.downloadCTA)}</h2><p>${e(t.heroNote)}</p>${download(post.locale, 'guide', post.slug)}</aside><section class="sources"><h2>${e(t.sourceTitle)}</h2><ul>${post.sources.map(s => `<li>${link(s.url, s.title)}</li>`).join('')}</ul></section></article></div><section class="related"><h2>${e(t.relatedTitle)}</h2>${guideCards(post.locale, posts.filter(p => p.locale === post.locale && post.related.includes(p.slug)))}</section></section>`;
+  const renderer = new GuideRenderer(post.locale);
+  const body = marked.parse(post.body, { async: false, renderer }).replace('</p>', `</p><p class="guide-action">${download(post.locale, 'guide-intro', post.slug)}</p>`).replace(/(href|src)="(\/(?!\/)[^"]*)"/g, (_, attribute, route) => `${attribute}="${sitePath(route)}"`);
+  const related = relatedGuides(post, posts.filter(p => p.locale === post.locale), renderer.linkedSlugs);
+  const recommendations = related.length ? `<section class="related"><h2>${e(t.relatedTitle)}</h2>${guideCards(post.locale, related)}</section>` : '';
+  const content = `<section class="wrap article-wrap">${crumb.html}<header class="article-heading"><p class="eyebrow">${e(t.nav.guides)} · Damas</p><h1>${e(post.title)}</h1><p class="lead">${e(post.description)}</p><p class="byline">Damas Technologies LLC · ${e(t.published)} <time datetime="${post.publishedAt}">${e(date(post.publishedAt, post.locale))}</time>${post.updatedAt !== post.publishedAt ? ` · ${e(t.updated)} <time datetime="${post.updatedAt}">${e(date(post.updatedAt, post.locale))}</time>` : ''}</p></header><div class="article-layout"><article class="prose">${body}<aside class="article-download"><h2>${e(t.downloadCTA)}</h2><p>${e(t.heroNote)}</p>${download(post.locale, 'guide', post.slug)}</aside><section class="sources"><h2>${e(t.sourceTitle)}</h2><ul>${post.sources.map(s => `<li>${link(s.url, s.title)}</li>`).join('')}</ul></section></article></div>${recommendations}</section>`;
   return page(post.locale, path, `${post.title} | Damas`, post.description, content, { alternates, image: firstImage ? origin + firstImage.href : null, imageAlt: firstImage?.alt, schema: [crumb.schema, { '@type': 'BlogPosting', headline: post.title, description: post.description, datePublished: post.publishedAt, dateModified: post.updatedAt, inLanguage: t.htmlLang, mainEntityOfPage: origin + path, author: { '@id': organization['@id'] }, publisher: { '@id': organization['@id'] }, ...(firstImage ? { image: origin + firstImage.href } : {}) }] });
 }
 export function mediaKit(locale: Locale) {

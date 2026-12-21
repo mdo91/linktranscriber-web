@@ -10,7 +10,7 @@ primaryQuery: "영상의 설문 결과를 응답자 밖으로 확대하지 않�
 topics: ["영상 설문 결과 요약"]
 sources: [{"title":"App Store의 Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone", "interview-numerical-comparisons", "share-checked-video-notes"]
-translationKey: "summarize-video-survey-results-ko"
+translationKey: "summarize-video-survey-sample"
 ---
 
 영상의 설문 결과를 요약하려면 Insight Studio에서 설문에 초점을 맞춘 요약을 만든 뒤 질문, 응답자와 결과의 범위를 원본에서 확인하세요. 응답한 사람들의 의견을 참여자 전체나 더 넓은 집단의 의견으로 바꾸지 말고, 알려지지 않은 정보도 남깁니다.

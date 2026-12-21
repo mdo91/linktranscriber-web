@@ -10,7 +10,7 @@ primaryQuery: "résumer les résultats d’un sondage présenté en vidéo sans 
 topics: ["Résumés vidéo"]
 sources: [{"title":"Damas sur l’App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","interview-numerical-comparisons","share-checked-video-notes"]
-translationKey: "resumer-resultats-sondage-video"
+translationKey: "summarize-video-survey-sample"
 ---
 
 Pour résumer un sondage présenté en vidéo, créez un résumé ciblé dans Insight Studio, puis vérifiez qui a répondu, quelle question a été posée et comment le résultat est présenté. Distinguez les répondants d’une population plus large ; si la vidéo ne précise pas le recrutement ou le groupe interrogé, conservez cette limite dans votre synthèse.

@@ -10,7 +10,7 @@ primaryQuery: "Kosten aus einem Video zusammenfassen ohne einmalige und laufende
 topics: ["Videozusammenfassungen"]
 sources: [{"title":"Damas im App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","vorlesung-zwei-optionen-vergleichen","share-checked-video-notes"]
-translationKey: "videokosten-zusammenfassen"
+translationKey: "video-cost-summary"
 ---
 
 Um Kosten aus einem Video zusammenzufassen, erstellen Sie in Insight Studio eine gezielte Zusammenfassung und prüfen anschließend jeden Betrag, Zeitraum und jede Bedingung am Transkript und an der Aufnahme. Halten Sie einmalige und wiederkehrende Ausgaben getrennt; fehlen Angaben zur Häufigkeit, bleibt die Gesamtsumme offen.

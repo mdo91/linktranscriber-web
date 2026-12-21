@@ -10,7 +10,7 @@ primaryQuery: "How can I summarize risks and proposed mitigations from a video?"
 topics: ["Video summaries"]
 sources: [{"title":"Damas on the App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","summarize-video-causal-claims","share-checked-video-notes"]
-translationKey: "summarize-video-risks-mitigations"
+translationKey: "lecture-risk-response-summary"
 ---
 
 To summarize risks and proposed mitigations from a video, create a focused summary in Damas Insight Studio, then check which risk the speaker identifies, what response they propose and what remains uncertain. A proposed response is not evidence that the risk was eliminated.

@@ -10,7 +10,7 @@ primaryQuery: "YouTube dersindeki bir grafiği çalışma rehberiyle nasıl aç�
 topics: ["Videodan çalışma rehberi"]
 sources: [{"title":"App Store’da Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["youtube-ders-calisma-rehberi","youtube-missing-transcript","transcribe-social-video-link-iphone"]
-translationKey: "youtube-ders-grafik-calisma-rehberi-tr"
+translationKey: "study-guide-lecture-chart"
 ---
 
 YouTube dersindeki bir grafiği açıklamak için Damas’ta sözlü anlatımdan çalışma rehberi oluşturun ve grafiği özgün kayıtta ayrıca inceleyin. Derste yapılan karşılaştırmayı görünen eksenler, birimler ve değerlerle ilişkilendirin. Okunmayan etiketi kontrol bekliyor olarak bırakın: konuşma dökümünden hazırlanan rehber, söylenmeyen görsel bilgiyi doğrulamaz.

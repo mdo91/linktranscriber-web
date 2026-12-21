@@ -10,7 +10,7 @@ primaryQuery: "总结视频中的调查结果避免扩大回答者意见"
 topics: ["调查结果总结"]
 sources: [{"title":"App Store 上的 Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone", "interview-numerical-comparisons", "share-checked-video-notes"]
-translationKey: "summarize-video-survey-results"
+translationKey: "summarize-video-survey-sample"
 ---
 
 总结视频中的调查结果时，先用 Damas Insight Studio 生成聚焦调查的摘要，再对照原视频核对问题、回答者和结果的适用范围。将回答者的意见与其他人的意见分开，来源没有说明的内容留待确认。

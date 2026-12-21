@@ -10,7 +10,7 @@ primaryQuery: "резюме результатов опроса в видео б
 topics: ["Краткое изложение результатов опроса"]
 sources: [{"title":"Damas в App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone", "interview-numerical-comparisons", "share-checked-video-notes"]
-translationKey: "rezultaty-oprosa-v-video"
+translationKey: "summarize-video-survey-sample"
 ---
 
 Чтобы кратко изложить результаты опроса из видео, создайте в Insight Studio резюме с нужным фокусом и сверьте вопрос, ответившую группу и границы результата с записью. Не переносите мнение ответивших на всех участников или более широкую группу; отметьте сведения, которых источник не даёт.

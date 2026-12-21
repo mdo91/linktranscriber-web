@@ -10,7 +10,7 @@ primaryQuery: "кратко изложить сценарии видеолекц
 topics: ["Краткое содержание видео"]
 sources: [{"title":"Damas в App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","sravnenie-dvuh-variantov-lekcii","otkrytye-voprosy-videolekcii"]
-translationKey: "scenarii-videolekcii"
+translationKey: "lecture-scenarios-summary"
 ---
 
 Чтобы кратко изложить сценарии видеолекции, создайте резюме с нужным фокусом в Insight Studio Damas, затем проверьте предположения и условные результаты каждого сценария по записи. Отделите пример возможного развития от прогноза, который лектор действительно сделал, и от уже произошедшего результата.

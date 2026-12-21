@@ -10,7 +10,7 @@ primaryQuery: "resumir una encuesta de un vídeo sin atribuir las respuestas a t
 topics: ["Resumen de resultados de encuestas"]
 sources: [{"title":"Damas en el App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone", "interview-numerical-comparisons", "share-checked-video-notes"]
-translationKey: "resumir-encuesta-video"
+translationKey: "summarize-video-survey-sample"
 ---
 
 Para resumir una encuesta presentada en vídeo, crea en Insight Studio un resumen centrado en la pregunta, las respuestas y sus límites; después comprueba en la grabación a quiénes se refieren los resultados. Conserva lo que no se sabe sobre quienes no respondieron, sin atribuirles la opinión de los participantes.

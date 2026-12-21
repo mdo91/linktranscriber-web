@@ -10,7 +10,7 @@ primaryQuery: "ringkaskan hasil tinjauan dalam video tanpa meluaskannya kepada s
 topics: ["Ringkasan hasil tinjauan"]
 sources: [{"title":"Damas di App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone", "interview-numerical-comparisons", "share-checked-video-notes"]
-translationKey: "ringkaskan-hasil-tinjauan-video"
+translationKey: "summarize-video-survey-sample"
 ---
 
 Untuk meringkaskan hasil tinjauan dalam video, buat ringkasan berfokus dalam Insight Studio dan semak soalan, responden serta skop hasil dengan rakaman asal. Bezakan pendapat orang yang menjawab daripada pendapat kumpulan yang lebih luas, dan nyatakan maklumat yang belum diketahui.

@@ -10,7 +10,7 @@ primaryQuery: "总结视频中的近似测量值而不补出未知精度"
 topics: ["视频测量值摘要"]
 sources: [{"title":"App Store 上的 Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","interview-numerical-comparisons","share-checked-video-notes"]
-translationKey: "zongjie-jinsi-celiang-zh-hans"
+translationKey: "summarize-approximate-measurements"
 ---
 
 总结视频中的近似测量值时，先用 Damas 的 Insight Studio 生成简短摘要，再对照原视频核查数字、单位和“约”等限定词。来源没有说明测量精度或舍入方法时，让它们保持未知，不要自行补出误差范围。

@@ -10,7 +10,7 @@ primaryQuery: "кратко изложить накопительный итог
 topics: ["Краткое изложение чисел из видео"]
 sources: [{"title":"Damas в App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","interview-numerical-comparisons","share-checked-video-notes"]
-translationKey: "itog-nakopleniem-i-za-period"
+translationKey: "summarize-video-cumulative-period-counts"
 ---
 
 Чтобы кратко изложить накопительный итог и число за отдельный период из видео, создайте короткое резюме в Insight Studio Damas и проверьте границы периодов по расшифровке и записи. Если период уже входит в накопительный итог, сложение двух чисел приведёт к двойному подсчёту.

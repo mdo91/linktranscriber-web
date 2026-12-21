@@ -10,7 +10,7 @@ primaryQuery: "영상의 누적 수치와 기간별 수치 요약하기"
 topics: ["영상 수치 요약"]
 sources: [{"title":"App Store의 Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","interview-numerical-comparisons","share-checked-video-notes"]
-translationKey: "summarize-cumulative-and-period-counts-ko"
+translationKey: "summarize-video-cumulative-period-counts"
 ---
 
 영상의 누적 수치와 기간별 수치를 요약하려면 Damas Insight Studio에서 짧은 요약을 만들고 각 숫자의 기간과 포함 관계를 원문과 영상에서 확인하세요. 누적값에 이미 포함된 기간을 다시 더하면 같은 항목을 두 번 셀 수 있습니다.

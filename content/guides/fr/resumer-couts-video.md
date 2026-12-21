@@ -10,7 +10,7 @@ primaryQuery: "résumer les coûts d’une vidéo sans confondre dépense unique
 topics: ["Résumés vidéo"]
 sources: [{"title":"Damas sur l’App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","resumer-comparaison-options-video","share-checked-video-notes"]
-translationKey: "resumer-couts-video"
+translationKey: "video-cost-summary"
 ---
 
 Pour résumer les coûts évoqués dans une vidéo, créez un résumé ciblé dans Insight Studio, puis vérifiez chaque montant, période et condition dans la transcription et l’enregistrement. Gardez séparés les frais uniques et les frais récurrents ; si une fréquence manque, ne présentez pas votre calcul comme un total complet.

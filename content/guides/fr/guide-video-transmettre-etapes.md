@@ -10,7 +10,7 @@ primaryQuery: "vidéo en guide étape par étape"
 topics: ["Formation à partir d’une vidéo"]
 sources: [{"title":"Damas sur l’App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["tutorial-checked-checklist","tutorial-result-mismatch","transcribe-social-video-link-iphone"]
-translationKey: "guide-video-transmettre-etapes"
+translationKey: "video-steps-teaching-handoff"
 ---
 
 Pour préparer des étapes destinées à une autre personne, créez un guide étape par étape dans Insight Studio à partir de la transcription, en précisant le public visé. Comparez ensuite les consignes à la vidéo et repérez les explications que vous devrez apporter vous-même avant de partager le support.

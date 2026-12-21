@@ -10,7 +10,7 @@ primaryQuery: "summarize cost estimates in a video without mixing one-time and r
 topics: ["Video summaries"]
 sources: [{"title":"Damas on the App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","summarize-video-alternatives","share-checked-video-notes"]
-translationKey: "summarize-video-cost-estimates"
+translationKey: "video-cost-summary"
 ---
 
 To summarize cost estimates in a video, make a focused summary in Damas Insight Studio, then check each amount, billing period and condition against the transcript and recording. Keep one-time costs separate from recurring charges, and leave a total open if the source does not provide enough information to calculate it.

@@ -10,7 +10,7 @@ primaryQuery: "ringkaskan jumlah terkumpul dan angka bagi satu tempoh dalam vide
 topics: ["Ringkasan angka video"]
 sources: [{"title":"Damas di App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","interview-numerical-comparisons","share-checked-video-notes"]
-translationKey: "ringkaskan-jumlah-terkumpul-dan-tempoh"
+translationKey: "summarize-video-cumulative-period-counts"
 ---
 
 Untuk meringkaskan jumlah terkumpul dan angka bagi satu tempoh dalam video, buat ringkasan pendek dalam Insight Studio Damas, kemudian semak had masa dan hubungan antara angka dalam transkrip serta rakaman asal. Jika angka tempoh sudah termasuk dalam jumlah terkumpul, menambahnya sekali lagi akan mengira perkara yang sama dua kali.

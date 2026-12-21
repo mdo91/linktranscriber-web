@@ -10,7 +10,7 @@ primaryQuery: "Как проверить предварительные усло
 topics: ["Чек-лист действий вебинара"]
 sources: [{"title":"Damas в App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["webinar-checked-actions", "tutorial-checked-checklist", "transcribe-social-video-link-iphone"]
-translationKey: predvaritelnye-usloviya-vebinara-ru
+translationKey: "webinar-action-prerequisites"
 ---
 
 Чтобы проверить предварительные условия действий после вебинара, создайте список действий в Insight Studio Damas и сверьте с записью, что должно произойти до каждого предложения. Если выполнение условия ещё не подтверждено, запишите вопрос, который нужно выяснить до начала работы.

@@ -12,7 +12,7 @@ sources:
   - title: App StoreのDamas
     url: https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794
 related: [youtube-lecture-study-guide, video-cause-effect-summary, transcribe-social-video-link-iphone]
-translationKey: study-guide-observation-hypothesis-ja
+translationKey: "study-guide-hypothesis-observation"
 ---
 
 YouTube講義で観察と仮説を区別して復習するには、DamasのInsight Studioで学習ガイドを作り、説明を隠して両者を自分の言葉で答えます。答えを文字起こしと元の録画に照らし、観察を原因の証明と取り違えた部分を直してもう一度答えましょう。

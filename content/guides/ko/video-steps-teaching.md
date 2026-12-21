@@ -10,7 +10,7 @@ primaryQuery: "영상 단계별 가이드 만들기"
 topics: ["영상으로 가르치기"]
 sources: [{"title":"App Store의 Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["tutorial-checked-checklist","tutorial-result-mismatch","transcribe-social-video-link-iphone"]
-translationKey: "video-steps-teaching"
+translationKey: "video-steps-teaching-handoff"
 ---
 
 다른 사람을 위한 자료를 만들려면 Damas Insight Studio에서 영상 받아쓰기로 단계별 가이드를 만들고 학습자의 배경을 맥락으로 입력하세요. 단계는 원본 영상과 대조하고 부족한 설명과 직접 만든 연습은 구분해 전달합니다.

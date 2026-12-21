@@ -10,7 +10,7 @@ primaryQuery: "resumir cenários de uma aula em vídeo sem tratá-los como previ
 topics: ["Resumos de vídeo"]
 sources: [{"title":"Damas na App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","resumir-duas-opcoes-aula","resumir-perguntas-abertas-aula"]
-translationKey: "resumir-cenarios-aula"
+translationKey: "lecture-scenarios-summary"
 ---
 
 Para resumir cenários de uma aula em vídeo, crie um resumo focado no Insight Studio do Damas e confira na gravação as hipóteses e os resultados condicionais de cada cenário. Separe uma possibilidade ilustrada de uma previsão realmente declarada e de um resultado que já aconteceu.

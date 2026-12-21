@@ -10,7 +10,7 @@ primaryQuery: "résumer les écarts entre plusieurs essais montrés dans une vid
 topics: ["Résumés vidéo"]
 sources: [{"title":"Damas sur l’App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","summarize-experiment-prediction-results","share-checked-video-notes"]
-translationKey: "resumer-variations-essais-video"
+translationKey: "summarize-repeated-trial-variation"
 ---
 
 Pour résumer les écarts entre plusieurs essais dans une vidéo, créez un résumé ciblé dans Insight Studio, puis vérifiez chaque résultat et ses conditions dans l’enregistrement. Gardez visibles les valeurs observées et les résultats manquants au lieu de présenter un seul essai comme représentatif de tous.

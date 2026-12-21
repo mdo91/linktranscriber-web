@@ -10,7 +10,7 @@ primaryQuery: "总结视频中的累计总数和单个时段数据"
 topics: ["视频数字摘要"]
 sources: [{"title":"App Store 上的 Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","interview-numerical-comparisons","share-checked-video-notes"]
-translationKey: "summarize-cumulative-period-counts"
+translationKey: "summarize-video-cumulative-period-counts"
 ---
 
 总结视频中的累计总数和单个时段数据时，先用 Damas 的 Insight Studio 生成简短摘要，再对照文字稿和原视频核对每个数字的时间范围。如果单个时段已经包含在累计总数中，两者相加就会重复计算。

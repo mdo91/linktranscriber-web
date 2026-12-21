@@ -10,7 +10,7 @@ primaryQuery: "¿Cómo usar una guía de estudio para comparar dos clases en ví
 topics: ["Guías de estudio con vídeo"]
 sources: [{"title":"Damas en el App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["guia-estudio-clase-youtube","guia-estudio-grafico-clase","transcribe-social-video-link-iphone"]
-translationKey: "comparar-guias-dos-clases"
+translationKey: "compare-lecture-study-guides"
 ---
 
 Crea una guía de estudio en Insight Studio para cada clase y usa el mismo objetivo de aprendizaje. Comprueba cada explicación en su transcripción y grabación; después compara en una nota propia las condiciones y pruebas sin atribuir a una clase lo dicho en la otra.

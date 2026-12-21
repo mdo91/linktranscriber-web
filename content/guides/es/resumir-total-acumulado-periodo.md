@@ -10,7 +10,7 @@ primaryQuery: "resumir el total acumulado y la cifra de un periodo de un vídeo"
 topics: ["Resumen de cifras de vídeo"]
 sources: [{"title":"Damas en el App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","interview-numerical-comparisons","share-checked-video-notes"]
-translationKey: "resumir-total-acumulado-periodo"
+translationKey: "summarize-video-cumulative-period-counts"
 ---
 
 Para resumir un total acumulado y una cifra de un periodo de un vídeo, crea un resumen breve en Insight Studio de Damas y contrasta los límites de cada periodo con la transcripción y la grabación. Si el periodo ya está incluido en el acumulado, sumar ambas cifras lo cuenta dos veces.

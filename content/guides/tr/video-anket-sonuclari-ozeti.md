@@ -10,7 +10,7 @@ primaryQuery: "videodaki anket sonuçlarını yanıtları herkese genellemeden �
 topics: ["Anket sonuçlarını özetleme"]
 sources: [{"title":"App Store’da Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone", "interview-numerical-comparisons", "share-checked-video-notes"]
-translationKey: "video-anket-sonuclari-ozeti"
+translationKey: "summarize-video-survey-sample"
 ---
 
 Videodaki anket sonuçlarını özetlemek için Damas Insight Studio’da soruya ve yanıtlara odaklanan bir özet oluşturun; ardından sonucu, yanıtlayan grubu ve sınırları özgün kayıttan kontrol edin. Yanıt vermeyenlerin görüşünü tahmin etmeyin ve bilinmeyenleri açık bırakın.

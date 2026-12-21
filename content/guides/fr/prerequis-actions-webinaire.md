@@ -10,7 +10,7 @@ primaryQuery: "Comment repérer les prérequis d’un plan d’action issu d’u
 topics: ["Listes d’actions de webinaire"]
 sources: [{"title":"Damas sur l’App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["webinar-checked-actions","tutorial-checked-checklist","transcribe-social-video-link-iphone"]
-translationKey: "prerequis-actions-webinaire"
+translationKey: "webinar-action-prerequisites"
 ---
 
 Créez une liste d’actions dans Insight Studio à partir de la transcription du webinaire, puis vérifiez les conditions que la personne indique avant chaque action. Gardez les étapes proposées distinctes du travail réellement approuvé et signalez tout prérequis à éclaircir avant de commencer.

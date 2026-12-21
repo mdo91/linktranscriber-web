@@ -10,7 +10,7 @@ primaryQuery: "résumer des chiffres cumulés et des chiffres par période dans 
 topics: ["Résumés vidéo"]
 sources: [{"title":"Damas sur l’App Store","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["summarize-video-transcript-iphone","interview-numerical-comparisons","share-checked-video-notes"]
-translationKey: "resumer-comptages-cumules-periode"
+translationKey: "summarize-video-cumulative-period-counts"
 ---
 
 Pour résumer des chiffres cumulés et des chiffres par période, créez un résumé ciblé dans Insight Studio, puis vérifiez les limites de temps de chaque nombre dans la transcription et la vidéo. Avant d’additionner deux valeurs, cherchez si le total comprend déjà la période mentionnée : sinon vous risquez de compter deux fois les mêmes éléments.
