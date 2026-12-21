@@ -4,7 +4,7 @@ description: "Damas dökümünü özgün videoyla karşılaştırıp ön koşull
 slug: "tutorial-checked-checklist"
 locale: "tr"
 publishedAt: "2026-10-23"
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-21"
 status: "published"
 primaryQuery: "video eğitiminden kontrol listesi oluşturma"
 topics: ["video eğitiminden kontrol listesi oluşturma", "Damas"]
@@ -17,6 +17,9 @@ Bir YouTube eğitimini kontrol listesine dönüştürmek için Damas’ta dökü
 
 iPhone’da iOS 18.6 veya sonrası ve internet bağlantısı gerekir. Çevrimiçi işleme ve satın almalar için Apple ile giriş yapın ve yapay zekâ işleme onayını inceleyin. İşleme, medya dakikaları ve Insight kredileri kullanır: onaylamadan önce bakiyeleri, kullanım geçmişini ve maliyeti kontrol edin. Planlar ve isteğe bağlı ek paketler uygulamada gösterilir.
 
+
+YouTube’da döküm veya altyazı bulunmaması, videonun kendisine erişilemediği anlamına gelmez. Videonun oynadığını ve bağlantının herkese açık, isteğe bağlı bir kayıt olduğunu kontrol edin; ardından Damas’ta bağlantıdan konuşma dökümü oluşturmayı deneyin. Erişim kısıtlıysa veya kaynak açılmıyorsa kullanma izniniz olan erişilebilir bir kaynak seçin. Başka dil gerektiğinde gözden geçirilmiş metni çevirin ve teknik etiketleri aslıyla karşılaştırın.
+
 ## Kaynağı ve metni hazırlayın
 
 Damas, YouTube, Instagram ve X üzerindeki 90 dakikaya kadar herkese açık, isteğe bağlı izlenen video bağlantılarını destekler. Yalnızca işleme izniniz olan içeriği kullanın. Özel, erişimi kısıtlı ve canlı videolar desteklenmez; herkese açık bir kaynak da erişilemediğinde işlenemeyebilir.
@@ -26,6 +29,9 @@ Damas, YouTube, Instagram ve X üzerindeki 90 dakikaya kadar herkese açık, ist
 3. İşlemeyi bekleyin. Belirsiz sözcükleri, sayıları ve birimleri ses kaydıyla kontrol ettikten sonra metni düzenleyip kopyalayın.
 4. Gösterimi ve ekrandaki etiketleri kendiniz izleyin. Söylenmeyen ayarlar konuşma dökümünde bulunmayabilir.
 5. Uygulama içi özeti genel bakış için kullanın; sıra ve istisnalar için tam açıklamaya dönün.
+
+
+Örneğin eğitimde “filtreyi uygulayın” deniyor ama filtre değeri yalnızca ekranda gösteriliyorsa o bölümü yeniden izleyip okunabilen değeri işlemin yanına yazın. Değer okunmuyorsa dökümden tahmin etmek yerine adımı açık bırakın. Kaynak kontrolünü kendi uygulamanızdan ayrı kaydedin.
 
 ## Her işleme sonuç kontrolü ekleyin
 
@@ -45,6 +51,10 @@ Bu, gerçek bir videodan alıntı olmayan kurmaca bir öğretim örneğidir. Eğ
 Gerçek listenizde yalnızca videonun desteklediği kontrolleri kullanın. Kaynakta olmayan sorumlu, son tarih, olgu veya alıntı üretmeyin.
 
 ## Damas’ta yapay zekâ sonucunu yönlendirin
+
+![iPad üzerinde Insight Studio eylem kontrol listesi](/assets/insight-studio-ipad-checklist-1440.webp "iPad test ortamı örneği; arayüz İngilizcedir. Ayrı bir örnektir; liste ekranın altında devam eder.")
+
+Library üzerinden tamamlanmış, boş olmayan bir dökümü açın ve sihirli değnek ve yıldız simgeli Insight Studio denetimini seçin. Eylem kontrol listesini ve çıktı dilini seçin; gerekirse bağlam ekleyin. Gösterilen Insight maliyetini inceleyip Generate seçeneğine dokunun. Sonuç Outputs altında açılır ve döküm kullanılabilir kalır.
 
 Damas’ta uygun yapay zekâ aracını seçip konu, hedef kitle veya bağlam ve çıktı dili belirtin. Aşağıdaki örnek, kaynağa dayalı bir bağlamı gösterir; sonucu döküm ve videoyla kontrol edin. Özgün dökümü koruyup yapay zekâ çıktısını ayrı kaydedin.
 

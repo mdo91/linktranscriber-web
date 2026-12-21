@@ -4,7 +4,7 @@ description: "Voraussetzungen, bedingte Schritte und Ergebniskontrollen aus eine
 slug: "tutorial-checked-checklist"
 locale: "de"
 publishedAt: "2026-10-23"
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-21"
 status: "published"
 primaryQuery: "checkliste aus einem video tutorial erstellen"
 topics: ["checkliste aus einem video tutorial erstellen", "Damas"]
@@ -17,6 +17,9 @@ Für eine Checkliste aus einem YouTube-Tutorial erstellen und prüfen Sie das Tr
 
 Auf dem iPhone benötigen Sie iOS 18.6 oder neuer und Internet. Melden Sie sich für die Online-Verarbeitung und Käufe mit Apple an und lesen Sie die Einwilligung zur KI-Verarbeitung. Die Verarbeitung nutzt Medienminuten und Insight-Guthaben: Prüfen Sie Guthaben, Nutzungsverlauf und Kosten vor der Bestätigung. Verfügbare Tarife und optionale Zusatzpakete stehen in der App.
 
+
+Fehlende Transkripte oder Untertitel auf YouTube bedeuten nicht automatisch, dass das Video unzugänglich ist. Prüfen Sie, ob es abspielbar und der Link öffentlich und auf Abruf verfügbar ist; versuchen Sie dann die Sprachtranskription mit dem Link in Damas. Bei eingeschränktem Zugriff oder unzugänglicher Quelle nutzen Sie eine erlaubte, zugängliche Quelle. Übersetzen Sie den geprüften Text bei Bedarf und vergleichen Sie Fachbegriffe mit dem Original.
+
 ## Quelle und Transkript vorbereiten
 
 Damas unterstützt öffentliche YouTube-, Instagram- und X-Videolinks auf Abruf bis 90 Minuten. Verarbeiten Sie nur erlaubtes Material. Private, eingeschränkte und Live-Videos sind ausgeschlossen; auch unzugängliche öffentliche Quellen können scheitern.
@@ -26,6 +29,9 @@ Damas unterstützt öffentliche YouTube-, Instagram- und X-Videolinks auf Abruf 
 3. Warten Sie auf den Text. Prüfen Sie unklare Wörter, Zahlen und Einheiten an der Aufnahme, bevor Sie ihn bearbeiten und kopieren.
 4. Sehen Sie sich die Vorführung und sichtbare Beschriftungen an. Nur gezeigte Einstellungen stehen möglicherweise nicht im gesprochenen Text.
 5. Nutzen Sie eine Zusammenfassung zur Orientierung; für Reihenfolge und Ausnahmen benötigen Sie die vollständige Erklärung.
+
+
+Wenn das Tutorial „Filter anwenden“ sagt, den Filterwert aber nur auf dem Bildschirm zeigt, spielen Sie die Stelle erneut ab und notieren Sie den lesbaren Wert neben der Handlung. Ist er nicht lesbar, bleibt der Schritt offen; raten Sie den Wert nicht aus dem Transkript. Quellenprüfung und eigene Ausführung sind getrennte Status.
 
 ## Aus Erklärungen prüfbare Schritte machen
 
@@ -45,6 +51,10 @@ Dieses Lehrbeispiel ist kein Zitat aus einem echten Video. Angenommen, das Tutor
 Übernehmen Sie im eigenen Fall nur Kontrollen, die die Quelle stützt. Erfinden Sie keine Zuständigen, Fristen, Fakten oder Zitate.
 
 ## Das KI-Ergebnis in Damas anleiten
+
+![Aktionscheckliste in Insight Studio auf dem iPad](/assets/insight-studio-ipad-checklist-1440.webp "iPad-Beispiel aus der Testumgebung; englische Oberfläche. Separates Beispiel; die Liste geht unterhalb des Bildschirms weiter.")
+
+Öffnen Sie ein fertiges, nicht leeres Transkript aus Library und dann Insight Studio über das Zauberstab-Symbol. Wählen Sie eine Aktionscheckliste und die Ausgabesprache, ergänzen Sie bei Bedarf Kontext und prüfen Sie die angezeigten Insight-Kosten. Wählen Sie Generate; das Ergebnis erscheint unter Outputs, während das Transkript erhalten bleibt.
 
 Wählen Sie das passende KI-Werkzeug in Damas und geben Sie Thema, Zielgruppe oder Kontext sowie die Ausgabesprache an. Das folgende Beispiel zeigt einen quellenbezogenen Kontext; prüfen Sie das Ergebnis an Transkript und Video. Behalten Sie das Originaltranskript und speichern Sie das KI-Ergebnis separat.
 
