@@ -13,6 +13,9 @@ mkdirSync(root, { recursive: true });
 const qrAssets = resolve(root, 'assets');
 mkdirSync(qrAssets, { recursive: true });
 const posts = loadPosts();
+// The directory gained dated cards on this day. Later changes come from the
+// published cards actually shown in each language, never from the build clock.
+const directoryRevision = '2026-12-22';
 const urls: { path: string; lastmod?: string; group: string }[] = [];
 function save(path: string, html: string, group: string, lastmod?: string) {
   const file = resolve(root, '.' + path + (path.endsWith('/') ? 'index.html' : ''));
@@ -28,7 +31,8 @@ for (const locale of locales) {
   const localized = posts.filter(post => post.locale === locale);
   if (!localized.length) throw new Error(`Missing published guides: ${locale}`);
   save(localPath(locale), home(locale, localized), 'home');
-  save(localPath(locale, '/guides/'), guideIndex(locale, localized), 'guides');
+  const lastChange = localized.reduce((latest, post) => post.updatedAt > latest ? post.updatedAt : latest, directoryRevision);
+  save(localPath(locale, '/guides/'), guideIndex(locale, localized), 'guides', lastChange);
   save(localPath(locale, '/media-kit/'), mediaKit(locale), 'media-kit');
   const translationFile = `src/content/legal-translations/${locale}.json`;
   let documents = { privacy: privacyPolicyPage, terms: termsOfUsePage, support: supportPage };

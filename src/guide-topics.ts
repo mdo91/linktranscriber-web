@@ -39,7 +39,7 @@ const topics: Record<string, string[]> = {
   revision: [
     'lecture-quiz-answer-choices', 'video-quiz-answer-reasoning', 'lecture-quiz-explanation-review',
     'video-flashcards-recall-steps', 'flashcards-without-video-context',
-    'zh-hans-video-flashcards-question-context', 'cartes-revision-correction-cours',
+    'cartes-revision-correction-cours',
     'cartes-revision-graphique-video', 'comparer-cartes-deux-cours',
   ],
   evidence: [
