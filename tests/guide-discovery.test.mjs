@@ -167,6 +167,10 @@ test('the actual generator automatically discovers a new published guide in all 
       readPage: route => existsSync(fileFor(route)) ? readFileSync(fileFor(route), 'utf8') : undefined,
     };
     assert.deepEqual(validateGuideDiscovery(input), [], basePath);
+    const xml = load(input.sitemapXml, { xml: true });
+    const directoryDates = new Map(xml('url').toArray().map(url => [
+      xml(url).children('loc').text(), xml(url).children('lastmod').text(),
+    ]));
     for (const locale of locales) {
       const prefix = locale === 'en' ? '' : '/' + locale;
       const publishedPath = `${prefix}/guides/test-discovery-published/`, draftPath = `${prefix}/guides/test-discovery-draft/`;
@@ -175,7 +179,25 @@ test('the actual generator automatically discovers a new published guide in all 
       assert.ok(!existsSync(fileFor(draftPath)), `${locale}: draft rendered HTML`);
       assert.ok(!input.sitemapXml.includes(canonicalOrigin + draftPath), `${locale}: draft entered sitemap`);
       assert.ok(!input.readPage(prefix + '/guides/').includes('test-discovery-draft'), `${locale}: draft entered index`);
-      checkTopics(prefix + '/guides/', input.readPage, basePath);
+      const index = prefix + '/guides/';
+      const directory = load(input.readPage(index));
+      const localized = publishedGuides.filter(guide => guide.locale === locale);
+      const latest = ['2026-12-22', ...localized.map(guide => guide.updatedAt)].sort().at(-1);
+      assert.equal(directoryDates.get(canonicalOrigin + index), latest, index);
+      for (const post of localized) {
+        const route = basePath.slice(0, -1) + index + post.slug + '/';
+        const time = directory(`.guide-topic .guide-card[href="${route}"] time`);
+        assert.equal(time.attr('datetime'), post.updatedAt, route);
+        assert.ok(time.text().trim(), route);
+      }
+      checkTopics(index, input.readPage, basePath);
+    }
+    const flashcardsFr = '/fr/guides/cartes-revision-video/';
+    const flashcardsZh = '/zh-hans/guides/video-flashcards-question-context/';
+    for (const [path, language, target] of [[flashcardsFr, 'zh-Hans', flashcardsZh], [flashcardsZh, 'fr', flashcardsFr]]) {
+      const page = load(input.readPage(path));
+      assert.equal(page(`link[hreflang="${language}"]`).attr('href'), origin + target);
+      assert.equal(page(`.languages a[lang="${language}"]`).attr('href'), basePath.slice(0, -1) + target);
     }
     const survey = load(input.readPage('/fr/guides/resumer-resultats-sondage-video/'));
     const translated = '/guides/summarize-video-survey-sample/';

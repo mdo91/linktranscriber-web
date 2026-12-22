@@ -10,7 +10,7 @@ primaryQuery: "怎样检查视频闪卡的问题能否脱离原视频理解？"
 topics: ["视频闪卡复习"]
 sources: [{"title":"App Store 上的 Damas","url":"https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
 related: ["youtube-lecture-study-guide","transcribe-social-video-link-iphone","video-flashcards-recall-steps"]
-translationKey: "zh-hans-video-flashcards-question-context"
+translationKey: "flashcards-without-video-context"
 ---
 
 要检查视频闪卡能否脱离视频理解，先在 Damas 的 Insight Studio 生成问答闪卡，再单独读每个问题，核对它是否说明了概念和必要条件。打开答案后，用完整文字稿与原视频验证答案。Damas 支持 YouTube、Instagram 和 X 的兼容公开点播视频链接，时长不超过 90 分钟。

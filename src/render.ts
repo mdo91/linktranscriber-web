@@ -76,9 +76,15 @@ export function page(locale: Locale, path: string, title: string, description: s
   const schema = JSON.stringify({ '@context': 'https://schema.org', '@graph': [organization, ...(path === localPath(locale) ? [{ '@type': 'WebSite', '@id': `${origin}/#website`, url: origin + '/', name: siteName, alternateName: 'Damas' }] : []), ...(options.schema || [])] }).replace(/</g, '\\u003c');
   return `<!doctype html><html lang="${e(t.htmlLang)}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${e(title)}</title><meta name="description" content="${e(description)}"><meta name="robots" content="${options.noindex ? 'noindex,follow' : 'index,follow'}"><link rel="canonical" href="${e(canonical)}">${Object.entries(alternatives).map(([lang, route]) => `<link rel="alternate" hreflang="${texts[lang as Locale].htmlLang}" href="${e(origin + route)}">`).join('')}${alternatives.en ? `<link rel="alternate" hreflang="x-default" href="${e(origin + alternatives.en)}">` : ''}${google ? `<meta name="google-site-verification" content="${e(google)}">` : ''}<meta property="og:type" content="${options.schema?.some(s => (s as any)['@type'] === 'BlogPosting') ? 'article' : 'website'}"><meta property="og:site_name" content="${e(siteName)}"><meta property="og:title" content="${e(title)}"><meta property="og:description" content="${e(description)}"><meta property="og:url" content="${e(canonical)}">${socialImageMeta}<meta name="twitter:card" content="${socialImage ? 'summary_large_image' : 'summary'}"><meta name="twitter:title" content="${e(title)}"><meta name="twitter:description" content="${e(description)}">${twitterImageMeta}<meta name="theme-color" content="#43274f"><link rel="icon" href="${sitePath('/favicon.ico')}" sizes="16x16 32x32 48x48"><link rel="icon" type="image/png" sizes="96x96" href="${sitePath('/favicon.png')}"><link rel="apple-touch-icon" sizes="180x180" href="${sitePath('/apple-touch-icon.png')}"><link rel="stylesheet" href="${asset('site.css')}"><script type="application/ld+json">${schema}</script></head><body>${navigation(locale, alternatives)}<main id="main" tabindex="-1">${content}</main>${footer(locale)}</body></html>`;
 }
-function guideCards(locale: Locale, posts: Post[]) {
+function guideCards(locale: Locale, posts: Post[], label: 'number' | 'date' = 'number') {
   const t = texts[locale];
-  return `<div class="guide-grid">${posts.map((post, index) => `<a class="guide-card" href="${sitePath(localPath(locale, `/guides/${post.slug}/`))}"><span class="number">${String(index + 1).padStart(2, '0')}</span><h3>${e(post.title)}</h3><p>${e(post.description)}</p><span class="text-link">${e(t.readGuide)} <span aria-hidden="true">↗</span></span></a>`).join('')}</div>`;
+  const cards = posts.map((post, index) => {
+    const caption = label === 'date'
+      ? `<time class="number" datetime="${post.updatedAt}">${e(post.updatedAt === post.publishedAt ? t.published : t.updated)} ${e(date(post.updatedAt, locale))}</time>`
+      : `<span class="number">${String(index + 1).padStart(2, '0')}</span>`;
+    return `<a class="guide-card" href="${sitePath(localPath(locale, `/guides/${post.slug}/`))}">${caption}<h3>${e(post.title)}</h3><p>${e(post.description)}</p><span class="text-link">${e(t.readGuide)} <span aria-hidden="true">↗</span></span></a>`;
+  });
+  return `<div class="guide-grid">${cards.join('')}</div>`;
 }
 export function home(locale: Locale, posts: Post[]) {
   const t = texts[locale], l = landing[locale];
@@ -121,7 +127,7 @@ export function guideIndex(locale: Locale, posts: Post[]) {
   const navigation = `<nav class="topic-nav" aria-label="${e(t.nav.guides)}">${sections.map(({ id }) =>
     link('#' + id, t.guideTopics[id])).join('')}</nav>`;
   const library = sections.map(({ id, guides }) =>
-    `<section class="guide-topic" id="${id}"><h2>${e(t.guideTopics[id])}</h2>${guideCards(locale, guides)}</section>`
+    `<section class="guide-topic" id="${id}"><h2>${e(t.guideTopics[id])}</h2>${guideCards(locale, guides, 'date')}</section>`
   ).join('');
   return page(locale, path, `${t.guidesTitle} | Damas`, t.guidesIntro, `<section class="wrap library">${crumb.html}<p class="eyebrow">Damas</p><h1>${e(t.guidesTitle)}</h1><p class="lead">${e(t.guidesIntro)}</p>${navigation}${library}</section>`, { alternates: Object.fromEntries(locales.map(l => [l, localPath(l, '/guides/')])), schema: [crumb.schema] });
 }
