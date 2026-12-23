@@ -21,7 +21,7 @@ iPhone’da iOS 18.6 veya sonrası ve internet bağlantısı gerekir. Çevrimiç
 
 Video herkese açık, isteğe bağlı izlenen ve en fazla 90 dakika uzunluğunda olmalıdır. Özel, erişimi kısıtlı ve canlı içerikler desteklenmez.
 
-YouTube’da döküm veya altyazı bulamazsanız önce videoyu oynatıp konuşmanın duyulup duyulmadığını kontrol edin. Videonun kendisine erişemiyorsanız işlemi durdurup yayıncıdan erişilebilir bir kaynak isteyin. Herkese açık kayıt uygunsa ve konuşma duyuluyorsa bağlantıyı Damas’a girerek özgün dilde dökümü deneyin; başka bir dilde okumak istediğinizde çeviriyi seçin. Herkese açık bağlantı da başarısız olabilir; altyazı eksikliğini neden saymadan erişimi, süreyi ve bağlantıyı kontrol edin.
+[YouTube’da döküm veya altyazı bulamazsanız](/tr/guides/youtube-missing-transcript/) önce videoyu oynatıp konuşmanın duyulup duyulmadığını kontrol edin. Videonun kendisine erişemiyorsanız işlemi durdurup yayıncıdan erişilebilir bir kaynak isteyin. Herkese açık kayıt uygunsa ve konuşma duyuluyorsa bağlantıyı Damas’a girerek özgün dilde dökümü deneyin. Başka bir dilde okumak istediğinizde çeviriyi seçin. Herkese açık bağlantı da başarısız olabilir. Altyazı eksikliğini neden saymadan erişimi, süreyi ve bağlantıyı kontrol edin.
 
 Kurmaca örnek: Bir bahçecilik dersinde “yalnızca toprak kuruyunca sulayın” deniyor, fakat çeviri “yalnızca” sözcüğünü atlıyor. Cümlenin tamamını yeniden dinleyin, özgün dökümü sesle karşılaştırın ve koşulu çeviri metninde kontrol edin. Sözcükleri doğrulayamıyorsanız yönergeyi kullanmayı erteleyin veya iki dili bilen birinden yardım isteyin.
 

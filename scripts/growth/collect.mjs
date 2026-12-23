@@ -8,6 +8,35 @@ import { collectKeywords, loadKeywordCache } from './keywords.mjs';
 import { callGum } from './gum.mjs';
 import { privateDirectory, savePrivate, pruneReports, safeError } from './storage.mjs';
 
+// Page-only data can include impressions that disappear when grouped by
+// query. Keep this separate from site totals and from the public build.
+export async function guideVisibility(range, call) {
+  const rowLimit = 25000;
+  const pages = {};
+  const prefixes = markets.map(({ locale }) => locale === 'en' ? '' : locale + '/');
+  for (let startRow = 0; startRow < 250000; startRow += rowLimit) {
+    const response = await call('searchconsole.searchanalytics.query', {
+      siteUrl: config.siteUrl,
+      body: { ...range, type: 'web', dataState: 'final', dimensions: ['page'],
+        aggregationType: 'byPage', rowLimit, startRow,
+        dimensionFilterGroups: [{ groupType: 'and', filters: [{ dimension: 'page', operator: 'contains', expression: '/guides/' }] }] },
+    });
+    if (response.metadata?.first_incomplete_date || response.metadata?.firstIncompleteDate)
+      throw new Error('Incomplete guide visibility period');
+    const rows = response.rows ?? [];
+    for (const raw of rows) {
+      const { page, clicks, impressions } = normalizeRow(raw, ['page']);
+      if (typeof page !== 'string' || !page.startsWith(config.siteUrl)) continue;
+      const relative = page.slice(config.siteUrl.length);
+      if (!prefixes.some(prefix => relative.startsWith(prefix + 'guides/')) ||
+          !/^(?:[a-z-]+\/)?guides\/[a-z0-9-]+\/$/.test(relative)) continue;
+      if (clicks !== null && impressions !== null) pages['/' + relative] = { clicks, impressions };
+    }
+    if (rows.length < rowLimit) return { ...range, pages };
+  }
+  throw new Error('Guide visibility pagination limit reached');
+}
+
 export async function collectPeriod(locale, range, call, { pageSize = 25000, maxRows = 250000 } = {}) {
   const body = { ...range, type: 'web', dataState: 'final', aggregationType: 'auto', dimensionFilterGroups: [{ groupType: 'and', filters: [localePageFilter(locale)] }] };
   const rows = [];
@@ -52,6 +81,15 @@ export async function collectGrowth({ now = new Date(), call = callGum, refreshK
       };
     } catch (error) {
       report.markets[market.locale] = { locale: market.locale, status: 'action-required', error: safeError(error), current: null, previous: null, comparison: comparison(null, null), opportunities: [], keywordPlanner, keywordRefresh: refreshStatus };
+    }
+  }
+  if (!fixture) {
+    // Optional aggregate reads must never replace a failed period with zeros
+    // or discard the independently collected market data.
+    report.guideVisibility = {};
+    for (const period of ['previous', 'current']) {
+      try { report.guideVisibility[period] = await guideVisibility(windows[period], call); }
+      catch { report.guideVisibility[period] = null; }
     }
   }
   report.marketStatus = Object.fromEntries(Object.entries(report.markets).map(([locale, item]) => [locale, item.status]));

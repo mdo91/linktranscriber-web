@@ -44,7 +44,17 @@ Optional repository variables:
 
 All language directories belong to the new Search Console URL-prefix property `https://linktranscriber.com/`, covered by DNS ownership of `linktranscriber.com`. The original `https://damascenerose.com/` property was verified on 2026-10-20 and processed its 99-URL launch sitemap; retain it for migration history. Keep the verification metadata permanently. Sitemap processing and missing Search Console performance data do not establish whether individual pages are indexed.
 
+## Availability and search visibility
+
+[Live site health](.github/workflows/site-health.yml) runs hourly on the default branch independently of the private writer. It checks the homepage, Spanish homepage, guide directory and iPhone walkthrough, robots.txt and the sitemap. Redirects, broken navigation, crawl blocks and stale or conflicting article dates fail the job after bounded retries. To run it against production locally, run `node scripts/site-health.mjs` after `npm ci`. GitHub Actions records failures. No tracking code or new credentials are required.
+
+The private collector requests page-only Google Web Search totals for guides in each of the two complete reporting windows. These include clicks that may be absent from query breakdowns. Missing rows remain unknown. The data stays in the ignored report directory. It measures Google Search visibility, not visits from other sources.
+
+For substantial corrections, keep the URL stable and set the guide's actual revision date. After deployment, verify the visible article date, structured data and sitemap. Use [URL Inspection](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl) once for a small number of important changes. A successful sitemap remains discoverable while publishing is paused.
+
 ## Organic growth
+
+The automated workflow currently reviews existing published guides only. The private runner prioritizes recovery for 30 days starting with its first completed post-interruption review. New articles remain off after this period until a separate editorial decision.
 
 Call **`$organic-growth`** in Codex while this repository is open. The self-contained instructions are in `.agents/skills/organic-growth/SKILL.md`, and non-secret project settings are in `growth.config.json`.
 

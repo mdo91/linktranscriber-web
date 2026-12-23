@@ -8,7 +8,7 @@ import { markets, keywordTargetingFor, keywordPlan, root } from '../scripts/grow
 import { makeKeywordCache, assessKeywordCache, normalizeKeywordResults, parseKeywordCsv, matchKeywordDemand } from '../scripts/growth/keyword-library.mjs';
 import { collectKeywords, loadKeywordCache } from '../scripts/growth/keywords.mjs';
 import { reportingWindows, localePageFilter, matchesLocalePage } from '../scripts/growth/library.mjs';
-import { collectPeriod, collectGrowth } from '../scripts/growth/collect.mjs';
+import { collectPeriod, collectGrowth, guideVisibility } from '../scripts/growth/collect.mjs';
 import { savePrivate, readPrivate, pruneReports, safeError } from '../scripts/growth/storage.mjs';
 import { validateGumOperation } from '../scripts/growth/gum.mjs';
 
@@ -167,15 +167,41 @@ test('Search Console collection paginates final data and requests totals separat
   await assert.rejects(() => collectPeriod('ja', reportingWindows(now).current, () => ({ rows: [metric] }), { pageSize: 1, maxRows: 1 }), /pagination limit/);
 });
 
+test('guide visibility uses final page-only totals and retains only canonical guide paths', async () => {
+  const range = reportingWindows(now).current;
+  const paths = ['guides/example/', 'es/guides/example/', 'es/guides/', 'en/guides/example/',
+    'xx/guides/example/', 'guides/example/?query=hidden', 'guides/example/#part', '../guides/example/'];
+  const result = await guideVisibility(range, (operation, {siteUrl, body}) => {
+    assert.equal(operation, 'searchconsole.searchanalytics.query');
+    assert.equal(siteUrl, 'https://linktranscriber.com/');
+    assert.deepEqual(body.dimensions, ['page']);
+    assert.equal(body.aggregationType, 'byPage');
+    assert.equal(body.dataState, 'final');
+    assert.equal(body.startDate, range.startDate);
+    return {rows: [
+      ...paths.map(path => ({...metric, keys:[siteUrl + path]})),
+      {...metric, keys:['https://another.example/guides/example/']},
+      {keys:[siteUrl + 'guides/missing/'], clicks:null, impressions:null}
+    ]};
+  });
+  assert.deepEqual(result, {...range, pages: {
+    '/guides/example/': {clicks:2, impressions:100},
+    '/es/guides/example/': {clicks:2, impressions:100}
+  }});
+  await assert.rejects(() => guideVisibility(range, () => ({metadata:{firstIncompleteDate:range.endDate}})), /Incomplete/);
+});
+
 test('keyword errors and locale errors do not hide other data; no-data totals are null', async (t) => {
   const directory = temp(t);
   const report = await collectGrowth({ now, directory, refreshKeywords: () => { throw new Error('Ads needs consent'); }, call: (operation, args) => {
+    if (args.body.dimensions.length === 1) throw Error('Optional page report failed');
     const filter = args.body.dimensionFilterGroups[0].filters[0].expression;
     if (filter.endsWith('fr/')) throw new Error('French fixture error');
     if (filter.endsWith('ja/')) return {};
     return args.body.dimensions.length ? { rows: [{ ...metric, keys: ['video to text', 'https://linktranscriber.com/guides/', 'MOBILE', 'usa'] }] } : { rows: [metric] };
   } });
   assert.equal(report.status, 'partial'); assert.equal(report.markets.en.status, 'ready'); assert.equal(report.markets.fr.status, 'action-required');
+  assert.deepEqual(report.guideVisibility, {previous:null, current:null});
   assert.equal(report.markets.ja.status, 'no-data-yet'); assert.equal(report.markets.ja.current.totals, null); assert.equal(report.markets.ja.comparison.status, 'unavailable');
   assert.equal(report.markets.en.keywordRefresh.status, 'action-required'); assert.equal(report.requiresAction, true);
   assert.equal(Object.keys(report.markets).length, 11); assert.equal(statSync(resolve(directory, 'latest.json')).mode & 0o777, 0o600);

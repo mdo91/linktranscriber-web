@@ -1,62 +1,68 @@
 ---
-title: "Cómo transcribir vídeo a texto en iPhone desde un enlace"
-description: "Convierte un enlace público de YouTube, Instagram o X en texto con Damas en iPhone. Revisa los requisitos y contrasta la transcripción con el original."
+title: "Cómo transcribir un vídeo a texto en iPhone desde un enlace"
+description: "Busca la transcripción en YouTube o pega un enlace público de YouTube, Instagram o X en Damas. Aprende a revisar y copiar el texto en tu iPhone."
 slug: "transcribe-social-video-link-iphone"
 locale: "es"
 publishedAt: "2026-10-20"
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-23"
 status: "published"
 primaryQuery: "transcribir vídeo a texto"
 topics: ["transcribir vídeo a texto", "transcripción desde enlace", "iPhone"]
-sources: [{"title": "Damas en el App Store", "url": "https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"}]
+sources:
+  - title: "Damas en el App Store"
+    url: "https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794"
+  - title: "Ayuda de YouTube para ver transcripciones"
+    url: "https://support.google.com/youtube/answer/15930243?hl=es"
+  - title: "Ayuda de YouTube para compartir vídeos en iPhone y iPad"
+    url: "https://support.google.com/youtube/answer/57741?co=GENIE.Platform%3DiOS&hl=es"
 related: ["translate-social-video-iphone", "summarize-video-transcript-iphone"]
 translationKey: "transcribe-social-video-link-iphone"
 ---
 
-Para transcribir un vídeo a texto en iPhone, introduce en Damas un enlace público compatible de YouTube, Instagram o X y utiliza el flujo de transcripción. Obtendrás una versión escrita de la voz: compárala con el audio original antes de editar o copiar tus notas.
+Para transcribir un vídeo en el iPhone, copia el enlace público de YouTube, Instagram o X, pégalo en Damas y elige **Transcribir**. Podrás revisar, editar y copiar lo que se dice en el idioma original. Este método requiere un enlace compatible, incluso si ya tienes el vídeo en la app Fotos.
 
-En iPhone necesitas iOS 18.6 o posterior e internet. Inicia sesión con Apple para el procesamiento en línea y las compras, y revisa el consentimiento de IA. El procesamiento utiliza minutos de contenido y créditos Insight: comprueba saldos, historial y coste antes de confirmar. Los planes y las recargas opcionales se muestran en la app.
+Si solo quieres localizar una frase de un vídeo de YouTube con subtítulos, abre la descripción y toca **Mostrar transcripción**. Toca una línea para escuchar ese momento. Si ya tienes lo que buscas, puedes ahorrarte el procesamiento en otra app.
 
-Este método parte de un enlace público y transcribe lo que se dice en el vídeo. Si necesitas extraer las palabras que aparecen en una diapositiva o imagen, ese es un trabajo distinto: una transcripción de voz no sustituye la lectura del texto en pantalla. Tampoco debes dar por hecho que este flujo admite subir un archivo de vídeo del iPhone.
+## Qué enlace copiar en cada plataforma
 
-## Comprueba el vídeo antes de empezar
+- **YouTube.** Abre el vídeo y toca **Compartir** debajo del reproductor. Elige **Copiar enlace**. Si falta el texto, [comprueba qué hacer cuando YouTube no muestra la transcripción](/es/guides/youtube-missing-transcript/).
+- **Instagram.** Para [transcribir un reel](/es/guides/transcribe-instagram-reel/), abre el reel y copia su enlace desde las opciones para compartir. Si el enlace abre el perfil del creador, vuelve al reel y cópialo desde allí.
+- **X.** Copia el enlace de la publicación que contiene la grabación. Si hay un extracto y una versión completa, [comprueba qué vídeo de X estás compartiendo](/es/guides/transcribe-x-video/).
 
-Elige un vídeo público bajo demanda de hasta 90 minutos. No se admite contenido privado, restringido ni en directo. Procesa solo material para el que tengas permiso: poder abrir un enlace no equivale a tener autorización para procesarlo.
+Elige una grabación pública de hasta 90 minutos que tengas permiso para procesar. Reproduce unos segundos para comprobar que se oye la voz. Si una diapositiva muestra un nombre que nadie pronuncia, tendrás que leerlo en la imagen y anotarlo aparte.
 
-Comprueba estos requisitos antes de enviar un vídeo largo.
+## Cómo pasar del enlace al texto en Damas
 
-## Del enlace a la transcripción
+Necesitas un iPhone con iOS 18.6 o posterior y conexión a internet. El procesamiento en línea requiere iniciar sesión con Apple y dar tu consentimiento para el uso de IA.
 
-1. Abre el vídeo compatible en su plataforma original y copia el enlace.
-2. Abre Damas en tu iPhone y facilita el enlace del vídeo.
-3. Elige la tarea de transcripción disponible y lee el consentimiento de IA.
-4. Espera a que termine el procesamiento. El trabajo en segundo plano y las notificaciones facilitan volver al resultado después.
-5. Lee la transcripción junto con el vídeo original. Puedes editar y copiar tus notas.
+1. En la biblioteca de Damas, toca **Añadir enlace de vídeo** y pega la URL. Comprueba que la plataforma coincida con la del vídeo.
+2. En **Acción**, elige **Transcribir**. Si aparece **Siguiente**, tócalo para continuar.
+3. En **Revisar uso de tiempo**, compara la duración con la del vídeo original. Si esperabas una entrevista de 40 minutos y ves un minuto, vuelve a la publicación y busca la entrevista completa antes de gastar saldo.
+4. Comprueba el coste y el saldo disponible. Toca **Confirmar y procesar** cuando estés de acuerdo. Puedes salir de Damas mientras se procesa el vídeo.
+5. Abre la grabación terminada en la biblioteca y entra en **Transcripción**. Escucha de nuevo las frases que quieres conservar, corrige el texto si hace falta y usa el control de copia.
 
-Estos pasos describen el proceso general. Los nombres y la distribución de las pantallas pueden cambiar entre versiones; sigue las indicaciones actuales de la app.
+## Qué comprobar antes de copiar una cita
 
-## Cómo transcribir un vídeo de YouTube a texto
+En la captura, la pestaña **Transcript** corresponde a **Transcripción**. El icono de las dos hojas sirve para copiar el texto. Usa el del lápiz para editarlo.
 
-Para un vídeo de YouTube, copia el enlace del vídeo que quieres transcribir y sigue los pasos anteriores. Comprueba que sea público, que no esté en directo y que no supere los 90 minutos. Que puedas verlo con tu cuenta no garantiza que el enlace sea accesible para el procesamiento: el contenido privado o restringido no es compatible.
+![Lector de Damas con la transcripción en español «Haz sitio a tus mejores ideas» y los iconos para copiar, editar y compartir](/assets/x-translation-iphone-saved-transcript.webp "Captura del simulador de iPhone con la interfaz en inglés. El texto en español es una muestra incluida en Damas. Para procesar un enlace se necesita internet.")
 
-Elige la transcripción si quieres leer las palabras en el idioma original. Si necesitas entenderlas en otro idioma, consulta la [guía de traducción de vídeos a texto](/es/guides/translate-social-video-iphone/). Si solo buscas las ideas principales, puedes continuar con un [resumen de la transcripción](/es/guides/summarize-video-transcript-iphone/) después de revisar el texto completo.
+Fíjate en la última frase del segundo párrafo de la muestra. Si solo anotas «Da un paseo», pierdes las otras dos opciones. Así puedes guardar el pasaje según lo que necesites.
+
+- **Cita del texto de muestra.** «Da un paseo, haz una buena pregunta o escribe lo que has aprendido».
+- **Nota personal.** Cuando me atasque, puedo salir a caminar, plantear una pregunta o escribir lo que aprendí.
+
+En tu vídeo, comprueba si la persona dice «o» o «y». Cambiar una sola palabra puede convertir una elección en una lista de tareas. Guarda el enlace y el minuto junto a la cita para poder volver a escucharla. Si no entiendes una palabra, márcala como dudosa.
 
 ## Si el enlace no se puede procesar
 
-Antes de intentarlo de nuevo, comprueba estos puntos:
+- **Enlace rechazado.** Vuelve a copiar la URL del vídeo o de la publicación concreta desde el menú para compartir.
+- **Vídeo inaccesible.** Comprueba si sigue disponible. Damas no admite vídeos privados, restringidos ni en directo. A veces el servicio tampoco puede acceder a una grabación pública.
+- **Vídeo de más de 90 minutos.** Busca un fragmento publicado por separado que incluya el pasaje y que tengas permiso para procesar.
+- **No puedes confirmar el envío.** Comprueba la conexión, el inicio de sesión, el consentimiento y el saldo que muestra la app.
 
-- El enlace corresponde al vídeo que quieres procesar en YouTube, Instagram o X. - El vídeo sigue disponible y es público, sin restricciones de acceso ni emisión en directo. - Su duración no supera los 90 minutos.
+## ¿Cuánto cuesta pasar un vídeo a texto?
 
-Si el contenido es privado o restringido, utiliza otro material compatible que tengas permiso para procesar. No intentes eludir sus restricciones. Incluso con un enlace público, la disponibilidad de la fuente puede impedir el procesamiento.
+La transcripción se solicita en la app de Damas. Antes de confirmar, consulta los minutos de contenido multimedia necesarios y cualquier coste en créditos Insight que se indique. La app muestra los planes, las recargas opcionales y las pruebas que tengas disponibles.
 
-## ¿Se puede transcribir gratis o desde una web?
-
-Antes de suscribirte, revisa los planes, los precios y cualquier prueba disponible que se muestren en la app. No des por hecho que hay una prueba gratuita ni procesamiento ilimitado.
-
-Para seguir este método, [descarga Damas desde el App Store](https://apps.apple.com/us/app/damas-video-link-transcriber/id6766233794) y comprueba que tu iPhone tenga iOS 18.6 o posterior.
-
-## Revisa los pasajes importantes
-
-Presta especial atención a nombres, cifras, términos técnicos y momentos en los que hablan varias personas a la vez. Vuelve a escuchar lo que no esté claro en lugar de adivinarlo. Guarda el enlace original junto con tus notas para recuperar el contexto.
-
-La disponibilidad y el tiempo de procesamiento dependen de la fuente, el audio y la conexión. Una transcripción generada puede contener errores. Para una cita literal, verifica las palabras exactas en la grabación. Tras revisar el texto, continúa con la traducción o el resumen si los necesitas.
+Con el texto revisado, puedes [traducir el vídeo a otro idioma](/es/guides/translate-social-video-iphone/) o [resumir la transcripción](/es/guides/summarize-video-transcript-iphone/). Conserva la cita original si necesitas reproducir las palabras exactas.
