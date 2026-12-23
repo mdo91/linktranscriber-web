@@ -20,7 +20,11 @@ Google Keyword Planner provides estimates, not exact visitor counts. We preserve
 
 Fresh caches are reused for up to 30 days, then refreshed. The daily growth workflow combines this demand evidence with complete Search Console reporting periods when available and inspects existing coverage before proposing an update. Search Console's average position is an aggregate. Missing performance data does not prove a page is unindexed, and unchanged pages are not refreshed merely to suggest freshness.
 
-The three workflows across eleven locales are the launch library. The daily workflow targets one distinct new guide per language, published as one batch. It compares the full localized library before selecting an uncovered reader question. Device variants and closely related query variants are not reasons to create duplicate pages. Routine fallback updates require a 28-day cooldown and a recorded reason why no qualified new article was selected. New articles, updates and skips are reported separately; an update does not meet the new-article target. Qualified languages can publish while another language is skipped for a documented evidence or quality shortfall.
+Automated publishing is limited to improvements to existing guides. Review one eligible published answer per locale against the complete local library. Respect the 28-day cooldown. Record a specific reason to skip if no distinct improvement is supported. The 30-day recovery review uses page-level visibility independently of the query breakdown, which can omit anonymized searches. Do not infer zero interest from an absent row or add per-page counts to estimate site totals.
+
+## Historical selection for new articles (paused)
+
+The following describes the earlier research and creation process. It does not authorize new pages during reviews of existing guides.
 
 ## Download-oriented selection
 
