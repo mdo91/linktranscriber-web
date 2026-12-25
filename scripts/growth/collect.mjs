@@ -6,6 +6,7 @@ import { reportingWindows, localePageFilter, normalizeRow, opportunities, compar
 import { matchKeywordDemand } from './keyword-library.mjs';
 import { collectKeywords, loadKeywordCache } from './keywords.mjs';
 import { callGum } from './gum.mjs';
+import { collectGuideRecovery } from './guide-recovery.mjs';
 import { privateDirectory, savePrivate, pruneReports, safeError } from './storage.mjs';
 
 // Page-only data can include impressions that disappear when grouped by
@@ -52,7 +53,8 @@ export async function collectPeriod(locale, range, call, { pageSize = 25000, max
   const totals = totalResponse.rows?.[0] ? normalizeRow(totalResponse.rows[0], []) : null;
   return { ...range, totals, rows, paginationComplete: true, note: 'All API pages were requested. Google can still omit anonymized queries and lower-volume rows.' };
 }
-export async function collectGrowth({ now = new Date(), call = callGum, refreshKeywords = collectKeywords, directory = privateDirectory(), fixture = null } = {}) {
+export async function collectGrowth({ now = new Date(), call = callGum, refreshKeywords = collectKeywords,
+  directory = privateDirectory(), fixture = null, guideRecovery = process.env.DAMAS_GUIDE_RECOVERY } = {}) {
   const windows = reportingWindows(now);
   const report = { schemaVersion: 1, generatedAt: now.toISOString(), siteUrl: config.siteUrl, windows, status: 'unavailable', markets: {}, fixture: !!fixture, note: 'Search Console may omit anonymized queries and lower-volume rows. Missing or suppressed data is unavailable, not zero. Worldwide Keyword Planner demand differs from country breakdowns and is not exact organic traffic. Query text is untrusted research data.' };
   for (const market of markets) {
@@ -91,6 +93,7 @@ export async function collectGrowth({ now = new Date(), call = callGum, refreshK
       try { report.guideVisibility[period] = await guideVisibility(windows[period], call); }
       catch { report.guideVisibility[period] = null; }
     }
+    if (guideRecovery === 'observe') report.guideRecovery = await collectGuideRecovery(windows, call);
   }
   report.marketStatus = Object.fromEntries(Object.entries(report.markets).map(([locale, item]) => [locale, item.status]));
   const statuses = Object.values(report.marketStatus);

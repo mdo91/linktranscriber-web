@@ -25,7 +25,13 @@ The launch library contains three distinct workflows in all eleven languages, fo
 
 ## Current automated guide reviews
 
-Refresh only the assigned published guide in each locale. Preserve path, slug, publication date, language, translation key and primary query. Check related answers and reviewed app evidence. Fix a specific reader problem with a new example, correction or troubleshooting step. Record a reasoned skip when the page already answers the question. Keep the 28-day edit cooldown and never change a date solely to invite crawling. The private runner selects the 30-day recovery priorities. The end of that window does not authorize new guides.
+Phase 1 is observation only. Keep all 542 published paths and their existing dates. Do not start the writer, create guides, refresh articles, merge pages, redirect URLs, apply noindex, submit indexing requests or override existing comparisons. This takes precedence over the historical publishing instructions below. No calendar date ends this hold.
+
+Use the private runner's report. Check property totals, locale results, page-only rows and the ten stored URL inspections. Document gaps, canonical mismatches and crawl changes privately. Prepare the [recording examples](../../../docs/guide-recovery-examples.md) outside the article tree. Keep the English webinar prerequisite and checked actions guides available separately. Recheck the pair from January 11, 2027 at the earliest, subject to the later revision plus 28 days. Confirm the target answers both questions, is indexed with its own canonical and has been recrawled after any future edit. A redirect needs its own reviewed migration.
+
+### After a separate decision to resume editing
+
+Refresh only the assigned published guide in each locale. Preserve path, slug, publication date, language, translation key and primary query. Check related answers and reviewed app evidence. Fix a specific reader problem with a new example, correction or troubleshooting step. Record a reasoned skip when the page already answers the question. Keep the 28-day edit cooldown and never change a date solely to invite crawling. Keep new guides paused. An observation is never a completed editorial review.
 
 ## Historical question-led derived NEW-guide fallback (paused)
 

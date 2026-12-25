@@ -54,7 +54,9 @@ For substantial corrections, keep the URL stable and set the guide's actual revi
 
 ## Organic growth
 
-The automated workflow currently reviews existing published guides only. The private runner prioritizes recovery for 30 days starting with its first completed post-interruption review. New articles remain off after this period until a separate editorial decision.
+**Guide recovery, phase 1.** Keep all 542 guide URLs in 11 languages available. Pause automated writing, publication, consolidation and date changes. Prepare [three recorded examples](docs/guide-recovery-examples.md) outside the published library. The [organic growth instructions](.agents/skills/organic-growth/SKILL.md#current-automated-guide-reviews) describe review criteria. The private runner enforces the writing pause independently of this collector.
+
+With `DAMAS_GUIDE_RECOVERY=observe`, the normal collector adds two property totals and [ten URL inspections](scripts/growth/guide-recovery.mjs) to its private report. Use the existing final Web windows of 28 days with a three-day Pacific reporting buffer. Property, locale and page figures use different aggregation. A missing row or inspection stays unknown. Check the Google-selected canonical and last crawl separately from search performance. This mode reads the index and never submits URLs.
 
 Call **`$organic-growth`** in Codex while this repository is open. The self-contained instructions are in `.agents/skills/organic-growth/SKILL.md`, and non-secret project settings are in `growth.config.json`.
 
@@ -66,7 +68,7 @@ npm run growth:collect
 
 The audited Gum build is reproducible with `bash scripts/gum/build-keyword-gum.sh` (Go required). The project MCP entry uses the read-only `damas-searchconsole` profile. Keyword collection uses the separate `damas-keywords` profile and only the two permitted keyword-planning operations. See the skill for exact scopes, targeting, caching and provisioning. Keep `.growth`, OAuth secrets and tokens private; do not commit any credentials.
 
-The private [Damas growth runner](https://github.com/mdo91/damas-growth-runner) schedules the daily workflow at 08:00 Europe/Istanbul. It uses the owner's selected **Codex subscription** with an isolated session provisioned once, refreshed and persisted in the cloud, shared subscription limits, and no separate OpenAI API key. Daily runs require no interactive login or Mac availability. Expired or revoked authorization requires owner action. Signature Scan's runner and profiles are independent.
+The private [Damas growth runner](https://github.com/mdo91/damas-growth-runner) schedules the daily workflow at 08:00 Europe/Istanbul. When writing is authorized, it uses the owner's selected **Codex subscription** with an isolated session provisioned once, refreshed and persisted in the cloud, shared subscription limits, and no separate OpenAI API key. Daily runs require no interactive login or Mac availability. Expired or revoked authorization requires owner action. Signature Scan's runner and profiles are independent.
 
 Activation was verified on **2026-10-20**: the hosted trial published and verified the [Spanish guide update](https://github.com/mdo91/damascene-rose-web/pull/4), native Gum research succeeded across all 11 languages, and the separate encrypted Google and Codex state completed cloud round trips. Bootstrap flags are disabled and the two initial seed secrets have been removed. A follow-up run confirmed that a completed day starts no further generation or publication. Daily recurrence is enabled, with recovery checks at 08:17 and 08:37 Istanbul; GitHub may delay scheduled starts.
 
