@@ -1,5 +1,7 @@
 # Manual Damas guide publishing prompt
 
+> **Paused during [guide recovery](../README.md#organic-growth).** Use the [recording briefs](guide-recovery-examples.md) for preparation. The template below applies only after a separate decision to resume creation.
+
 Publish one new how-to guide for **Damas - Video Link Transcriber** on [linktranscriber.com](https://linktranscriber.com/) through the [website repository](https://github.com/mdo91/linktranscriber-web). If I give you a topic, reader, or screenshot, use it to focus the guide. Otherwise, choose a useful question the existing guides have yet to answer. Write equivalent versions in all 11 supported site languages. The default deliverable is a ready-to-review pull request to `main`. Merge and verify the live deployment only if I explicitly request that scope.
 
 ## Choose a distinct reader question
